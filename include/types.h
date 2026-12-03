@@ -10,6 +10,7 @@
 #endif
 
 typedef void* UIntPtr;
+typedef void* PAAdress;
 // typedef int ArrayListSize;
 #ifdef _64BIT
 typedef long ArrayListObject;
@@ -23,11 +24,13 @@ typedef long ArrayListOffset;
 typedef long ArrayListOffset;
 typedef int ArrayListPosition;
 #endif
+
 #ifdef _64BIT
 typedef long ArrayListCount;
 #else
 typedef int ArrayListCount;
 #endif
+
 #ifdef _64BIT
 typedef long ArrayListValue;
 #else
@@ -96,7 +99,7 @@ struct PANumber;
 // typedef int ArrayListSize;
 // typedef int ArrayListObject;
 // typedef int ArrayListPosition;
-#endif //WIN95
+// #endif //WIN95
 // struct Client;
 //struct Client;
 // struct Builder;
@@ -284,24 +287,17 @@ struct PACount {
 // };
 
 struct PASeries {
-	struct PACount m;
-	#ifndef _WIN95
-	struct PAElement* adj;
-	#else
-	struct PAElement* adj;
-	#endif
+	PAValue m;
+	PAAdress adj;
 	// struct PAElement adj[SIZE];
 };
 struct PAList {
-	PAValue n;
+	struct PACount n;
 	#ifndef _WIN95
-	struct PAElement* neigh;
-	#else
-	struct PAElement* neigh;
-	#endif	
+	PAAdress neigh;
 	// struct PASeries neigh[SIZE];
 	// struct PANod Nod;
-} PAList;
+};
 struct FlyweightFlyweightClient {
 	// struct PASeries series;
 	//PAInt todo;
@@ -325,7 +321,8 @@ struct FlyweightUnsharedConcreteFlyweight {
 };
 struct PAObject
 {
-	long address;
+	UIntPtr address;
+	// long address;
 };
 struct PATree  {
 	struct PACount n;
@@ -508,4 +505,6 @@ struct Facade {
 	struct PAData data;
 	struct FactoryCreator factory;
 };
+#endif
+#endif
 #endif

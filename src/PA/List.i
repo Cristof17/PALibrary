@@ -1469,6 +1469,7 @@ extern char * suboptarg;
 
 
 typedef void* UIntPtr;
+typedef void* PAAdress;
 
 
 
@@ -1485,7 +1486,9 @@ typedef int ArrayListPosition;
 
 
 
+
 typedef int ArrayListCount;
+
 
 
 
@@ -1510,7 +1513,7 @@ struct ArrayList {
 
 
 };
-# 71 "./include/types.h"
+# 74 "./include/types.h"
 typedef int PAValue;
 typedef int PABool;
 typedef int PAResult;
@@ -1518,9 +1521,9 @@ typedef int ArrayListSize;
 typedef int PAData;
 typedef int PAStatus;
 typedef int PAResult;
-# 90 "./include/types.h"
+# 93 "./include/types.h"
 struct PANumber;
-# 107 "./include/types.h"
+# 110 "./include/types.h"
 struct Adapter;
 struct PADestination;
 struct PAArrow;
@@ -1570,7 +1573,7 @@ struct PASeries;
 struct PATree;
 struct PALink;
 struct PAInt;
-# 166 "./include/types.h"
+# 169 "./include/types.h"
 struct AdapterTarget;
 struct AdapterClient;
 struct Adapter;
@@ -1616,14 +1619,14 @@ struct PANumber {
 struct PrototypeConcretePrototype1;
 struct PrototypeConcretePrototype2;
 struct Facade;
-# 226 "./include/types.h"
+# 229 "./include/types.h"
 struct Input {
  ;
 };
 struct Algorithm {
  struct Input input;
 };
-# 245 "./include/types.h"
+# 248 "./include/types.h"
 struct PASize {
 
  size_t size;
@@ -1666,24 +1669,17 @@ struct PACount {
 
 
 struct PASeries {
- struct PACount m;
-
- struct PAElement* adj;
-
-
-
+ PAValue m;
+ PAAdress adj;
 
 };
 struct PAList {
- PAValue n;
+ struct PACount n;
 
- struct PAElement* neigh;
-
-
+ PAAdress neigh;
 
 
-
-} PAList;
+};
 struct FlyweightFlyweightClient {
 
 
@@ -1707,7 +1703,8 @@ struct FlyweightUnsharedConcreteFlyweight {
 };
 struct PAObject
 {
- long address;
+ UIntPtr address;
+
 };
 struct PATree {
  struct PACount n;
@@ -1726,7 +1723,7 @@ struct BridgeConcreteImplementorA {
 };
 struct BridgeConcreteImplementorB {
 };
-# 355 "./include/types.h"
+# 352 "./include/types.h"
 struct PAInput {
  struct PACount n;
  struct PACount m;
@@ -1885,7 +1882,7 @@ struct Facade {
 };
 # 7 "./include/PA/List.h" 2
  struct PAList PAListPerformConstruct();
-          struct PAList PAListPerformInit(struct PAList PA, PAValue N, struct PASeries adj[]);
+          struct PAList PAListPerformInit(struct PAList PA, PAValue N, PAAdress adj);
           struct PAList PAListPerformRuin(struct PAList PA);
           struct PAList PAListPerformDelete(struct PAList PA);
           struct PAList PAListPerformCopy(struct PAList from, struct PAList to);
@@ -1894,7 +1891,7 @@ struct Facade {
 void PAListPerformPrint(struct PAList List);
 # 8 "./src/PA/List.c" 2
 # 1 "./include/PA/Count.h" 1
-# 12 "./include/PA/Count.h"
+# 11 "./include/PA/Count.h"
           struct PACount PACountPerformConstruct();
           struct PACount PACountPerformInit(struct PACount Count, PAValue Number);
           struct PACount PACountPerformCopy(struct PACount from, struct PACount to);
@@ -2134,7 +2131,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAList PAListPerformConstruct()
 {
     struct PAList list;
-    list.n = 0;
+
     return list;
 }
           struct PAList PAListPerformCopy(struct PAList from, struct PAList to)
@@ -2147,7 +2144,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAList PAListPerformConstructWithSize(PAValue Size)
 {
     struct PAList list;
-    list.n = Size;
+
     return list;
 }
 
@@ -2158,7 +2155,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     return List;
 }
 
-          struct PAList PAListPerformInit(struct PAList List, PAValue N, struct PASeries adj[])
+          struct PAList PAListPerformInit(struct PAList List, PAValue N, PAAdress adj)
 {
 # 98 "./src/PA/List.c"
 }
@@ -2167,7 +2164,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     PAValue x;
     PAValue y;
     x = (1);
-    y = PA.n;
+
     return PA;
 }
 void Dispose()
@@ -2177,11 +2174,11 @@ void Dispose()
 
           struct PAList PAListPerformDelete(struct PAList PA)
 {
-    PAValue n = PA.n;
-    PAValue x;
-    PAValue y;
-    y = n;
-    x = (1);
+
+
+
+
+
     return PA;
 }
 void PAListPerformPrint(struct PAList List)

@@ -1467,6 +1467,7 @@ extern char * suboptarg;
 
 
 typedef void* UIntPtr;
+typedef void* PAAdress;
 
 
 
@@ -1483,7 +1484,9 @@ typedef int ArrayListPosition;
 
 
 
+
 typedef int ArrayListCount;
+
 
 
 
@@ -1508,7 +1511,7 @@ struct ArrayList {
 
 
 };
-# 71 "./include/types.h"
+# 74 "./include/types.h"
 typedef int PAValue;
 typedef int PABool;
 typedef int PAResult;
@@ -1516,9 +1519,9 @@ typedef int ArrayListSize;
 typedef int PAData;
 typedef int PAStatus;
 typedef int PAResult;
-# 90 "./include/types.h"
+# 93 "./include/types.h"
 struct PANumber;
-# 107 "./include/types.h"
+# 110 "./include/types.h"
 struct Adapter;
 struct PADestination;
 struct PAArrow;
@@ -1568,7 +1571,7 @@ struct PASeries;
 struct PATree;
 struct PALink;
 struct PAInt;
-# 166 "./include/types.h"
+# 169 "./include/types.h"
 struct AdapterTarget;
 struct AdapterClient;
 struct Adapter;
@@ -1614,14 +1617,14 @@ struct PANumber {
 struct PrototypeConcretePrototype1;
 struct PrototypeConcretePrototype2;
 struct Facade;
-# 226 "./include/types.h"
+# 229 "./include/types.h"
 struct Input {
  ;
 };
 struct Algorithm {
  struct Input input;
 };
-# 245 "./include/types.h"
+# 248 "./include/types.h"
 struct PASize {
 
  size_t size;
@@ -1664,24 +1667,17 @@ struct PACount {
 
 
 struct PASeries {
- struct PACount m;
-
- struct PAElement* adj;
-
-
-
+ PAValue m;
+ PAAdress adj;
 
 };
 struct PAList {
- PAValue n;
+ struct PACount n;
 
- struct PAElement* neigh;
-
-
+ PAAdress neigh;
 
 
-
-} PAList;
+};
 struct FlyweightFlyweightClient {
 
 
@@ -1705,7 +1701,8 @@ struct FlyweightUnsharedConcreteFlyweight {
 };
 struct PAObject
 {
- long address;
+ UIntPtr address;
+
 };
 struct PATree {
  struct PACount n;
@@ -1724,7 +1721,7 @@ struct BridgeConcreteImplementorA {
 };
 struct BridgeConcreteImplementorB {
 };
-# 355 "./include/types.h"
+# 352 "./include/types.h"
 struct PAInput {
  struct PACount n;
  struct PACount m;

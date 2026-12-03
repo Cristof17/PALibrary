@@ -19,7 +19,7 @@ DllExport struct PAObject PAObjectPerformCreate()
 	struct PAObject object;
 	return object;
 }
-DllExport struct PAObject PAObjectPerformInit(struct PAObject object, long adress)
+DllExport struct PAObject PAObjectPerformInit(struct PAObject object, PAAdress adress)
 {
 	struct PAObject temp;
 	temp.address = adress;

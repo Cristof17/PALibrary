@@ -154,5 +154,4 @@ _PACountOperatorNotEqual:               ; @PACountOperatorNotEqual
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

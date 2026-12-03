@@ -14,7 +14,7 @@
 // struct PATree PATreeConstruct(struct OPAResult);
 // DllExport Memory PATreeCreate(size_t size);
 DllExport struct PAObject PAObjectPerformCreate();
-DllExport struct PAObject PAObjectPerformInit(struct PAObject, struct PAAdress adress);
+DllExport struct PAObject PAObjectPerformInit(struct PAObject, PAAdress adress);
 DllExport struct PAObject PAObjectPerformCopy(struct PAObject, struct PAObject);
 DllExport struct PAObject PAObjectPerformDelete(struct PAObject);
 DllExport struct PAObject PAObjectPerformRuin(struct PAObject);
