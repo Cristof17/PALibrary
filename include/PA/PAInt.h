@@ -10,5 +10,3 @@
 #elif defined _WIN95
 #include <PA\Memory.h>
 #endif
-
-:
