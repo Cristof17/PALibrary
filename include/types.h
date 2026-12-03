@@ -9,6 +9,7 @@
 #else
 #endif
 
+typedef void* UIntPtr;
 // typedef int ArrayListSize;
 #ifdef _64BIT
 typedef long ArrayListObject;
