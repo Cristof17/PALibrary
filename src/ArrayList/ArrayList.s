@@ -1,5 +1,5 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 15, 0	sdk_version 26, 2
+	.build_version macos, 14, 0	sdk_version 15, 2
 	.globl	_ArrayListPerformCopy           ; -- Begin function ArrayListPerformCopy
 	.p2align	2
 _ArrayListPerformCopy:                  ; @ArrayListPerformCopy
@@ -100,7 +100,8 @@ _ArrayListMoveComponentsRight:          ; @ArrayListMoveComponentsRight
 LBB4_1:                                 ; =>This Inner Loop Header: Depth=1
 	ldr	w8, [sp, #20]
 	subs	w8, w8, #1
-	b.lt	LBB4_3
+	cset	w8, lt
+	tbnz	w8, #0, LBB4_3
 	b	LBB4_2
 LBB4_2:                                 ;   in Loop: Header=BB4_1 Depth=1
 	ldr	x9, [sp, #8]                    ; 8-byte Folded Reload
@@ -173,7 +174,8 @@ LBB6_1:                                 ; =>This Inner Loop Header: Depth=1
 	ldr	w8, [sp, #20]
 	ldr	w9, [x9, #20]
 	subs	w8, w8, w9
-	b.gt	LBB6_3
+	cset	w8, gt
+	tbnz	w8, #0, LBB6_3
 	b	LBB6_2
 LBB6_2:                                 ;   in Loop: Header=BB6_1 Depth=1
 	ldr	x9, [sp, #8]                    ; 8-byte Folded Reload
@@ -254,7 +256,8 @@ LBB9_1:                                 ; =>This Inner Loop Header: Depth=1
 	ldr	w8, [sp, #24]
 	ldr	w9, [sp, #28]
 	subs	w8, w8, w9
-	b.gt	LBB9_3
+	cset	w8, gt
+	tbnz	w8, #0, LBB9_3
 	b	LBB9_2
 LBB9_2:                                 ;   in Loop: Header=BB9_1 Depth=1
 	ldr	x9, [sp, #8]                    ; 8-byte Folded Reload
@@ -302,7 +305,8 @@ LBB10_1:                                ; =>This Inner Loop Header: Depth=1
 	ldr	w8, [sp, #28]
 	ldr	w9, [sp, #32]
 	subs	w8, w8, w9
-	b.gt	LBB10_3
+	cset	w8, gt
+	tbnz	w8, #0, LBB10_3
 	b	LBB10_2
 LBB10_2:                                ;   in Loop: Header=BB10_1 Depth=1
 	ldr	x9, [sp, #8]                    ; 8-byte Folded Reload
@@ -371,7 +375,8 @@ LBB13_1:                                ; =>This Inner Loop Header: Depth=1
 	ldr	w8, [sp, #16]
 	ldr	w9, [x9, #20]
 	subs	w8, w8, w9
-	b.gt	LBB13_3
+	cset	w8, gt
+	tbnz	w8, #0, LBB13_3
 	b	LBB13_2
 LBB13_2:                                ;   in Loop: Header=BB13_1 Depth=1
 	ldr	x9, [sp, #8]                    ; 8-byte Folded Reload
@@ -408,7 +413,8 @@ LBB14_1:                                ; =>This Inner Loop Header: Depth=1
 	ldr	w8, [sp, #16]
 	ldr	w9, [x9, #20]
 	subs	w8, w8, w9
-	b.gt	LBB14_3
+	cset	w8, gt
+	tbnz	w8, #0, LBB14_3
 	b	LBB14_2
 LBB14_2:                                ;   in Loop: Header=BB14_1 Depth=1
 	ldr	x9, [sp, #8]                    ; 8-byte Folded Reload

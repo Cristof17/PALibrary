@@ -5,7 +5,6 @@
 // #include <PA/Element.h>
 // #include <PA/List.h>
 #include <PA/Object.h>
-#include <PA/Size.h>
 #elif defined _WIN95
 // #include <PA\Tree.h>
 #include <PA\Object.h>
@@ -14,6 +13,44 @@
 // #include <PA\Element.h>
 // #include <PA\List.h>
 #endif
+
+DllExport struct PAObject PAObjectPerformCreate()
+{
+	struct PAObject object;
+	return object;
+}
+DllExport struct PAObject PAObjectPerformInit(struct PAObject object, long adress)
+{
+	struct PAObject temp;
+	temp.address = adress;
+	object = temp;
+	return object;
+}
+DllExport struct PAObject PAObjectPerformCopy(struct PAObject from, struct PAObject to)
+{
+	struct PAObject temp;
+	temp = from;
+	to = temp;
+	return to;
+}
+DllExport struct PAObject PAObjectPerformDelete(struct PAObject object)
+{
+	struct PAObject temp;
+	temp.address = 0;
+	object = temp;
+	return object;
+}
+DllExport struct PAObject PAObjectPerformRuin(struct PAObject object)
+{
+	struct PAObject temp;
+	temp.address = 0;
+	object = temp;
+	return object;
+}
+DllExport struct PASize PAObjectSize()
+{
+
+}
 // // #include <types.h>
 // // DllExport struct PACount PATreeSize()
 // // {
@@ -139,15 +176,15 @@
 //     // tree = PATreePerformInit(Tree);
 //     // return tree;
 // // }
-DllExport PAObject PAObjectPerformCopy(PAObject from,PAObject to,PASize size) {
-	PAMemory aux;
-	size_t standardSize = PASizePerformConvertToStandard(size);
-	aux = malloc (standardSize);
-	// aux = PAMemoryPerformConstruct(size);
-	memcpy(aux,from,standardSize);
-	memcpy(from,to,standardSize);
-	return aux;
-}
+// DllExport PAObject PAObjectPerformCopy(PAObject from,PAObject to,PASize size) {
+// 	PAMemory aux;
+// 	size_t standardSize = PASizePerformConvertToStandard(size);
+// 	aux = malloc (standardSize);
+// 	// aux = PAMemoryPerformConstruct(size);
+// 	memcpy(aux,from,standardSize);
+// 	memcpy(from,to,standardSize);
+// 	return aux;
+// }
 // DllExport static Object PATreeCopy(Object from, Object to, size_t size)
 // {
 //     Memory aux;
@@ -305,11 +342,11 @@ DllExport PAObject PAObjectPerformCopy(PAObject from,PAObject to,PASize size) {
 // //     struct PATransposeTree tree;
 // //     return tree;
 // // }
-DllExport struct PASize PAObjectSize()
-{
-	size_t standardSize = sizeof(PAObject);
+// DllExport struct PASize PAObjectSize()
+// {
+// 	size_t standardSize = sizeof(PAObject);
 
-	struct PASize size = PASizePerformConstruct(standardSize);
+// 	struct PASize size = PASizePerformConstruct(standardSize);
 
-	return size;
-}
+// 	return size;
+// }
