@@ -43,10 +43,10 @@
     </text>
   </g>
   <g>
-    <rect style="fill: #ffffff" x="159.076" y="225.007" width="192.85" height="38"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="159.076" y="225.007" width="192.85" height="38"/>
+    <rect style="fill: #ffffff" x="132.401" y="225.007" width="246.2" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="132.401" y="225.007" width="246.2" height="38"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="255.501" y="249.707">
-      <tspan x="255.501" y="249.707">series = convertToSeries(aux)</tspan>
+      <tspan x="255.501" y="249.707">series = PASeriesconvertToSeries(aux)</tspan>
     </text>
   </g>
   <g>
@@ -240,10 +240,10 @@
     <tspan x="948.327" y="92"></tspan>
   </text>
   <g>
-    <rect style="fill: #ffffff" x="1113.6" y="363" width="285.8" height="38"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1113.6" y="363" width="285.8" height="38"/>
+    <rect style="fill: #ffffff" x="1086.62" y="363" width="339.75" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1086.62" y="363" width="339.75" height="38"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1256.5" y="387.7">
-      <tspan x="1256.5" y="387.7">series.adj = address + OFFSET_SERIES_ADJ</tspan>
+      <tspan x="1256.5" y="387.7">series.adj = address + OFFSET_SERIES_ADJ(address)</tspan>
     </text>
   </g>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1256.5" y="382">
@@ -254,4 +254,10 @@
     <polygon style="fill: #000000" points="1257.86,427.838 1252.36,418.103 1257.48,420.347 1262.35,417.598 "/>
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1257.86,427.838 1252.36,418.103 1257.48,420.347 1262.35,417.598 "/>
   </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="255.501" y="244.007">
+    <tspan x="255.501" y="244.007"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1256.5" y="382">
+    <tspan x="1256.5" y="382"></tspan>
+  </text>
 </svg>
