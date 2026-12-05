@@ -234,7 +234,7 @@
     <rect style="fill: #ffffff" x="911.75" y="356" width="285.8" height="38"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="911.75" y="356" width="285.8" height="38"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1054.65" y="380.7">
-      <tspan x="1054.65" y="380.7">series.adj = address + OFFSET_LIST_ADJ</tspan>
+      <tspan x="1054.65" y="380.7">list.adj = address + OFFSET_LIST_ADJ</tspan>
     </text>
   </g>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1054.65" y="375">
@@ -245,6 +245,9 @@
     <polygon style="fill: #000000" points="1054.16,421.835 1049.34,411.749 1054.29,414.337 1059.33,411.925 "/>
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1054.16,421.835 1049.34,411.749 1054.29,414.337 1059.33,411.925 "/>
   </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1054.65" y="375">
+    <tspan x="1054.65" y="375"></tspan>
+  </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1054.65" y="375">
     <tspan x="1054.65" y="375"></tspan>
   </text>
