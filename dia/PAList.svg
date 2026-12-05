@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
-<svg width="45cm" height="13cm" viewBox="-44 59 893 260" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="64cm" height="21cm" viewBox="-44 59 1277 407" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <g>
     <path style="fill: #ffffff" d="M -6.825 60.5 L 166.825,60.5 C 192.873,68.5 201.555,72.5 201.555,80.5 C 201.555,88.5 192.873,92.5 166.825,100.5 L -6.825,100.5 L -41.555,80.5 L -6.825,60.5z"/>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M -6.825 60.5 L 166.825,60.5 C 192.873,68.5 201.555,72.5 201.555,80.5 C 201.555,88.5 192.873,92.5 166.825,100.5 L -6.825,100.5 L -41.555,80.5 L -6.825,60.5"/>
@@ -159,5 +159,93 @@
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="747.477" y="84">
     <tspan x="747.477" y="84"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="747.477" y="84">
+    <tspan x="747.477" y="84"></tspan>
+  </text>
+  <g>
+    <path style="fill: #ffffff" d="M 931.272 60 L 1181.62,60 C 1219.17,68 1231.69,72 1231.69,80 C 1231.69,88 1219.17,92 1181.62,100 L 931.272,100 L 881.202,80 L 931.272,60z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 931.272 60 L 1181.62,60 C 1219.17,68 1231.69,72 1231.69,80 C 1231.69,88 1219.17,92 1181.62,100 L 931.272,100 L 881.202,80 L 931.272,60"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1056.45" y="86">
+      <tspan x="1056.45" y="86">PAListOperatorCastFromAddress(address)</tspan>
+    </text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1004.78" y="132.312" width="102.65" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1004.78" y="132.312" width="102.65" height="38"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1056.1" y="157.012">
+      <tspan x="1056.1" y="157.012">aux = address</tspan>
+    </text>
+  </g>
+  <g>
+    <path style="fill: #ffffff" d="M 1039.83 424.071 L 1068.41,424.071 C 1072.69,432.071 1074.12,436.071 1074.12,444.071 C 1074.12,452.071 1072.69,456.071 1068.41,464.071 L 1039.83,464.071 L 1034.12,444.071 L 1039.83,424.071z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1039.83 424.071 L 1068.41,424.071 C 1072.69,432.071 1074.12,436.071 1074.12,444.071 C 1074.12,452.071 1072.69,456.071 1068.41,464.071 L 1039.83,464.071 L 1034.12,444.071 L 1039.83,424.071"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1054.12" y="450.071">
+      <tspan x="1054.12" y="450.071">list</tspan>
+    </text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1056.45" y1="100" x2="1056.3" y2="121.57"/>
+    <polygon style="fill: #000000" points="1056.25,129.07 1051.32,119.036 1056.3,121.57 1061.32,119.104 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1056.25,129.07 1051.32,119.036 1056.3,121.57 1061.32,119.104 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1056.1" y1="170.312" x2="1056.89" y2="191.271"/>
+    <polygon style="fill: #000000" points="1057.17,198.765 1051.8,188.96 1056.89,191.271 1061.79,188.585 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1057.17,198.765 1051.8,188.96 1056.89,191.271 1061.79,188.585 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1055.25" y1="311" x2="1054.78" y2="346.265"/>
+    <polygon style="fill: #000000" points="1054.68,353.764 1049.81,343.698 1054.78,346.265 1059.81,343.832 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1054.68,353.764 1049.81,343.698 1054.78,346.265 1059.81,343.832 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1106.52" y="80">
+    <tspan x="1106.52" y="80"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1106.52" y="80">
+    <tspan x="1106.52" y="80"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1106.52" y="80">
+    <tspan x="1106.52" y="80"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1106.52" y="80">
+    <tspan x="1106.52" y="80"></tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1037.25" y="201" width="40" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1037.25" y="201" width="40" height="38"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1057.25" y="225.7">
+      <tspan x="1057.25" y="225.7">list</tspan>
+    </text>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="906.95" y="273" width="296.6" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="906.95" y="273" width="296.6" height="38"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1055.25" y="297.7">
+      <tspan x="1055.25" y="297.7">list.n = PACountOperatorCastFromAddress(aux)</tspan>
+    </text>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1057.25" y1="239" x2="1055.82" y2="263.281"/>
+    <polygon style="fill: #000000" points="1055.38,270.768 1050.98,260.491 1055.82,263.281 1060.96,261.079 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1055.38,270.768 1050.98,260.491 1055.82,263.281 1060.96,261.079 "/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="911.75" y="356" width="285.8" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="911.75" y="356" width="285.8" height="38"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1054.65" y="380.7">
+      <tspan x="1054.65" y="380.7">series.adj = address + OFFSET_LIST_ADJ</tspan>
+    </text>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1054.65" y="375">
+    <tspan x="1054.65" y="375"></tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1054.65" y1="394" x2="1054.29" y2="414.337"/>
+    <polygon style="fill: #000000" points="1054.16,421.835 1049.34,411.749 1054.29,414.337 1059.33,411.925 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1054.16,421.835 1049.34,411.749 1054.29,414.337 1059.33,411.925 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1054.65" y="375">
+    <tspan x="1054.65" y="375"></tspan>
   </text>
 </svg>

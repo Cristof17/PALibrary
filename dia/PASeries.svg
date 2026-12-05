@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
-<svg width="67cm" height="17cm" viewBox="118 67 1327 339" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="67cm" height="21cm" viewBox="118 67 1327 405" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <g>
     <path style="fill: #ffffff" d="M 159.059 74 L 349.059,74 C 377.559,82 387.059,86 387.059,94 C 387.059,102 377.559,106 349.059,114 L 159.059,114 L 121.059,94 L 159.059,74z"/>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 159.059 74 L 349.059,74 C 377.559,82 387.059,86 387.059,94 C 387.059,102 377.559,106 349.059,114 L 159.059,114 L 121.059,94 L 159.059,74"/>
@@ -184,10 +184,10 @@
     </text>
   </g>
   <g>
-    <path style="fill: #ffffff" d="M 1236.92 349.071 L 1277.02,349.071 C 1283.04,357.071 1285.04,361.071 1285.04,369.071 C 1285.04,377.071 1283.04,381.071 1277.02,389.071 L 1236.92,389.071 L 1228.9,369.071 L 1236.92,349.071z"/>
-    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1236.92 349.071 L 1277.02,349.071 C 1283.04,357.071 1285.04,361.071 1285.04,369.071 C 1285.04,377.071 1283.04,381.071 1277.02,389.071 L 1236.92,389.071 L 1228.9,369.071 L 1236.92,349.071"/>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1256.97" y="375.071">
-      <tspan x="1256.97" y="375.071">series</tspan>
+    <path style="fill: #ffffff" d="M 1237.92 430.071 L 1278.02,430.071 C 1284.04,438.071 1286.04,442.071 1286.04,450.071 C 1286.04,458.071 1284.04,462.071 1278.02,470.071 L 1237.92,470.071 L 1229.9,450.071 L 1237.92,430.071z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1237.92 430.071 L 1278.02,430.071 C 1284.04,438.071 1286.04,442.071 1286.04,450.071 C 1286.04,458.071 1284.04,462.071 1278.02,470.071 L 1237.92,470.071 L 1229.9,450.071 L 1237.92,430.071"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1257.97" y="456.071">
+      <tspan x="1257.97" y="456.071">series</tspan>
     </text>
   </g>
   <g>
@@ -201,9 +201,9 @@
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1258.02,206.765 1252.65,196.96 1257.74,199.271 1262.64,196.585 "/>
   </g>
   <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1256.1" y1="319" x2="1256.69" y2="339.339"/>
-    <polygon style="fill: #000000" points="1256.91,346.836 1251.62,336.985 1256.69,339.339 1261.61,336.696 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1256.91,346.836 1251.62,336.985 1256.69,339.339 1261.61,336.696 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1256.1" y1="319" x2="1256.41" y2="353.264"/>
+    <polygon style="fill: #000000" points="1256.48,360.764 1251.39,350.81 1256.41,353.264 1261.39,350.719 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1256.48,360.764 1251.39,350.81 1256.41,353.264 1261.39,350.719 "/>
   </g>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1310.64" y="88">
     <tspan x="1310.64" y="88"></tspan>
@@ -239,4 +239,19 @@
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="948.327" y="92">
     <tspan x="948.327" y="92"></tspan>
   </text>
+  <g>
+    <rect style="fill: #ffffff" x="1113.6" y="363" width="285.8" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1113.6" y="363" width="285.8" height="38"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1256.5" y="387.7">
+      <tspan x="1256.5" y="387.7">series.adj = address + OFFSET_SERIES_ADJ</tspan>
+    </text>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1256.5" y="382">
+    <tspan x="1256.5" y="382"></tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1256.5" y1="401" x2="1257.48" y2="420.347"/>
+    <polygon style="fill: #000000" points="1257.86,427.838 1252.36,418.103 1257.48,420.347 1262.35,417.598 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1257.86,427.838 1252.36,418.103 1257.48,420.347 1262.35,417.598 "/>
+  </g>
 </svg>
