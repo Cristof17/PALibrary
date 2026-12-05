@@ -10,8 +10,6 @@ _PACountPerformInit:                    ; @PACountPerformInit
 	mov	x8, x0
 	str	w8, [sp, #8]
 	str	w1, [sp, #4]
-	ldr	w8, [sp, #4]
-	str	w8, [sp]
 	ldr	w8, [sp]
 	str	w8, [sp, #8]
 	ldr	w8, [sp, #8]
@@ -46,7 +44,6 @@ _PACountPerformDelete:                  ; @PACountPerformDelete
 	.cfi_def_cfa_offset 16
 	mov	x8, x0
 	str	w8, [sp, #8]
-	str	wzr, [sp, #8]
 	ldr	w8, [sp, #8]
 	str	w8, [sp, #12]
 	ldr	w0, [sp, #12]
@@ -79,11 +76,6 @@ _PACountOperatorLess:                   ; @PACountOperatorLess
 	str	w8, [sp, #12]
 	mov	x8, x1
 	str	w8, [sp, #8]
-	ldr	w8, [sp, #12]
-	ldr	w9, [sp, #8]
-	subs	w8, w8, w9
-	cset	w8, ge
-	str	w8, [sp, #4]
 	ldr	w0, [sp, #4]
 	add	sp, sp, #16
 	ret
@@ -100,11 +92,6 @@ _PACountOperatorEqual:                  ; @PACountOperatorEqual
 	str	w8, [sp, #12]
 	mov	x8, x1
 	str	w8, [sp, #8]
-	ldr	w8, [sp, #12]
-	ldr	w9, [sp, #8]
-	subs	w8, w8, w9
-	cset	w8, ne
-	str	w8, [sp, #4]
 	ldr	w0, [sp, #4]
 	add	sp, sp, #16
 	ret
@@ -121,12 +108,6 @@ _PACountOperatorGreater:                ; @PACountOperatorGreater
 	str	w8, [sp, #12]
 	mov	x8, x1
 	str	w8, [sp, #8]
-	ldr	w9, [sp, #12]
-	ldr	w10, [sp, #8]
-	mov	w8, #0                          ; =0x0
-	subs	w9, w9, w10
-	csinc	w8, w8, wzr, le
-	str	w8, [sp, #4]
 	ldr	w0, [sp, #4]
 	add	sp, sp, #16
 	ret
@@ -143,16 +124,9 @@ _PACountOperatorNotEqual:               ; @PACountOperatorNotEqual
 	str	w8, [sp, #12]
 	mov	x8, x1
 	str	w8, [sp, #8]
-	ldr	w9, [sp, #12]
-	ldr	w10, [sp, #8]
-	mov	w8, #0                          ; =0x0
-	subs	w9, w9, w10
-	csinc	w8, w8, wzr, eq
-	str	w8, [sp, #4]
 	ldr	w0, [sp, #4]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

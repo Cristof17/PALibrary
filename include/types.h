@@ -251,16 +251,18 @@ struct PAStatus {
 	PAValue visited;
 };
 struct PAData {
-	PAValue resource;
+	struct PAResource resource;
 	// PADDING_1_BYTE(0);
 };
 // #pragma pack(push, 8)
 // #pragma pack(pop)
 struct PAElement { 
 	//	struct PAData data;
-	PAData index;
+	struct PAData data;
 	// struct PADestination Next;
 	PAStatus status;
+
+	struct PANumber index;
 	// struct PAFeature type;
 	// PADDING_1_BYTE(0);
 };
@@ -270,29 +272,23 @@ struct PAFeature {
 
 struct PACount {
 	// PADDING_1_BYTE(0);
-	PAValue number;
+	struct PANumber number;
 };
 // };
 
 struct PASeries {
 	struct PACount m;
-	#ifndef _WIN95
-	struct PAElement* adj;
-	#else
-	struct PAElement* adj;
-	#endif
+	void* adj;
+	// struct PAElement* adj;
 	// struct PAElement adj[SIZE];
 };
 struct PAList {
-	PAValue n;
-	#ifndef _WIN95
-	struct PAElement* neigh;
-	#else
-	struct PAElement* neigh;
-	#endif	
+	struct PACount n;
+	void* neigh;
+	// struct PAElement* neigh;
 	// struct PASeries neigh[SIZE];
 	// struct PANod Nod;
-} PAList;
+};
 struct FlyweightFlyweightClient {
 	// struct PASeries series;
 	//PAInt todo;

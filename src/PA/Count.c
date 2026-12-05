@@ -12,7 +12,7 @@
 DllExport struct PACount PACountPerformInit(struct PACount Count, PAValue Value)
 {
     struct PACount temp;
-    temp.number = Value;
+    // temp.number = Value;
     Count = temp;
     return Count;
 }
@@ -22,7 +22,7 @@ DllExport struct PACount PACountPerformRuin(struct PACount PA)
 }
 DllExport struct PACount PACountPerformDelete(struct PACount PA)
 {
-    PA.number = NULL;
+    // PA.number = NULL;
     return PA;
 }
 DllExport PAResult PACountPerformPrint(struct PACount Count)
@@ -34,24 +34,24 @@ DllExport PAResult PACountPerformPrint(struct PACount Count)
 DllExport PAResult PACountOperatorLess(struct PACount one, struct PACount other)
 {
     PAResult result;
-    result = (one.number < other.number) ? PARESULT_LESS_THAN : PARESULT_GREATER_THAN;
+    // result = (one.number < other.number) ? PARESULT_LESS_THAN : PARESULT_GREATER_THAN;
     return result;
 }
 DllExport PAResult PACountOperatorEqual(struct PACount one,struct PACount other)
 {
     PAResult result;
-    result = (one.number == other.number) ? PARESULT_EQUAL : PARESULT_NOT_EQUAL;
+    // result = (one.number == other.number) ? PARESULT_EQUAL : PARESULT_NOT_EQUAL;
     return result;
 }
 DllExport PAResult PACountOperatorGreater(struct PACount one, struct PACount other)
 {
     PAResult result;
-    result = (one.number > other.number) ? PARESULT_GREATER_THAN : PARESULT_LESS_THAN;
+    // result = (one.number > other.number) ? PARESULT_GREATER_THAN : PARESULT_LESS_THAN;
     return result;
 }
 DllExport PAResult PACountOperatorNotEqual(struct PACount one, struct PACount other)
 {
     PAResult result;
-    result = (one.number != other.number) ? PARESULT_NOT_EQUAL : PARESULT_EQUAL;
+    // result = (one.number != other.number) ? PARESULT_NOT_EQUAL : PARESULT_EQUAL;
     return result;
 }

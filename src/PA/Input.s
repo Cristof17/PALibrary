@@ -13,24 +13,31 @@ _PAInputPerformConstruct:               ; @PAInputPerformConstruct
 _PAInputPerformInit:                    ; @PAInputPerformInit
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #64
-	.cfi_def_cfa_offset 64
-	mov	x9, x1
-	str	w9, [sp, #60]
-	mov	x9, x2
-	str	w9, [sp, #56]
-	str	x3, [sp, #48]
-	mov	x9, x0
-	str	x9, [sp, #40]
-	ldur	q0, [sp, #8]
-	str	q0, [x0]
-	ldur	q0, [sp, #24]
-	str	q0, [x0, #16]
-	ldr	q0, [x0]
-	str	q0, [x8]
-	ldr	q0, [x0, #16]
-	str	q0, [x8, #16]
-	add	sp, sp, #64
+	sub	sp, sp, #112
+	stp	x29, x30, [sp, #96]             ; 16-byte Folded Spill
+	add	x29, sp, #96
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	str	x0, [sp, #8]                    ; 8-byte Folded Spill
+	mov	x8, x1
+	stur	w8, [x29, #-4]
+	mov	x8, x2
+	stur	w8, [x29, #-8]
+	mov	x8, x0
+	stur	x8, [x29, #-16]
+	stur	x3, [x29, #-24]
+	add	x1, sp, #24
+	mov	x2, #48                         ; =0x30
+	str	x2, [sp, #16]                   ; 8-byte Folded Spill
+	bl	_memcpy
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	ldr	x1, [sp, #8]                    ; 8-byte Folded Reload
+	ldr	x2, [sp, #16]                   ; 8-byte Folded Reload
+	bl	_memcpy
+	ldp	x29, x30, [sp, #96]             ; 16-byte Folded Reload
+	add	sp, sp, #112
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -60,5 +67,4 @@ _PAInputPerformDelete:                  ; @PAInputPerformDelete
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

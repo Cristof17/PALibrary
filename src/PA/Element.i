@@ -178,16 +178,18 @@ struct PAStatus {
  PAValue visited;
 };
 struct PAData {
- PAValue resource;
+ struct PAResource resource;
 
 };
 
 
 struct PAElement {
 
- PAData index;
+ struct PAData data;
 
  PAStatus status;
+
+ struct PANumber index;
 
 
 };
@@ -197,29 +199,23 @@ struct PAFeature {
 
 struct PACount {
 
- PAValue number;
+ struct PANumber number;
 };
 
 
 struct PASeries {
  struct PACount m;
-
- struct PAElement* adj;
-
-
+ void* adj;
 
 
 };
 struct PAList {
- PAValue n;
-
- struct PAElement* neigh;
-
+ struct PACount n;
+ void* neigh;
 
 
 
-
-} PAList;
+};
 struct FlyweightFlyweightClient {
 
 
@@ -258,7 +254,7 @@ struct BridgeConcreteImplementorA {
 };
 struct BridgeConcreteImplementorB {
 };
-# 342 "./include/types.h"
+# 338 "./include/types.h"
 struct PAInput {
  struct PACount n;
  struct PACount m;
@@ -425,8 +421,8 @@ struct Facade {
 {
     struct PAElement temp;
     temp = Element;
-    temp.index = Value;
-    temp.status = Value2;
+
+
     Element = temp;
     return Element;
 }
@@ -456,8 +452,8 @@ struct Facade {
           struct PAElement PAElementPerformRuin(struct PAElement PA)
 {
     struct PAElement temp;
-    temp.index = 0;
-    temp.status = 0;
+
+
     PA = temp;
     return PA;
 }
@@ -469,24 +465,24 @@ struct Facade {
           PAResult PAElementOperatorLess(struct PAElement one, struct PAElement other)
 {
     PAResult result;
-    result = one.index < other.index ? ((int)0) : ((int)1);
+
     return result;
 }
           PAResult PAElementOperatorEqual(struct PAElement one,struct PAElement other)
 {
     PAResult result;
-    result = (one.index == other.index) ? ((int)0) : ((int)1);
+
     return result;
 }
           PAResult PAElementOperatorGreater(struct PAElement one, struct PAElement other)
 {
     PAResult result;
-    result = (one.index > other.index) ? ((int)1) : ((int)0);
+
     return result;
 }
           PAResult PAElementOperatorNotEqual(struct PAElement one, struct PAElement other)
 {
     PAResult result;
-    result = (one.index != other.index) ? ((int)1) : ((int)0);
+
     return result;
 }

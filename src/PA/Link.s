@@ -5,13 +5,10 @@
 _PALinkPerformConstruct:                ; @PALinkPerformConstruct
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp]
-	str	x1, [sp, #8]
-	ldr	x0, [sp, #16]
-	ldr	x1, [sp, #24]
-	add	sp, sp, #32
+	sub	sp, sp, #16
+	.cfi_def_cfa_offset 16
+	str	x0, [sp, #8]
+	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -21,15 +18,23 @@ _PALinkPerformCopy:                     ; @PALinkPerformCopy
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
-	.cfi_def_cfa_offset 48
-	str	x0, [sp, #16]
-	str	x1, [sp, #24]
-	str	x2, [sp]
-	str	x3, [sp, #8]
-	ldr	q0, [sp, #16]
-	str	q0, [sp, #32]
-	ldr	x0, [sp, #32]
-	ldr	x1, [sp, #40]
+	stp	x29, x30, [sp, #32]             ; 16-byte Folded Spill
+	add	x29, sp, #32
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x2, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	str	x2, [sp, #8]                    ; 8-byte Folded Spill
+	mov	x8, x1
+	ldr	x1, [sp, #8]                    ; 8-byte Folded Reload
+	mov	x9, x1
+	stur	x9, [x29, #-8]
+	str	x8, [sp, #16]
+	mov	x2, #48                         ; =0x30
+	bl	_memcpy
+	ldp	x29, x30, [sp, #32]             ; 16-byte Folded Reload
 	add	sp, sp, #48
 	ret
 	.cfi_endproc
@@ -40,16 +45,21 @@ _PALinkPerformDelete:                   ; @PALinkPerformDelete
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp]
-	str	x1, [sp, #8]
-	ldr	q0, [sp]
-	str	q0, [sp, #16]
-	ldr	x0, [sp, #16]
-	ldr	x1, [sp, #24]
+	stp	x29, x30, [sp, #16]             ; 16-byte Folded Spill
+	add	x29, sp, #16
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x1, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	mov	x8, x1
+	str	x8, [sp, #8]
+	mov	x2, #48                         ; =0x30
+	bl	_memcpy
+	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
 	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

@@ -89,8 +89,8 @@ _PASeriesGet:                           ; @PASeriesGet
 ; %bb.0:
 	sub	sp, sp, #32
 	.cfi_def_cfa_offset 32
-	mov	x8, x0
-	str	w8, [sp, #12]
+	str	x0, [sp]
+	str	x1, [sp, #8]
 	ldr	x0, [sp, #16]
 	ldr	x1, [sp, #24]
 	add	sp, sp, #32
@@ -110,5 +110,4 @@ _PASeriesPerformPrint:                  ; @PASeriesPerformPrint
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

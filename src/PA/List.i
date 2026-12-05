@@ -187,16 +187,18 @@ struct PAStatus {
  PAValue visited;
 };
 struct PAData {
- PAValue resource;
+ struct PAResource resource;
 
 };
 
 
 struct PAElement {
 
- PAData index;
+ struct PAData data;
 
  PAStatus status;
+
+ struct PANumber index;
 
 
 };
@@ -206,29 +208,23 @@ struct PAFeature {
 
 struct PACount {
 
- PAValue number;
+ struct PANumber number;
 };
 
 
 struct PASeries {
  struct PACount m;
-
- struct PAElement* adj;
-
-
+ void* adj;
 
 
 };
 struct PAList {
- PAValue n;
-
- struct PAElement* neigh;
-
+ struct PACount n;
+ void* neigh;
 
 
 
-
-} PAList;
+};
 struct FlyweightFlyweightClient {
 
 
@@ -267,7 +263,7 @@ struct BridgeConcreteImplementorA {
 };
 struct BridgeConcreteImplementorB {
 };
-# 342 "./include/types.h"
+# 338 "./include/types.h"
 struct PAInput {
  struct PACount n;
  struct PACount m;
@@ -2111,7 +2107,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAList PAListPerformConstruct()
 {
     struct PAList list;
-    list.n = 0;
+
     return list;
 }
           struct PAList PAListPerformCopy(struct PAList from, struct PAList to)
@@ -2124,7 +2120,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAList PAListPerformConstructWithSize(PAValue Size)
 {
     struct PAList list;
-    list.n = Size;
+
     return list;
 }
 
@@ -2144,7 +2140,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     PAValue x;
     PAValue y;
     x = (1);
-    y = PA.n;
+
     return PA;
 }
 void Dispose()
@@ -2154,10 +2150,10 @@ void Dispose()
 
           struct PAList PAListPerformDelete(struct PAList PA)
 {
-    PAValue n = PA.n;
+
     PAValue x;
     PAValue y;
-    y = n;
+
     x = (1);
     return PA;
 }

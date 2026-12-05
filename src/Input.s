@@ -31,9 +31,9 @@ _InputBegin:                            ; @InputBegin
 	str	w8, [sp, #40]
 	mov	x8, x2
 	str	w8, [sp, #36]
-	stur	x4, [sp, #28]
-	str	x0, [sp, #16]
-	str	x3, [sp, #8]
+	str	x0, [sp, #24]
+	str	x3, [sp, #16]
+	str	x4, [sp, #8]
 	add	sp, sp, #48
 	ret
 	.cfi_endproc
@@ -77,5 +77,4 @@ _InputFinish:                           ; @InputFinish
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

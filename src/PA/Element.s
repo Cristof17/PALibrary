@@ -5,10 +5,6 @@
 _PAElementPerformConstruct:             ; @PAElementPerformConstruct
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #16
-	.cfi_def_cfa_offset 16
-	ldr	x0, [sp, #8]
-	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -17,23 +13,26 @@ _PAElementPerformConstruct:             ; @PAElementPerformConstruct
 _PAElementPerformInit:                  ; @PAElementPerformInit
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp, #16]
-	str	w1, [sp, #12]
-	str	w2, [sp, #8]
-	ldr	x8, [sp, #16]
-	str	x8, [sp]
-	ldr	w8, [sp, #12]
-	str	w8, [sp]
-	ldr	w8, [sp, #8]
-	str	w8, [sp, #4]
-	ldr	x8, [sp]
+	sub	sp, sp, #48
+	.cfi_def_cfa_offset 48
+	mov	x9, x8
+	mov	x8, x0
+	str	x8, [sp, #40]
+	str	w1, [sp, #36]
+	str	w2, [sp, #32]
+	ldr	q0, [x0]
+	str	q0, [sp]
+	ldr	x8, [x0, #16]
 	str	x8, [sp, #16]
+	ldr	q0, [sp]
+	str	q0, [x0]
 	ldr	x8, [sp, #16]
-	str	x8, [sp, #24]
-	ldr	x0, [sp, #24]
-	add	sp, sp, #32
+	str	x8, [x0, #16]
+	ldr	q0, [x0]
+	str	q0, [x9]
+	ldr	x8, [x0, #16]
+	str	x8, [x9, #16]
+	add	sp, sp, #48
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -44,9 +43,10 @@ _PAElementCauseVisit:                   ; @PAElementCauseVisit
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
+	mov	x8, x0
+	str	x8, [sp, #8]
 	mov	w8, #1                          ; =0x1
-	str	w8, [sp, #12]
+	str	w8, [x0, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
@@ -58,8 +58,9 @@ _PAElementIsVisited:                    ; @PAElementIsVisited
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	ldr	w0, [sp, #12]
+	mov	x8, x0
+	str	x8, [sp, #8]
+	ldr	w0, [x0, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
@@ -71,8 +72,9 @@ _PAElementReset:                        ; @PAElementReset
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	str	wzr, [sp, #12]
+	mov	x8, x0
+	str	x8, [sp, #8]
+	str	wzr, [x0, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
@@ -84,14 +86,17 @@ _PAElementPerformRuin:                  ; @PAElementPerformRuin
 ; %bb.0:
 	sub	sp, sp, #32
 	.cfi_def_cfa_offset 32
-	str	x0, [sp, #16]
-	str	wzr, [sp, #8]
-	str	wzr, [sp, #12]
-	ldr	x8, [sp, #8]
-	str	x8, [sp, #16]
-	ldr	x8, [sp, #16]
+	mov	x9, x8
+	mov	x8, x0
 	str	x8, [sp, #24]
-	ldr	x0, [sp, #24]
+	ldr	q0, [sp]
+	str	q0, [x0]
+	ldr	x8, [sp, #16]
+	str	x8, [x0, #16]
+	ldr	q0, [x0]
+	str	q0, [x9]
+	ldr	x8, [x0, #16]
+	str	x8, [x9, #16]
 	add	sp, sp, #32
 	ret
 	.cfi_endproc
@@ -103,10 +108,13 @@ _PAElementPerformDelete:                ; @PAElementPerformDelete
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp]
-	ldr	x8, [sp]
+	mov	x9, x8
+	mov	x8, x0
 	str	x8, [sp, #8]
-	ldr	x0, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x9]
+	ldr	x8, [x0, #16]
+	str	x8, [x9, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
@@ -120,11 +128,6 @@ _PAElementOperatorLess:                 ; @PAElementOperatorLess
 	.cfi_def_cfa_offset 32
 	str	x0, [sp, #24]
 	str	x1, [sp, #16]
-	ldr	w8, [sp, #24]
-	ldr	w9, [sp, #16]
-	subs	w8, w8, w9
-	cset	w8, ge
-	str	w8, [sp, #12]
 	ldr	w0, [sp, #12]
 	add	sp, sp, #32
 	ret
@@ -139,11 +142,6 @@ _PAElementOperatorEqual:                ; @PAElementOperatorEqual
 	.cfi_def_cfa_offset 32
 	str	x0, [sp, #24]
 	str	x1, [sp, #16]
-	ldr	w8, [sp, #24]
-	ldr	w9, [sp, #16]
-	subs	w8, w8, w9
-	cset	w8, ne
-	str	w8, [sp, #12]
 	ldr	w0, [sp, #12]
 	add	sp, sp, #32
 	ret
@@ -158,12 +156,6 @@ _PAElementOperatorGreater:              ; @PAElementOperatorGreater
 	.cfi_def_cfa_offset 32
 	str	x0, [sp, #24]
 	str	x1, [sp, #16]
-	ldr	w9, [sp, #24]
-	ldr	w10, [sp, #16]
-	mov	w8, #0                          ; =0x0
-	subs	w9, w9, w10
-	csinc	w8, w8, wzr, le
-	str	w8, [sp, #12]
 	ldr	w0, [sp, #12]
 	add	sp, sp, #32
 	ret
@@ -178,16 +170,9 @@ _PAElementOperatorNotEqual:             ; @PAElementOperatorNotEqual
 	.cfi_def_cfa_offset 32
 	str	x0, [sp, #24]
 	str	x1, [sp, #16]
-	ldr	w9, [sp, #24]
-	ldr	w10, [sp, #16]
-	mov	w8, #0                          ; =0x0
-	subs	w9, w9, w10
-	csinc	w8, w8, wzr, eq
-	str	w8, [sp, #12]
 	ldr	w0, [sp, #12]
 	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

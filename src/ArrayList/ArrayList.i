@@ -176,16 +176,18 @@ struct PAStatus {
  PAValue visited;
 };
 struct PAData {
- PAValue resource;
+ struct PAResource resource;
 
 };
 
 
 struct PAElement {
 
- PAData index;
+ struct PAData data;
 
  PAStatus status;
+
+ struct PANumber index;
 
 
 };
@@ -195,29 +197,23 @@ struct PAFeature {
 
 struct PACount {
 
- PAValue number;
+ struct PANumber number;
 };
 
 
 struct PASeries {
  struct PACount m;
-
- struct PAElement* adj;
-
-
+ void* adj;
 
 
 };
 struct PAList {
- PAValue n;
-
- struct PAElement* neigh;
-
+ struct PACount n;
+ void* neigh;
 
 
 
-
-} PAList;
+};
 struct FlyweightFlyweightClient {
 
 
@@ -256,7 +252,7 @@ struct BridgeConcreteImplementorA {
 };
 struct BridgeConcreteImplementorB {
 };
-# 342 "./include/types.h"
+# 338 "./include/types.h"
 struct PAInput {
  struct PACount n;
  struct PACount m;
