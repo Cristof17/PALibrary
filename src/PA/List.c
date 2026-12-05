@@ -80,7 +80,7 @@ DllExport struct PAList PAListPerformInitWithSize(struct PAList List, PAValue Si
     return List;
 }
 
-DllExport struct PAList PAListPerformInit(struct PAList List, PAValue N, struct PASeries adj[])
+DllExport struct PAList PAListPerformInit(struct PAList List, PAValue N, PAAdress adj)
 {
     // struct PAList list;
     // list.n = N;
@@ -112,10 +112,11 @@ void Dispose()
 DllExport struct PAList PAListPerformDelete(struct PAList PA)
 {
     // PAValue n = PA.n;
-    PAValue x;
-    PAValue y;
+
+    // PAValue x;
+    // PAValue y;
     // y = n;
-    x = FIRST;
+    // x = FIRST;
     return PA;
 }
 void PAListPerformPrint(struct PAList List)

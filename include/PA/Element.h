@@ -14,6 +14,7 @@ DllExport struct PAElement PAElementPerformInit(struct PAElement PA, PAData Data
 DllExport void PAElementVisit(struct PAElement Element);
 DllExport PABool PAElementIsVisited(struct PAElement Element);
 DllExport void PAElementReset(struct PAElement Element);
+DllExport struct PAElement PAElementGetWithAddress(UIntPtr address);
 DllExport struct PAElement PAElementPerformRuin(struct PAElement PA);
 DllExport struct PAElement PAElementPerformDelete(struct PAElement PA);
 DllExport struct PAElement PAElementPerformCopy(struct PAElement from, struct PAElement to);

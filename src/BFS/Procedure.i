@@ -1,10 +1,10 @@
-# 1 "src/BFS/Procedure.c"
+# 1 "./src/BFS/Procedure.c"
 # 1 "<built-in>" 1
 # 1 "<built-in>" 3
 # 466 "<built-in>" 3
 # 1 "<command line>" 1
 # 1 "<built-in>" 2
-# 1 "src/BFS/Procedure.c" 2
+# 1 "./src/BFS/Procedure.c" 2
 
 
 # 1 "./include/types.h" 1
@@ -14,423 +14,6 @@
 
 # 1 "./include/defs.h" 1
 # 6 "./include/types.h" 2
-# 15 "./include/types.h"
-typedef int ArrayListObject;
-
-
-
-
-
-typedef long ArrayListOffset;
-typedef int ArrayListPosition;
-
-
-
-
-typedef int ArrayListCount;
-
-
-
-
-typedef int ArrayListValue;
-
-
-
-
-
-
-struct ArrayListPosition {
-    ArrayListPosition position;
-};
-
-struct ArrayList {
-
-    ArrayListObject elements[4];
-    ArrayListPosition place;
-
-    ArrayListCount count;
-
-
-};
-# 69 "./include/types.h"
-typedef int PAValue;
-typedef int PABool;
-typedef int PAResult;
-typedef int ArrayListSize;
-typedef int PAData;
-typedef int PAStatus;
-typedef int PAResult;
-# 88 "./include/types.h"
-struct PANumber;
-# 105 "./include/types.h"
-struct Adapter;
-struct PADestination;
-struct PAArrow;
-
-
-
-
-struct PAData;
-
-struct PANormalTree;
-struct Adaptee;
-
-
-
-
-struct PAResource;
-struct PACount;
-struct PANormalTree;
-struct PATransposeTree;
-
-
-
-
-
-struct PASize;
-struct PAInput;
-struct PAOutput;
-
-struct PAData;
-
-struct List;
-struct PAList;
-
-
-
-
-
-struct PAElement;
-struct PADestination;
-struct PAPair;
-struct PAArrow;
-struct BFSInput;
-struct BFSRecord;
-struct BFSOutput;
-struct PASeries;
-struct PATree;
-struct PALink;
-struct PAInt;
-# 163 "./include/types.h"
-struct AdapterTarget;
-struct AdapterClient;
-struct Adapter;
-
-
-struct Adaptee;
-
-struct Adapter;
-struct IteratorClient;
-struct Target;
-struct Builder;
-struct Director;
-struct NormalTree;
-struct Product ;
-struct TransposeTree;
-struct IteratorAggregate;
-struct IteratorConcreteAggregate;
-struct IteratorConcreteIterator;
-struct IteratorIterator ;
-struct BuilderClient ;
-struct BFSProcedure;
-struct Input;
-struct Algorithm;
-struct Output;
-struct FlyweightClient;
-struct FlyweightFlyweightFactory;
-struct FlyweightConcreteFlyweight;
-struct FlyweightUnsharedConcreteFlyweight;
-struct FlyweightFlyweight;
-struct BridgeAbstraction;
-struct BridgeClient;
-struct BridgeConcreteImplementorA;
-struct BridgeConcreteImplementorB;
-struct BridgeImplementor;
-struct PrototypePrototype;
-struct PrototypeClient;
-struct PANumber {
-
-
- PAValue val;
-
-};
-struct PrototypeConcretePrototype1;
-struct PrototypeConcretePrototype2;
-struct Facade;
-# 223 "./include/types.h"
-struct Input {
- ;
-};
-struct Algorithm {
- struct Input input;
-};
-# 237 "./include/types.h"
-struct PASize {
- int digits;
- int value;
- int size;
-};
-struct PAResource {
-
-
-
- struct PANumber value;
- struct PASize size;
-
-};
-struct PAStatus {
- PAValue visited;
-};
-struct PAData {
- struct PAResource resource;
-
-};
-
-
-struct PAElement {
-
- struct PAData data;
-
- PAStatus status;
-
- struct PANumber index;
-
-
-};
-struct PAFeature {
- PAValue kind;
-};
-
-struct PACount {
-
- struct PANumber number;
-};
-
-
-struct PASeries {
- struct PACount m;
- void* adj;
-
-
-};
-struct PAList {
- struct PACount n;
- void* neigh;
-
-
-
-};
-struct FlyweightFlyweightClient {
-
-
- struct PASeries series;
-};
-struct FlyweightFlyweight {
- struct PAElement allState;
-
-};
-struct FlyweightFlyweightFactory {
- struct FlyweightFlyweight flyweight;
-
-};
-struct FlyweightConcreteFlyweight {
- struct PAList list;
-
-};
-struct FlyweightUnsharedConcreteFlyweight {
- struct PASeries intrinsicState;
-
-};
-typedef struct PATree {
- struct PACount n;
- struct PACount m;
- struct PAElement source;
- struct PAList adj;
-}* PATree;
-struct BridgeAbstraction {
- struct PAElement elements[4];
-};
-struct BridgeClient{
- struct PATree tree;
-};
-struct BridgeConcreteImplementorA {
- struct ArrayList list;
-};
-struct BridgeConcreteImplementorB {
-};
-# 338 "./include/types.h"
-struct PAInput {
- struct PACount n;
- struct PACount m;
- struct PAElement source;
- struct PAList adj;
-};
-struct BFSRecord {
- struct PACount n;
- struct PAList d;
-};
-struct PAOutput {
- struct BFSRecord result;
-};
-struct PADestination {
-    struct PAElement element;
-};
-struct PAPair {
- struct PAElement node;
- struct PAElement neigh;
-
-};
-struct PAArrow {
- struct PAPair p;
-};
-struct BFSInput {
- struct PACount n;
- struct PACount m;
- struct PAElement source;
-};
-struct BFSOutput {
- struct BFSRecord result;
-};
-struct Output {
-
-
- };
-
-
-
-
-struct PALink {
- struct PAPair p;
-
-};
-
-
-
-struct PANormalTree {
- struct PATree adj;
-
-};
-struct PATransposeTree {
- struct PATree adj_trans;
-
-};
-struct FactoryProduct1 {
- struct PANormalTree tree;
-};
-struct FactoryProduct2 {
- struct PATransposeTree trans;
-};
-
-struct FactoryConcreteProduct
-{
- struct PANormalTree tree;
-};
-struct FactoryConcreteCreator {
-
- struct PANormalTree tree;
-};
-struct FactoryConcreteCreator2 {
-
- struct PATransposeTree tree;
-};
-struct FactoryCreator
-{
- struct PANormalTree normalTree;
- struct PATransposeTree transposeTree;
-};
-struct FlyWeight {
- PAValue todo;
-};
-struct Adaptee {
- struct ArrayList list;
-};
-struct Adapter {
- struct Adaptee adaptee;
-
-};
-struct IteratorClient {
- struct PATree tree;
-};
-struct AdapterTarget {
- struct PAList list;
-
-};
-struct AdapterClient {
- struct AdapterTarget target;
-};
-struct BuilderProduct {
- struct PATree tree;
-};
-struct Builder {
-
-
- struct BuilderProduct product;
-};
-struct Director {
- struct Builder builder;
-};
-struct IteratorIterator {
- struct PAList series;
-};
-struct IteratorAggregate {
- struct IteratorIterator iterator;
-};
-struct ConcreteBuilder {
- struct Builder builder;
-};
-struct IteratorConcreteIterator {
- PAValue position;
-};
-struct IteratorConcreteAggregate {
- struct IteratorConcreteIterator iterator;
-};
-
-
-struct PrototypePrototype {
- struct PASeries adj;
-};
-struct PrototypeClient {
- struct PrototypePrototype prototype;
-};
-struct PrototypeConcretePrototype1 {
- struct PASeries adj;
-};
-struct PrototypeConcretePrototype2 {
- struct PASeries adj_trans;
-};
-struct BFSProcedure {
-
- struct BFSInput input;
- struct PAList adj;
-
-
-};
-struct Facade {
- struct PASeries series;
- struct PACount size;
- struct PAList list;
- struct PAElement element;
- struct PALink link;
- struct PAData data;
- struct FactoryCreator factory;
-};
-# 4 "src/BFS/Procedure.c" 2
-# 1 "./include/Algorithm.h" 1
-
-
-
-
-
-
-
-
-# 1 "./include/Input.h" 1
-
-
-
-
-
-
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
 # 58 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 1 3 4
@@ -1869,6 +1452,445 @@ unsigned long long
 
 extern char * suboptarg;
 # 59 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 2 3 4
+# 7 "./include/types.h" 2
+
+
+
+
+
+typedef void* UIntPtr;
+typedef void* PAAdress;
+
+
+
+
+typedef int ArrayListObject;
+
+
+
+
+
+typedef long ArrayListOffset;
+typedef int ArrayListPosition;
+
+
+
+
+
+typedef int ArrayListCount;
+
+
+
+
+
+typedef int ArrayListValue;
+
+
+
+
+
+
+struct ArrayListPosition {
+    ArrayListPosition position;
+};
+
+struct ArrayList {
+
+    ArrayListObject elements[4];
+    ArrayListPosition place;
+
+    ArrayListCount count;
+
+
+};
+# 74 "./include/types.h"
+typedef int PAValue;
+typedef int PABool;
+typedef int PAResult;
+typedef int ArrayListSize;
+typedef int PAData;
+typedef int PAStatus;
+typedef int PAResult;
+# 93 "./include/types.h"
+struct PANumber;
+# 110 "./include/types.h"
+struct Adapter;
+struct PADestination;
+struct PAArrow;
+
+
+
+
+struct PAData;
+
+struct PANormalTree;
+struct Adaptee;
+
+
+
+
+struct PAResource;
+struct PACount;
+struct PANormalTree;
+struct PATransposeTree;
+
+
+
+
+
+struct PASize;
+struct PAInput;
+struct PAOutput;
+struct PAObject;
+
+struct PAData;
+
+struct List;
+struct PAList;
+
+
+
+
+
+struct PAElement;
+struct PADestination;
+struct PAPair;
+struct PAArrow;
+struct BFSInput;
+struct BFSRecord;
+struct BFSOutput;
+struct PASeries;
+struct PATree;
+struct PALink;
+struct PAInt;
+# 169 "./include/types.h"
+struct AdapterTarget;
+struct AdapterClient;
+struct Adapter;
+
+
+struct Adaptee;
+
+struct Adapter;
+struct IteratorClient;
+struct Target;
+struct Builder;
+struct Director;
+struct NormalTree;
+struct Product ;
+struct TransposeTree;
+struct IteratorAggregate;
+struct IteratorConcreteAggregate;
+struct IteratorConcreteIterator;
+struct IteratorIterator ;
+struct BuilderClient ;
+struct BFSProcedure;
+struct Input;
+struct Algorithm;
+struct Output;
+struct FlyweightClient;
+struct FlyweightFlyweightFactory;
+struct FlyweightConcreteFlyweight;
+struct FlyweightUnsharedConcreteFlyweight;
+struct FlyweightFlyweight;
+struct BridgeAbstraction;
+struct BridgeClient;
+struct BridgeConcreteImplementorA;
+struct BridgeConcreteImplementorB;
+struct BridgeImplementor;
+struct PrototypePrototype;
+struct PrototypeClient;
+struct PANumber {
+
+
+ PAValue val;
+
+};
+struct PrototypeConcretePrototype1;
+struct PrototypeConcretePrototype2;
+struct Facade;
+# 229 "./include/types.h"
+struct Input {
+ ;
+};
+struct Algorithm {
+ struct Input input;
+};
+# 248 "./include/types.h"
+struct PASize {
+
+ size_t size;
+ char* value;
+ char* digits;
+};
+struct PAResource {
+
+
+
+ struct PANumber value;
+ struct PASize size;
+
+};
+struct PAStatus {
+ PAValue visited;
+};
+struct PAData {
+ struct PAResource resource;
+
+};
+
+
+struct PAElement {
+
+ struct PAData data;
+
+ PAStatus status;
+
+ struct PANumber index;
+
+
+};
+struct PAFeature {
+ PAValue kind;
+};
+
+struct PACount {
+
+ struct PANumber number;
+};
+
+
+struct PASeries {
+ struct PACount m;
+ void* adj;
+
+
+};
+struct PAList {
+ struct PACount n;
+ void* neigh;
+
+
+
+};
+struct FlyweightFlyweightClient {
+
+
+ struct PASeries series;
+};
+struct FlyweightFlyweight {
+ struct PAElement allState;
+
+};
+struct FlyweightFlyweightFactory {
+ struct FlyweightFlyweight flyweight;
+
+};
+struct FlyweightConcreteFlyweight {
+ struct PAList list;
+
+};
+struct FlyweightUnsharedConcreteFlyweight {
+ struct PASeries intrinsicState;
+
+};
+struct PAObject
+{
+ UIntPtr address;
+
+};
+struct PATree {
+ struct PACount n;
+ struct PACount m;
+ struct PAElement source;
+ struct PAList adj;
+};
+struct BridgeAbstraction {
+ struct PAElement elements[4];
+};
+struct BridgeClient{
+ struct PATree tree;
+};
+struct BridgeConcreteImplementorA {
+ struct ArrayList list;
+};
+struct BridgeConcreteImplementorB {
+};
+# 355 "./include/types.h"
+struct PAInput {
+ struct PACount n;
+ struct PACount m;
+ struct PAElement source;
+ struct PAList adj;
+};
+struct BFSRecord {
+ struct PACount n;
+ struct PAList d;
+};
+struct PAOutput {
+ struct BFSRecord result;
+};
+struct PADestination {
+    struct PAElement element;
+};
+struct PAPair {
+ struct PAElement node;
+ struct PAElement neigh;
+
+};
+struct PAArrow {
+ struct PAPair p;
+};
+struct BFSInput {
+ struct PACount n;
+ struct PACount m;
+ struct PAElement source;
+};
+struct BFSOutput {
+ struct BFSRecord result;
+};
+struct Output {
+
+
+ };
+
+
+
+
+struct PALink {
+ struct PAPair p;
+
+};
+
+
+
+struct PANormalTree {
+ struct PATree adj;
+
+};
+struct PATransposeTree {
+ struct PATree adj_trans;
+
+};
+
+struct FactoryProduct1 {
+ struct PANormalTree tree;
+};
+struct FactoryProduct2 {
+ struct PATransposeTree trans;
+};
+
+struct FactoryConcreteProduct
+{
+ struct PANormalTree tree;
+};
+struct FactoryConcreteCreator {
+
+ struct PANormalTree tree;
+};
+struct FactoryConcreteCreator2 {
+
+ struct PATransposeTree tree;
+};
+struct FactoryCreator
+{
+ struct PANormalTree normalTree;
+ struct PATransposeTree transposeTree;
+};
+struct FlyWeight {
+ PAValue todo;
+};
+struct Adaptee {
+ struct ArrayList list;
+};
+struct Adapter {
+ struct Adaptee adaptee;
+
+};
+struct IteratorClient {
+ struct PATree tree;
+};
+struct AdapterTarget {
+ struct PAList list;
+
+};
+struct AdapterClient {
+ struct AdapterTarget target;
+};
+struct BuilderProduct {
+ struct PATree tree;
+};
+struct Builder {
+
+
+ struct BuilderProduct product;
+};
+struct Director {
+ struct Builder builder;
+};
+struct IteratorIterator {
+ struct PAList series;
+};
+struct IteratorAggregate {
+ struct IteratorIterator iterator;
+};
+struct ConcreteBuilder {
+ struct Builder builder;
+};
+struct IteratorConcreteIterator {
+ PAValue position;
+};
+struct IteratorConcreteAggregate {
+ struct IteratorConcreteIterator iterator;
+};
+
+
+struct PrototypePrototype {
+ struct PASeries adj;
+};
+struct PrototypeClient {
+ struct PrototypePrototype prototype;
+};
+struct PrototypeConcretePrototype1 {
+ struct PASeries adj;
+};
+struct PrototypeConcretePrototype2 {
+ struct PASeries adj_trans;
+};
+struct BFSProcedure {
+
+ struct BFSInput input;
+ struct PAList adj;
+
+
+};
+struct Facade {
+ struct PASeries series;
+ struct PACount size;
+ struct PAList list;
+ struct PAElement element;
+ struct PALink link;
+ struct PAData data;
+ struct FactoryCreator factory;
+};
+# 4 "./src/BFS/Procedure.c" 2
+# 1 "./include/Algorithm.h" 1
+
+
+
+
+
+
+
+
+# 1 "./include/Input.h" 1
+
+
+
+
+
+
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
 # 8 "./include/Input.h" 2
 
 
@@ -1889,7 +1911,7 @@ extern char * suboptarg;
           struct Algorithm AlgorithmDelete(struct Algorithm);
           struct Algorithm AlgorithmCopy(struct Algorithm from, struct Algorithm to);
           struct Output AlgorithmPerformRun(struct Input);
-# 5 "src/BFS/Procedure.c" 2
+# 5 "./src/BFS/Procedure.c" 2
 
 
 
@@ -2115,7 +2137,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           PAResult PATreePerformDelete(struct PATree PA);
           PAResult PATreeOperatorEqual(struct PATree one, struct PATree other);
           PAResult PATreeOperatorNotEqual(struct PATree one, struct PATree other);
-# 9 "src/BFS/Procedure.c" 2
+# 9 "./src/BFS/Procedure.c" 2
 # 1 "./include/PA/Element.h" 1
 # 12 "./include/PA/Element.h"
           struct PAElement PAElementPerformConstruct();
@@ -2123,6 +2145,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           void PAElementVisit(struct PAElement Element);
           PABool PAElementIsVisited(struct PAElement Element);
           void PAElementReset(struct PAElement Element);
+          struct PAElement PAElementGetWithAddress(UIntPtr address);
           struct PAElement PAElementPerformRuin(struct PAElement PA);
           struct PAElement PAElementPerformDelete(struct PAElement PA);
           struct PAElement PAElementPerformCopy(struct PAElement from, struct PAElement to);
@@ -2130,7 +2153,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           PAResult PAElementOperatorEqual(struct PAElement one, struct PAElement other);
           PAResult PAElementOperatorGreater(struct PAElement one, struct PAElement other);
           PAResult PAElementOperatorNotEqual(struct PAElement one, struct PAElement other);
-# 10 "src/BFS/Procedure.c" 2
+# 10 "./src/BFS/Procedure.c" 2
 # 1 "./include/BFS/Procedure.h" 1
 
 
@@ -2147,7 +2170,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
           int BFSProcedureRuin();
           int BFSProcedureSubroutine();
-# 11 "src/BFS/Procedure.c" 2
+# 11 "./src/BFS/Procedure.c" 2
 
 # 1 "./include/PA/Input.h" 1
 
@@ -2165,8 +2188,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           PAResult PAInputPerformDelete(struct PAInput PA);
           PAResult PAInputOperatorEqual(struct PAInput one, struct PAInput other);
           PAResult PAInputOperatorNotEqual(struct PAInput one, struct PAInput other);
-# 13 "src/BFS/Procedure.c" 2
-# 26 "src/BFS/Procedure.c"
+# 13 "./src/BFS/Procedure.c" 2
+# 26 "./src/BFS/Procedure.c"
 int BFS()
 {
     int result;

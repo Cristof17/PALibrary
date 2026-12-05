@@ -5,11 +5,6 @@
 _PADataPerformConstruct:                ; @PADataPerformConstruct
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #16
-	.cfi_def_cfa_offset 16
-	ldr	x0, [sp]
-	ldr	x1, [sp, #8]
-	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -18,20 +13,24 @@ _PADataPerformConstruct:                ; @PADataPerformConstruct
 _PADataPerformInit:                     ; @PADataPerformInit
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #64
-	.cfi_def_cfa_offset 64
-	str	x0, [sp, #32]
-	str	x1, [sp, #40]
-	str	w2, [sp, #28]
-	ldr	q0, [sp, #32]
+	sub	sp, sp, #48
+	.cfi_def_cfa_offset 48
+	mov	x9, x0
+	str	x9, [sp, #40]
+	str	w1, [sp, #36]
+	ldr	q0, [x0]
 	str	q0, [sp]
+	ldr	q0, [x0, #16]
+	str	q0, [sp, #16]
 	ldr	q0, [sp]
-	str	q0, [sp, #32]
-	ldr	q0, [sp, #32]
-	str	q0, [sp, #48]
-	ldr	x0, [sp, #48]
-	ldr	x1, [sp, #56]
-	add	sp, sp, #64
+	str	q0, [x0]
+	ldr	q0, [sp, #16]
+	str	q0, [x0, #16]
+	ldr	q0, [x0]
+	str	q0, [x8]
+	ldr	q0, [x0, #16]
+	str	q0, [x8, #16]
+	add	sp, sp, #48
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -40,21 +39,25 @@ _PADataPerformInit:                     ; @PADataPerformInit
 _PADataPerformCopy:                     ; @PADataPerformCopy
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #64
-	.cfi_def_cfa_offset 64
-	str	x0, [sp, #32]
-	str	x1, [sp, #40]
-	str	x2, [sp, #16]
-	str	x3, [sp, #24]
-	ldr	q0, [sp, #32]
+	sub	sp, sp, #48
+	.cfi_def_cfa_offset 48
+	mov	x9, x0
+	str	x9, [sp, #40]
+	mov	x9, x1
+	str	x9, [sp, #32]
+	ldr	q0, [x0]
 	str	q0, [sp]
-	ldr	q0, [sp]
+	ldr	q0, [x0, #16]
 	str	q0, [sp, #16]
+	ldr	q0, [sp]
+	str	q0, [x1]
 	ldr	q0, [sp, #16]
-	str	q0, [sp, #48]
-	ldr	x0, [sp, #48]
-	ldr	x1, [sp, #56]
-	add	sp, sp, #64
+	str	q0, [x1, #16]
+	ldr	q0, [x1]
+	str	q0, [x8]
+	ldr	q0, [x1, #16]
+	str	q0, [x8, #16]
+	add	sp, sp, #48
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -63,14 +66,12 @@ _PADataPerformCopy:                     ; @PADataPerformCopy
 _PADataOperatorLess:                    ; @PADataOperatorLess
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #48
-	.cfi_def_cfa_offset 48
-	str	x0, [sp, #32]
-	str	x1, [sp, #40]
-	str	x2, [sp, #16]
-	str	x3, [sp, #24]
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #24]
+	str	x1, [sp, #16]
 	ldr	w0, [sp, #12]
-	add	sp, sp, #48
+	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -79,14 +80,12 @@ _PADataOperatorLess:                    ; @PADataOperatorLess
 _PADataOperatorEqual:                   ; @PADataOperatorEqual
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #48
-	.cfi_def_cfa_offset 48
-	str	x0, [sp, #32]
-	str	x1, [sp, #40]
-	str	x2, [sp, #16]
-	str	x3, [sp, #24]
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #24]
+	str	x1, [sp, #16]
 	ldr	w0, [sp, #12]
-	add	sp, sp, #48
+	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -95,14 +94,12 @@ _PADataOperatorEqual:                   ; @PADataOperatorEqual
 _PADataOperatorGreater:                 ; @PADataOperatorGreater
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #48
-	.cfi_def_cfa_offset 48
-	str	x0, [sp, #32]
-	str	x1, [sp, #40]
-	str	x2, [sp, #16]
-	str	x3, [sp, #24]
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #24]
+	str	x1, [sp, #16]
 	ldr	w0, [sp, #12]
-	add	sp, sp, #48
+	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -111,14 +108,12 @@ _PADataOperatorGreater:                 ; @PADataOperatorGreater
 _PADataOperatorNotEqual:                ; @PADataOperatorNotEqual
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #48
-	.cfi_def_cfa_offset 48
-	str	x0, [sp, #32]
-	str	x1, [sp, #40]
-	str	x2, [sp, #16]
-	str	x3, [sp, #24]
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #24]
+	str	x1, [sp, #16]
 	ldr	w0, [sp, #12]
-	add	sp, sp, #48
+	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -127,15 +122,15 @@ _PADataOperatorNotEqual:                ; @PADataOperatorNotEqual
 _PADataPerformRuin:                     ; @PADataPerformRuin
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp]
-	str	x1, [sp, #8]
-	ldr	q0, [sp]
-	str	q0, [sp, #16]
-	ldr	x0, [sp, #16]
-	ldr	x1, [sp, #24]
-	add	sp, sp, #32
+	sub	sp, sp, #16
+	.cfi_def_cfa_offset 16
+	mov	x9, x0
+	str	x9, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x8]
+	ldr	q0, [x0, #16]
+	str	q0, [x8, #16]
+	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -144,15 +139,15 @@ _PADataPerformRuin:                     ; @PADataPerformRuin
 _PADataPerformDelete:                   ; @PADataPerformDelete
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp]
-	str	x1, [sp, #8]
-	ldr	q0, [sp]
-	str	q0, [sp, #16]
-	ldr	x0, [sp, #16]
-	ldr	x1, [sp, #24]
-	add	sp, sp, #32
+	sub	sp, sp, #16
+	.cfi_def_cfa_offset 16
+	mov	x9, x0
+	str	x9, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x8]
+	ldr	q0, [x0, #16]
+	str	q0, [x8, #16]
+	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function

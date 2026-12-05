@@ -8,7 +8,6 @@
 #include <defs.h>
 #include <types.h>
 
-
 DllExport struct PACount PACountPerformConstruct();
 DllExport struct PACount PACountPerformInit(struct PACount Count, PAValue Number);
 DllExport struct PACount PACountPerformCopy(struct PACount from, struct PACount to);

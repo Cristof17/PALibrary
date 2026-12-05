@@ -34,7 +34,7 @@ _PATreePerformInit:                     ; @PATreePerformInit
 	mov	x8, x1
 	str	x8, [sp, #32]
 	str	x5, [sp, #24]
-	mov	x2, #48                         ; =0x30
+	mov	x2, #64                         ; =0x40
 	bl	_memcpy
 	ldp	x29, x30, [sp, #64]             ; 16-byte Folded Reload
 	add	sp, sp, #80
@@ -58,7 +58,7 @@ _PATreePerformCopy:                     ; @PATreePerformCopy
 	stur	x8, [x29, #-8]
 	mov	x8, x1
 	str	x8, [sp, #16]
-	mov	x2, #48                         ; =0x30
+	mov	x2, #64                         ; =0x40
 	bl	_memcpy
 	ldp	x29, x30, [sp, #32]             ; 16-byte Folded Reload
 	add	sp, sp, #48

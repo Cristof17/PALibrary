@@ -17,9 +17,9 @@ _PATransposeTreePerformConstruct:       ; @PATransposeTreePerformConstruct
 _PATransposeTreePerformInit:            ; @PATransposeTreePerformInit
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #96
-	stp	x29, x30, [sp, #80]             ; 16-byte Folded Spill
-	add	x29, sp, #80
+	sub	sp, sp, #112
+	stp	x29, x30, [sp, #96]             ; 16-byte Folded Spill
+	add	x29, sp, #96
 	.cfi_def_cfa w29, 16
 	.cfi_offset w30, -8
 	.cfi_offset w29, -16
@@ -32,10 +32,10 @@ _PATransposeTreePerformInit:            ; @PATransposeTreePerformInit
 	mov	x9, x1
 	stur	x9, [x29, #-8]
 	stur	x8, [x29, #-16]
-	mov	x2, #48                         ; =0x30
+	mov	x2, #64                         ; =0x40
 	bl	_memcpy
-	ldp	x29, x30, [sp, #80]             ; 16-byte Folded Reload
-	add	sp, sp, #96
+	ldp	x29, x30, [sp, #96]             ; 16-byte Folded Reload
+	add	sp, sp, #112
 	ret
 	.cfi_endproc
                                         ; -- End function

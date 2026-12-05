@@ -3,11 +3,14 @@
 #define INCLUDE_TYPES_H_	1
 
 #include <defs.h>
+#include <stdlib.h>
 
 #ifdef _WIN95
 #else
 #endif
 
+typedef void* UIntPtr;
+typedef void* PAAdress;
 // typedef int ArrayListSize;
 #ifdef _64BIT
 typedef long ArrayListObject;
@@ -21,11 +24,13 @@ typedef long ArrayListOffset;
 typedef long ArrayListOffset;
 typedef int ArrayListPosition;
 #endif
+
 #ifdef _64BIT
 typedef long ArrayListCount;
 #else
 typedef int ArrayListCount;
 #endif
+
 #ifdef _64BIT
 typedef long ArrayListValue;
 #else
@@ -94,7 +99,7 @@ struct PANumber;
 // typedef int ArrayListSize;
 // typedef int ArrayListObject;
 // typedef int ArrayListPosition;
-#endif //WIN95
+// #endif //WIN95
 // struct Client;
 //struct Client;
 // struct Builder;
@@ -129,6 +134,7 @@ struct PATransposeTree;
 struct PASize;
 struct PAInput;
 struct PAOutput;
+struct PAObject;
 // struct PAResource;
 struct PAData;
 // struct PAValue;
@@ -234,10 +240,16 @@ struct Algorithm {
 // 	struct ArrayListPosition place;
 // 	int objects[SIZE];
 // };
+// struct PASize {
+// 	int digits;
+// 	int value;
+// 	int size;
+// };
 struct PASize {
-	int digits;
-	int value;
-	int size;
+
+ size_t size;
+ char* value;
+ char* digits;
 };
 struct PAResource {
 	// struct
@@ -310,12 +322,17 @@ struct FlyweightUnsharedConcreteFlyweight {
 	struct PASeries intrinsicState;
 	//PAInt todo;
 };
-typedef struct PATree  {
+struct PAObject
+{
+	UIntPtr address;
+	// long address;
+};
+struct PATree  {
 	struct PACount n;
 	struct PACount m;
 	struct PAElement source;
 	struct PAList adj;
-}* PATree;
+};
 struct BridgeAbstraction {
 	struct PAElement elements[SIZE];
 };
@@ -390,6 +407,7 @@ struct PATransposeTree {
 	struct PATree adj_trans;
 	//struct PAList adj_trans;
 };
+
 struct FactoryProduct1 {
 	struct PANormalTree tree;
 };
@@ -490,4 +508,5 @@ struct Facade {
 	struct PAData data;
 	struct FactoryCreator factory;
 };
+#endif
 #endif

@@ -8,6 +8,13 @@ DllExport struct PAElement PAElementPerformConstruct()
     struct PAElement temp;
     return temp;
 }
+DllExport struct PAElement PAElementGetWithAddress(UIntPtr address)
+{
+    struct PAElement temp;
+    temp.index = ((struct PAElement *)address)->index;
+    temp.status = ((struct PAElement *)address)->status;
+    return temp;
+}
 DllExport struct PAElement PAElementPerformInit(struct PAElement Element, PAData Value, PAStatus Value2)
 {
     struct PAElement temp;

@@ -32,7 +32,7 @@ _PALinkPerformCopy:                     ; @PALinkPerformCopy
 	mov	x9, x1
 	stur	x9, [x29, #-8]
 	str	x8, [sp, #16]
-	mov	x2, #48                         ; =0x30
+	mov	x2, #80                         ; =0x50
 	bl	_memcpy
 	ldp	x29, x30, [sp, #32]             ; 16-byte Folded Reload
 	add	sp, sp, #48
@@ -55,7 +55,7 @@ _PALinkPerformDelete:                   ; @PALinkPerformDelete
 	ldr	x0, [sp]                        ; 8-byte Folded Reload
 	mov	x8, x1
 	str	x8, [sp, #8]
-	mov	x2, #48                         ; =0x30
+	mov	x2, #80                         ; =0x50
 	bl	_memcpy
 	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
 	add	sp, sp, #32

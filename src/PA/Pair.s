@@ -18,9 +18,9 @@ _PAPairPerformConstruct:                ; @PAPairPerformConstruct
 _PAPairPerformInit:                     ; @PAPairPerformInit
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #112
-	stp	x29, x30, [sp, #96]             ; 16-byte Folded Spill
-	add	x29, sp, #96
+	sub	sp, sp, #144
+	stp	x29, x30, [sp, #128]            ; 16-byte Folded Spill
+	add	x29, sp, #128
 	.cfi_def_cfa w29, 16
 	.cfi_offset w30, -8
 	.cfi_offset w29, -16
@@ -31,15 +31,15 @@ _PAPairPerformInit:                     ; @PAPairPerformInit
 	stur	x1, [x29, #-16]
 	stur	x2, [x29, #-24]
 	add	x1, sp, #24
-	mov	x2, #48                         ; =0x30
+	mov	x2, #80                         ; =0x50
 	str	x2, [sp, #16]                   ; 8-byte Folded Spill
 	bl	_memcpy
 	ldr	x0, [sp]                        ; 8-byte Folded Reload
 	ldr	x1, [sp, #8]                    ; 8-byte Folded Reload
 	ldr	x2, [sp, #16]                   ; 8-byte Folded Reload
 	bl	_memcpy
-	ldp	x29, x30, [sp, #96]             ; 16-byte Folded Reload
-	add	sp, sp, #112
+	ldp	x29, x30, [sp, #128]            ; 16-byte Folded Reload
+	add	sp, sp, #144
 	ret
 	.cfi_endproc
                                         ; -- End function
@@ -72,7 +72,7 @@ _PAPairPerformRuin:                     ; @PAPairPerformRuin
 	ldr	x0, [sp]                        ; 8-byte Folded Reload
 	mov	x8, x1
 	str	x8, [sp, #8]
-	mov	x2, #48                         ; =0x30
+	mov	x2, #80                         ; =0x50
 	bl	_memcpy
 	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
 	add	sp, sp, #32

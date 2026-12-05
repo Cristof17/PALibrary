@@ -13,9 +13,9 @@ _PAInputPerformConstruct:               ; @PAInputPerformConstruct
 _PAInputPerformInit:                    ; @PAInputPerformInit
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #112
-	stp	x29, x30, [sp, #96]             ; 16-byte Folded Spill
-	add	x29, sp, #96
+	sub	sp, sp, #128
+	stp	x29, x30, [sp, #112]            ; 16-byte Folded Spill
+	add	x29, sp, #112
 	.cfi_def_cfa w29, 16
 	.cfi_offset w30, -8
 	.cfi_offset w29, -16
@@ -29,15 +29,15 @@ _PAInputPerformInit:                    ; @PAInputPerformInit
 	stur	x8, [x29, #-16]
 	stur	x3, [x29, #-24]
 	add	x1, sp, #24
-	mov	x2, #48                         ; =0x30
+	mov	x2, #64                         ; =0x40
 	str	x2, [sp, #16]                   ; 8-byte Folded Spill
 	bl	_memcpy
 	ldr	x0, [sp]                        ; 8-byte Folded Reload
 	ldr	x1, [sp, #8]                    ; 8-byte Folded Reload
 	ldr	x2, [sp, #16]                   ; 8-byte Folded Reload
 	bl	_memcpy
-	ldp	x29, x30, [sp, #96]             ; 16-byte Folded Reload
-	add	sp, sp, #112
+	ldp	x29, x30, [sp, #112]            ; 16-byte Folded Reload
+	add	sp, sp, #128
 	ret
 	.cfi_endproc
                                         ; -- End function
