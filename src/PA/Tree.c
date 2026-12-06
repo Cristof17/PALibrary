@@ -14,20 +14,20 @@
 #endif
 #include <types.h>
 
-DllExport struct PATree PATreePerformConstruct()
+DllExport struct PATree PAAllocateTree()
 {
     struct PATree temp;
     return temp;
 }
-DllExport struct PATree PATreePerformInit(struct PATree tree, struct PACount N, struct PACount M, struct PAList adj, struct PAElement source)
+DllExport struct PATree PAInitialiseTree(struct PATree tree, struct PACount N, struct PACount M, struct PAList adj, struct PAElement source)
 {
     return tree;
 }
-DllExport struct PATree PATreePerformCopy(struct PATree from, struct PATree to)
+DllExport struct PATree PACopyTree(struct PATree from, struct PATree to)
 {
     return to;
 }
-DllExport PAResult PATreePerformDelete(struct PATree PA)
+DllExport PAResult PADeleteTree(struct PATree PA)
 {
     PAResult result;
     result = PARESULT_SUCCESS;

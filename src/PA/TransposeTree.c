@@ -14,24 +14,24 @@
 #include <PA\Memory.h>
 #include <PA\Size.h>
 #endif
-DllExport struct PATransposeTree PATransposeTreePerformConstruct(struct PATree rtree)
+DllExport struct PATransposeTree PAAllocateTransposeTree(struct PATree rtree)
 {
     struct PATransposeTree transposeTree;
     return transposeTree;
 }
 
-DllExport struct PATransposeTree PATransposeTreePerformInit(struct PATransposeTree TransposeTree, struct PATree Value)
+DllExport struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree TransposeTree, struct PATree Value)
 {
     struct PATransposeTree tree;
     return TransposeTree;
     // return TransposeTree;
 }
-DllExport struct PATransposeTree PATransposeTreePerformCopy(struct PATransposeTree from, struct PATransposeTree to)
+DllExport struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to)
 {
     struct PATransposeTree copy;
     return copy;
 }
-DllExport PAResult PATransposeTreeRuin(struct PATransposeTree PA)
+DllExport PAResult PARuinTransposeTree(struct PATransposeTree PA)
 {
     // int retutrn
     // int returncode;
@@ -45,7 +45,7 @@ DllExport PAResult PATransposeTreeRuin(struct PATransposeTree PA)
     return returnCode;
     // return returnCode;
 }
-DllExport PAResult PATransposeTreePerformRuin(struct PATransposeTree PA)
+DllExport PAResult PARuinTransposeTree(struct PATransposeTree PA)
 {
     int returnCode;
     // free(PA);

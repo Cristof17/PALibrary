@@ -15,15 +15,15 @@
 #endif
 
 // DllExport struct PALink* PALinkCreate(struct )
-DllExport struct PALink PALinkPerformConstruct(struct PAPair p)
+DllExport struct PALink PAAllocateLink(struct PAPair p)
 {
     struct PALink link;
     return link;
 }
-DllExport struct PALink PALinkPerformCopy(struct PALink from, struct PALink to)
+DllExport struct PALink PACopyLink(struct PALink from, struct PALink to)
 {  
     return from;
 }
-DllExport struct PALink PALinkPerformDelete(struct PALink PA){
+DllExport struct PALink PADeleteLink(struct PALink PA){
     return PA;
 }

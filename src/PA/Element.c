@@ -3,19 +3,19 @@
 #include <defs.h>
 #include <types.h>
 
-DllExport struct PAElement PAElementPerformConstruct()
+DllExport struct PAElement PAAllocateElement()
 {
     struct PAElement temp;
     return temp;
 }
-DllExport struct PAElement PAElementGetWithAddress(UIntPtr address)
+DllExport struct PAElement PAGetElementWithAddress(UIntPtr address)
 {
     struct PAElement temp;
     temp.index = ((struct PAElement *)address)->index;
     temp.status = ((struct PAElement *)address)->status;
     return temp;
 }
-DllExport struct PAElement PAElementPerformInit(struct PAElement Element, PAData Value, PAStatus Value2)
+DllExport struct PAElement PAInitialiseElement(struct PAElement Element, PAData Value, PAStatus Value2)
 {
     struct PAElement temp;
     temp = Element;
@@ -24,7 +24,7 @@ DllExport struct PAElement PAElementPerformInit(struct PAElement Element, PAData
     Element = temp;
     return Element;
 }
-DllExport void PAElementCauseVisit(struct PAElement Element)
+DllExport void PAElementVisit(struct PAElement Element)
 {
     Element.status = TRUE;
     return;
@@ -33,12 +33,12 @@ DllExport PABool PAElementIsVisited(struct PAElement Element)
 {
     return Element.status;
 }
-DllExport void PAElementReset(struct PAElement Element)
+DllExport void PAResetElementReset(struct PAElement Element)
 {
     Element.status = FALSE;
     return;
 }
-DllExport static struct PAElement PAElementPerformCopy(struct PAElement from, struct PAElement to)
+DllExport static struct PAElement PACopyElement(struct PAElement from, struct PAElement to)
 {
     struct PAElement temp;
     temp = from;
@@ -55,7 +55,7 @@ DllExport static struct PAElement PAElementPerformCopy(struct PAElement from, st
     // return temp;
 } 
 
-DllExport struct PAElement PAElementPerformRuin(struct PAElement PA)
+DllExport struct PAElement PARuinElemen(struct PAElement PA)
 {
     struct PAElement temp;
     // temp.index = NULL;
@@ -64,29 +64,29 @@ DllExport struct PAElement PAElementPerformRuin(struct PAElement PA)
     return PA; 
 }
 
-DllExport struct PAElement PAElementPerformDelete(struct PAElement PA)
+DllExport struct PAElement PADeleteElement(struct PAElement PA)
 {
     return PA;
 }
-DllExport PAResult PAElementOperatorLess(struct PAElement one, struct PAElement other)
+DllExport PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other)
 {
     PAResult result;
     // result = one.index < other.index ? PARESULT_LESS_THAN : PARESULT_GREATER_THAN;
     return result;
 }
-DllExport PAResult PAElementOperatorEqual(struct PAElement one,struct PAElement other)
+DllExport PAResult PAElementIsEqualTo(struct PAElement one,struct PAElement other)
 {
     PAResult result;
     // result = (one.index == other.index) ? PARESULT_EQUAL : PARESULT_NOT_EQUAL;
     return result;
 }
-DllExport PAResult PAElementOperatorGreater(struct PAElement one, struct PAElement other)
+DllExport PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other)
 {
     PAResult result;
     // result = (one.index > other.index) ? PARESULT_GREATER_THAN : PARESULT_LESS_THAN;
     return result;
 }
-DllExport PAResult PAElementOperatorNotEqual(struct PAElement one, struct PAElement other)
+DllExport PAResult PAElementIsNotEqaulTo(struct PAElement one, struct PAElement other)
 {
     PAResult result;
     // result = (one.index != other.index) ? PARESULT_NOT_EQUAL : PARESULT_EQUAL;

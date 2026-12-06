@@ -12,12 +12,12 @@
 #include <PA\Memory.h>
 #endif
 
-DllExport struct PAStatus PAStatusPerformConstruct()
+DllExport struct PAStatus PAAllocateStatus()
 {
     struct PAStatus status;
     return status;
 }
-DllExport struct PAStatus PAStatusPerformInit(struct PAStatus Status, PAValue Value)
+DllExport struct PAStatus PAInitialiseStatus(struct PAStatus Status, PAValue Value)
 {
     struct PAStatus temp;//
     // temp = Status;
@@ -25,21 +25,21 @@ DllExport struct PAStatus PAStatusPerformInit(struct PAStatus Status, PAValue Va
     Status = temp;
     return Status;
 }
-DllExport struct PAStatus PAStatusPerformCopy(struct PAStatus from, struct PAStatus to)
+DllExport struct PAStatus PACopyStatus(struct PAStatus from, struct PAStatus to)
 {
     struct PAStatus temp;
     temp = from;
     to = temp;
     return to;
 }
-DllExport struct PAStatus PAStatusPerformDelete(struct PAStatus PA)
+DllExport struct PAStatus PADeleteStatus(struct PAStatus PA)
 {
     struct PAStatus temp;;
     temp.visited = NULL;
     PA = temp;
     return PA;
 }
-DllExport struct PAStatus PAStatusPerformRuin(struct PAStatus PA)
+DllExport struct PAStatus PARuinStatus(struct PAStatus PA)
 {
     struct PAStatus temp;
     temp = PA;
@@ -47,13 +47,13 @@ DllExport struct PAStatus PAStatusPerformRuin(struct PAStatus PA)
     PA = temp;
     return PA;
 }
-DllExport PAResult PAStatusOperatorNotEqual(struct PAStatus one,struct PAStatus other)
+DllExport PAResult PAStatusIsNotEqualTo(struct PAStatus one,struct PAStatus other)
 {
     PAResult result;
     result = (one.visited != other.visited) ? PARESULT_NOT_EQUAL : PARESULT_EQUAL;
     return result;
 }
-DllExport PAResult PAStatusOperatorEqual(struct PAStatus one,struct PAStatus other)
+DllExport PAResult PAStatusIsEqualToOperatorEqual(struct PAStatus one,struct PAStatus other)
 {
     PAResult result;
     result = (one.visited == other.visited) ? PARESULT_EQUAL : PARESULT_NOT_EQUAL;

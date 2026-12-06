@@ -4,34 +4,34 @@
 #elif defined _WIN95
 #include <PA\Number.h>
 #endif
-DllExport struct PANumber PANumberPerformConstruct()
+DllExport struct PANumber PAAllocateNumber()
 {
     struct PANumber number;
     return number;
 }
-DllExport struct PANumber PANumberPerformInit(struct PANumber Number, PAValue Value)
+DllExport struct PANumber PAInitialiseNumber(struct PANumber Number, PAValue Value)
 {
     struct PANumber temp;
     temp.val = Value;
     Number = temp;
     return Number;
 }
-DllExport struct PANumber PANumberPerformDelete(struct PANumber PA)
+DllExport struct PANumber PADeleteNumber(struct PANumber PA)
 {
     PA.val = 0;
     return PA;
 }
-DllExport struct PANumber PANumberPerformRuin(struct PANumber PA)
+DllExport struct PANumber PARuinNumber(struct PANumber PA)
 {
     return PA;
 }
-DllExport struct PANumber PANumberPerformCopy(struct PANumber from, struct PANumber to)
+DllExport struct PANumber PACopyNumber(struct PANumber from, struct PANumber to)
 {
     PAValue num = from.val;
     to.val = num;  
     return to;
 }
-DllExport PAResult PANumberOperatorEqual(struct PANumber one, struct PANumber other)
+DllExport PAResult PANumberIsEqualTo(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val == other.val)
@@ -44,7 +44,7 @@ DllExport PAResult PANumberOperatorEqual(struct PANumber one, struct PANumber ot
     }
     return result;
 }
-DllExport PAResult PANumberOperatorNotEqual(struct PANumber one, struct PANumber other)
+DllExport PAResult PANumberIsNotEqualTo(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val != other.val)
@@ -57,7 +57,7 @@ DllExport PAResult PANumberOperatorNotEqual(struct PANumber one, struct PANumber
     }
     return result;
 }
-DllExport PAResult PANumberOperatorLess(struct PANumber one, struct PANumber other)
+DllExport PAResult PANumberIsLessThan(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val < other.val)
@@ -70,7 +70,7 @@ DllExport PAResult PANumberOperatorLess(struct PANumber one, struct PANumber oth
     }
     return result;
 }
-DllExport PAResult PANumberOperatorGreater(struct PANumber one, struct PANumber other)
+DllExport PAResult PANumberIsGreaterThan(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val > other.val)

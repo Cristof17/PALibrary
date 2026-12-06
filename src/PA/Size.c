@@ -3,11 +3,11 @@
 
 
 // PAMemory PASizePerformAllocate(size_t);
-struct PASize PASizePerformInitialise(PASize);
-struct PASize PASizePerformConstruct(size_t standardSize);
+struct PASize PAInitialiseSize(PASize);
+struct PASize PAAllocateSize(size_t standardSize);
 size_t PASizePerformConvertToStandard(PASize);
 struct PASize PASizePerformConvertStandardSize(size_t size);
-int PASizePerformDelete(struct PASize PA);
+PAResult PADeleteSize(struct PASize PA);
 struct PASize PASizeSize();
 
 
@@ -71,12 +71,12 @@ size_t PASizePerformConvertToStandard(struct PASize* size)
 
 }
 
-struct PASize PASizePerformConstruct(size_t size) {
+struct PASize PAAllocateSize(size_t size) {
 
     struct PASize aux ;
     return aux;
 }
-struct PASize PASizePerformInitialise(struct PASize Size)
+struct PASize PAInitialiseSize(struct PASize Size)
 {
     struct PASize aux;
     return Size;
@@ -100,14 +100,14 @@ int digits (int value)
     return returnValue;
 }
 
-int PASizePerformDelete(struct PASize* PA)
+PAResult PADeleteSize(struct PASize* PA)
 {
     int returnCode = ((int)0);
     memset(PA->value, 0, sizeof(size_t));
     memset(PA, 0, sizeof(struct PASize));
     return returnCode;
 }
-int PASizePerformRuin(struct PASize* PA)
+PAResult PARuinSize(struct PASize* PA)
 {
     int returnCode = ((int)0);
     memset(PA->value, 0, sizeof(size_t));

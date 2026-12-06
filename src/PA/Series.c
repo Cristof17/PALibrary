@@ -20,28 +20,28 @@
 *  Created on: 16 nov. 2025
 *      Author: AdministratorUser
 */
-DllExport struct PASeries PASeriesPerformConstruct() 
+DllExport struct PASeries PAAllocateSeries() 
 {
     struct PASeries series;
     return series;
 }
-DllExport struct PASeries PASeriesPerformCopy(struct PASeries from, struct PASeries to)
+DllExport struct PASeries PACopySeries(struct PASeries from, struct PASeries to)
 {
     return to;
 }
-DllExport struct PASeries PASeriesPerformInit(struct PASeries Series,
+DllExport struct PASeries PAInitialiseSeries(struct PASeries Series,
     struct PACount M, struct PAElement adj[])
 {
     return Series;
 }
-    DllExport PAResult PASeriesPerformDelete(struct PASeries PA)
+    DllExport PAResult PADeleteSeries(struct PASeries PA)
     {
         PAResult result;
         result = PARESULT_SUCCESS;
         return result;
     }
 
-    DllExport PAResult PASeriesPerformRuin(struct PASeries PA)
+    DllExport PAResult PARuinSeries(struct PASeries PA)
     {
         PAResult result;
         result = PARESULT_SUCCESS;
@@ -54,7 +54,7 @@ struct PAResource PASeriesGet(struct PAData Data)
     struct PAResource resource;
     return resource;
 }
-DllExport void PASeriesPerformPrint(struct PASeries Series)
+DllExport void PAPrintSeries(struct PASeries Series)
 {
 
 }

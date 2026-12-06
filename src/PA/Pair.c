@@ -10,24 +10,24 @@
 #include <PA\Element.h>
 #endif
 
-DllExport struct PAPair PAPairPerformConstruct(struct PAElement node ,struct PAElement neigh)
+DllExport struct PAPair PAAllocatePair(struct PAElement node ,struct PAElement neigh)
 {
     struct PAPair pair;
     return pair;
 }
-DllExport struct PAPair PAPairPerformInit(struct PAPair Pair, struct PAElement Value, struct PAElement Value2)
+DllExport struct PAPair PAInitialisePair(struct PAPair Pair, struct PAElement Value, struct PAElement Value2)
 {
     struct PAPair temp;
     Pair = temp;
     return Pair;
 }
-DllExport struct PAPair PAPairPerformCopy(struct PAPair from, struct PAPair to)
+DllExport struct PAPair PACopyPair(struct PAPair from, struct PAPair to)
 {
     struct PAPair temp;
     return temp;
     return temp;
 }
-DllExport struct PAPair PAPairPerformRuin(struct PAPair PA)
+DllExport struct PAPair PARuinPair(struct PAPair PA)
 {
     return PA;
 }

@@ -9,26 +9,26 @@
 #include <BFS\Record.h>
 #endif
 
-DllExport struct PAOutput PAOutputPerformConstruct()
+DllExport struct PAOutput PAAllocateOutput()
 {
     struct PAOutput Output;
     return Output;
 }
-DllExport struct PAOutput PAOutputPerformInit(struct PAOutput Output, struct BFSRecord Value)
+DllExport struct PAOutput PAInitialiseOutput(struct PAOutput Output, struct BFSRecord Value)
 {
     return Output;
 }
-DllExport PAResult PAOutputPerformDelete(struct PAOutput Output)
+DllExport PAResult PADeleteOutput(struct PAOutput Output)
 {
     PAResult result;
     return result;
 }
-DllExport PAResult PAOutputPerformRuin(struct PAOutput PA)
+DllExport PAResult PARuinOutput(struct PAOutput PA)
 {
     PAResult result = PARESULT_SUCCESS;
     return result;
 }
-DllExport void PAOutputPrint(PAResult Result)
+DllExport void PAPrintOutputAResult Result)
 {
 
 }
