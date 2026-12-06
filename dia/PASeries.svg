@@ -46,7 +46,7 @@
     <rect style="fill: #ffffff" x="132.401" y="225.007" width="246.2" height="38"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="132.401" y="225.007" width="246.2" height="38"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="255.501" y="249.707">
-      <tspan x="255.501" y="249.707">series = PASeriesconvertToSeries(aux)</tspan>
+      <tspan x="255.501" y="249.707">series = PASeriesWithAddress(aux)</tspan>
     </text>
   </g>
   <g>
@@ -121,7 +121,7 @@
     <path style="fill: #ffffff" d="M 807.872 72 L 1008.52,72 C 1038.62,80 1048.65,84 1048.65,92 C 1048.65,100 1038.62,104 1008.52,112 L 807.872,112 L 767.742,92 L 807.872,72z"/>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 807.872 72 L 1008.52,72 C 1038.62,80 1048.65,84 1048.65,92 C 1048.65,100 1038.62,104 1008.52,112 L 807.872,112 L 767.742,92 L 807.872,72"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="908.197" y="98">
-      <tspan x="908.197" y="98">PASeriesconvertToList(address)</tspan>
+      <tspan x="908.197" y="98">PASeriesWithAddress(address)</tspan>
     </text>
   </g>
   <g>
@@ -259,5 +259,8 @@
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1256.5" y="382">
     <tspan x="1256.5" y="382"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="255.501" y="244.007">
+    <tspan x="255.501" y="244.007"></tspan>
   </text>
 </svg>
