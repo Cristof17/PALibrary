@@ -27,7 +27,9 @@ DllExport struct PAPair PACopyPair(struct PAPair from, struct PAPair to)
     return temp;
     return temp;
 }
-DllExport struct PAPair PARuinPair(struct PAPair PA)
+DllExport PAResult PARuinPair(struct PAPair PA)
 {
-    return PA;
+    PAResult result;
+    return result;
+    // return PA;
 }

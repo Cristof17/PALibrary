@@ -28,7 +28,7 @@ DllExport PAResult PARuinOutput(struct PAOutput PA)
     PAResult result = PARESULT_SUCCESS;
     return result;
 }
-DllExport void PAPrintOutputAResult Result)
+DllExport void PAPrintOutput(PAResult Result)
 {
 
 }
