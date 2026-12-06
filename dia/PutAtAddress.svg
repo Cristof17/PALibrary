@@ -326,10 +326,10 @@
     </text>
   </g>
   <g>
-    <polygon style="fill: #ffffff" points="1571.17,562.443 1744.29,649 1571.17,735.557 1398.06,649 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1571.17,562.443 1744.29,649 1571.17,735.557 1398.06,649 "/>
+    <polygon style="fill: #ffffff" points="1571.17,560.568 1748.04,649 1571.17,737.432 1394.31,649 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1571.17,560.568 1748.04,649 1571.17,737.432 1394.31,649 "/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1571.17" y="654.7">
-      <tspan x="1571.17" y="654.7">source_index &gt; 0 &amp;&amp; destination_index &lt; count</tspan>
+      <tspan x="1571.17" y="654.7">source_index &gt; 0 &amp;&amp; destination_index &lt;= count</tspan>
     </text>
   </g>
   <g>
@@ -338,9 +338,9 @@
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1783.48,157.764 1778.37,147.817 1783.4,150.264 1788.37,147.712 "/>
   </g>
   <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1571.17" y1="508.067" x2="1571.17" y2="552.707"/>
-    <polygon style="fill: #000000" points="1571.17,560.207 1566.17,550.207 1571.17,552.707 1576.17,550.207 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1571.17,560.207 1566.17,550.207 1571.17,552.707 1576.17,550.207 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1571.17" y1="508.067" x2="1571.17" y2="550.832"/>
+    <polygon style="fill: #000000" points="1571.17,558.332 1566.17,548.332 1571.17,550.832 1576.17,548.332 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1571.17,558.332 1566.17,548.332 1571.17,550.832 1576.17,548.332 "/>
   </g>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1783.17" y="110">
     <tspan x="1783.17" y="110"></tspan>
@@ -424,20 +424,20 @@
     <tspan x="1838.34" y="34"></tspan>
   </text>
   <g>
-    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1398.06,649 1324.75,648.3 1325.6,701.565 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1394.31,649 1324.75,648.3 1325.6,701.565 "/>
     <polygon style="fill: #000000" points="1325.71,709.064 1320.56,699.145 1325.6,701.565 1330.56,698.986 "/>
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1325.71,709.064 1320.56,699.145 1325.6,701.565 1330.56,698.986 "/>
   </g>
   <g>
-    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1744.29,649 1804.75,648.3 1803.56,1071.14 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1748.04,649 1804.75,648.3 1803.56,1071.14 "/>
     <polygon style="fill: #000000" points="1803.54,1078.64 1798.57,1068.63 1803.56,1071.14 1808.57,1068.65 "/>
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1803.54,1078.64 1798.57,1068.63 1803.56,1071.14 1808.57,1068.65 "/>
   </g>
   <g>
-    <rect style="fill: #ffffff" x="1166.45" y="711.3" width="318.6" height="38"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1166.45" y="711.3" width="318.6" height="38"/>
+    <rect style="fill: #ffffff" x="1160.77" y="711.3" width="329.95" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1160.77" y="711.3" width="329.95" height="38"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1325.75" y="736">
-      <tspan x="1325.75" y="736">address[destination_index] = values[source_index-1]</tspan>
+      <tspan x="1325.75" y="736">address[destination_index-1] = values[source_index-1]</tspan>
     </text>
   </g>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1359.75" y="643.3">
@@ -556,10 +556,10 @@
     </text>
   </g>
   <g>
-    <rect style="fill: #ffffff" x="1849.45" y="726.3" width="318.6" height="38"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1849.45" y="726.3" width="318.6" height="38"/>
+    <rect style="fill: #ffffff" x="1843.77" y="726.3" width="329.95" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1843.77" y="726.3" width="329.95" height="38"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="2008.75" y="751">
-      <tspan x="2008.75" y="751">address[destination_index] = values[source_index-1]</tspan>
+      <tspan x="2008.75" y="751">address[destination_index-1] = values[source_index-1]</tspan>
     </text>
   </g>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1326.75" y="801.3">
@@ -608,5 +608,11 @@
   </g>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1860.04" y="1193.3">
     <tspan x="1860.04" y="1193.3"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="2008.75" y="745.3">
+    <tspan x="2008.75" y="745.3"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1325.75" y="730.3">
+    <tspan x="1325.75" y="730.3"></tspan>
   </text>
 </svg>
