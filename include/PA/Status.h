@@ -7,8 +7,8 @@
 DllExport struct PAStatus PAInitialiseStatus(struct PAStatus PA, PAValue Resource);
 DllExport struct PAStatus PAAllocateStatus();
 DllExport struct PAStatus PACopyStatus(struct PAStatus from, struct PAStatus to);
-DllExport PAResult PADeleteStatus(struct PAStatus PA);
-DllExport PAResult PARuinStatus(struct PAStatus PA);
+DllExport struct PAStatus PADeleteStatus(struct PAStatus PA);
+DllExport struct PAStatus PARuinStatus(struct PAStatus PA);
 DllExport PABool PAStatusIsNotEqualTo(struct PAStatus one, struct PAStatus other);
 DllExport PABool PAStatusIsEqualTo(struct PAStatus one, struct PAStatus other);
 #endif

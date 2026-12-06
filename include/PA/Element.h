@@ -18,8 +18,8 @@ DllExport struct PAElement PAGetElementWithAddress(UIntPtr address);
 DllExport struct PAElement PARuinElement(struct PAElement PA);
 DllExport struct PAElement PADeleteElement(struct PAElement PA);
 DllExport struct PAElement PACopyElement(struct PAElement from, struct PAElement to);
-DllExport PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other);
-DllExport PAResult PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
-DllExport PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
-DllExport PAResult PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
+DllExport PABool PAElementIsLessThan(struct PAElement one, struct PAElement other);
+DllExport PABool PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
+DllExport PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
+DllExport PABool PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
 #endif

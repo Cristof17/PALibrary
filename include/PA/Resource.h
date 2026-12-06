@@ -7,8 +7,8 @@
 DllExport struct PAResource PAInitialiseResource(struct PAResource PA, struct PANumber Number);
 DllExport struct PAResource PAAllocateResource();
 DllExport struct PAResource PACopyResource(struct PAResource from, struct PAResource to);
-DllExport PAResult PADeleteResource(struct PAResource PA);
-DllExport PAResult PARuinResource(struct PAResource PA);
+DllExport struct PAResource PADeleteResource(struct PAResource PA);
+DllExport struct PAResource PARuinResource(struct PAResource PA);
 DllExport PABool PAResourceIsLessThan(struct PAResource one, struct PAResource other);
 DllExport PABool PAResourceIsGreaterThan(struct PAResource one, struct PAResource other);
 DllExport PABool PAResourceIsEqualTo(struct PAResource one, struct PAResource other);

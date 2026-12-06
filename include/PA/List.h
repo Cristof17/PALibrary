@@ -9,7 +9,7 @@ DllExport struct PAList PAInitialiseList(struct PAList PA, PAValue N, PAAdress a
 DllExport struct PAList PARuinList(struct PAList PA);
 DllExport struct PAList PADeleteList(struct PAList PA);
 DllExport struct PAList PACopyList(struct PAList from, struct PAList to);
-DllExport PAResult PAListIsEqualTo(struct PAList one, struct PAList other);
-DllExport PAResult PAListIsNotEqualTo(struct PAList one, struct PAList other);
+DllExport PABool PAListIsEqualTo(struct PAList one, struct PAList other);
+DllExport PABool PAListIsNotEqualTo(struct PAList one, struct PAList other);
 void PAPrintList(struct PAList List);
 #endif

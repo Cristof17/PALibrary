@@ -13,8 +13,8 @@ DllExport struct PACount PAInitialiseCount(struct PACount Count, PAValue Number)
 DllExport struct PACount PACopyCount(struct PACount from, struct PACount to);
 DllExport struct PACount PARuinCount(struct PACount PA);
 DllExport struct PACount PADeleteCount(struct PACount PA);
-DllExport PAResult PACountIsLessThan(struct PACount one, struct PACount other);
-DllExport PAResult PACountIsEqualTo(struct PACount one, struct PACount other);
-DllExport PAResult PACountIsGreaterThan(struct PACount one, struct PACount other);
-DllExport PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other);
+DllExport PABool PACountIsLessThan(struct PACount one, struct PACount other);
+DllExport PABool PACountIsEqualTo(struct PACount one, struct PACount other);
+DllExport PABool PACountIsGreaterThan(struct PACount one, struct PACount other);
+DllExport PABool PACountIsNotEqualTo(struct PACount one, struct PACount other);
 #endif

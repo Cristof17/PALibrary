@@ -9,8 +9,8 @@ DllExport struct PAData PAInitialiseData(struct PAData PA, PAValue Resource);
 DllExport struct PAData PARuinData(struct PAData PA);
 DllExport struct PAData PADeleteData(struct PAData PA);
 DllExport struct PAData PACopyData(struct PAData from, struct PAData to);
-DllExport PAResult PADataIsLessThan(struct PAData one, struct PAData other);
-DllExport PAResult PADataIsEqualTo(struct PAData one, struct PAData other);
-DllExport PAResult PADataIsGreaterThan(struct PAData one, struct PAData other);
-DllExport PAResult PADataIsNotEqualTo(struct PAData one, struct PAData other);
+DllExport PABool PADataIsLessThan(struct PAData one, struct PAData other);
+DllExport PABool PADataIsEqualTo(struct PAData one, struct PAData other);
+DllExport PABool PADataIsGreaterThan(struct PAData one, struct PAData other);
+DllExport PABool PADataIsNotEqualTo(struct PAData one, struct PAData other);
 #endif

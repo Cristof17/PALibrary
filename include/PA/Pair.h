@@ -11,8 +11,8 @@
 DllExport struct PAPair PAAllocatePair(struct PAElement, struct PAElement);
 DllExport struct PAPair PAInitialisePair(struct PAPair PA, struct PAElement Element1, struct PAElement Element2);
 DllExport struct PAPair PACopyPair(struct PAPair from, struct PAPair to);
-DllExport PAResult PARuinPair(struct PAPair PA);
-DllExport PAResult PADeletePair(struct PAPair PA);
+DllExport struct PAPair PARuinPair(struct PAPair PA);
+DllExport struct PAPair PADeletePair(struct PAPair PA);
 DllExport PABool PAPairIsEqualTo(struct PAPair one, struct PAPair other);
 DllExport PABool PAPairIsNotEqualTo(struct PAPair one, struct PAPair other);
 #endif

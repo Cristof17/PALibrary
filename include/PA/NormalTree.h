@@ -7,8 +7,8 @@
 DllExport struct PANormalTree PAAllocateNormalTree(struct PATree tree);
 DllExport struct PANormalTree PAInitialiseNormalTree(struct PANormalTree PA, struct PATree Tree );
 DllExport struct PANormalTree PACopyNormalTree(struct PANormalTree from, struct PANormalTree to);
-DllExport PAResult PARuinNormalTree(struct PANormalTree PA);
-DllExport PAResult PADeleteNormalTree(struct PANormalTree PA);
+DllExport struct PANormalTree PARuinNormalTree(struct PANormalTree PA);
+DllExport struct PANormalTree PADeleteNormalTree(struct PANormalTree PA);
 DllExport struct PANormalTree PAGrafNormalBuildPart();
 DllExport PABool PANormalTreeIsEqualTo(struct PANormalTree one, struct PANormalTree other);
 DllExport PABool PANormalTreeIsNotEqualTo(struct PANormalTree one, struct PANormalTree other);

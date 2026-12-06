@@ -13,11 +13,11 @@
 // struct PATree;
 // struct PATree PATreeConstruct(struct OPAResult);
 // DllExport Memory PATreeCreate(size_t size);
-DllExport struct PAObject PAObjectPerformCreate();
-DllExport struct PAObject PAObjectPerformInit(struct PAObject, PAAdress adress);
-DllExport struct PAObject PAObjectPerformCopy(struct PAObject, struct PAObject);
-DllExport struct PAObject PAObjectPerformDelete(struct PAObject);
-DllExport struct PAObject PAObjectPerformRuin(struct PAObject);
+DllExport struct PAObject PAAllocateObject();
+DllExport struct PAObject PAInitialiseObject(struct PAObject, PAAdress adress);
+DllExport struct PAObject PACopyObject(struct PAObject, struct PAObject);
+DllExport struct PAObject PADeleteObject(struct PAObject);
+DllExport struct PAObject PARuinObject(struct PAObject);
 DllExport struct PASize PAObjectSize();
 // DllExport struct PACount PATreeSize();
 // DllExport PATree PATreeBegin(PATree, PACount N, PACount M, PASeries adj, PAElement source);
