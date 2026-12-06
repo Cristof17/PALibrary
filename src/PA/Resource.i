@@ -1927,35 +1927,39 @@ struct Facade {
     to.value = temp.value;
     return to;
 }
-          struct PAResource PARuinResource(struct PAResource PA)
-{
-    return PA;
-}
-          struct PAResource PADeleteResource(struct PAResource Resource)
-{
-    return Resource;
-}
-          PAResult PAResourceIsLessThan(struct PAResource one,struct PAResource other)
+          PAResult PARuinResource(struct PAResource PA)
 {
     PAResult result;
-    result = PANumberOperatorLess(one.value,other.value);
+    return result;
+
+}
+          PAResult PADeleteResource(struct PAResource Resource)
+{
+    PAResult result;
+    return result;
+
+}
+          PABool PAResourceIsLessThan(struct PAResource one,struct PAResource other)
+{
+    PABool result;
+    result = PANumberIsLessThan(one.value,other.value);
     return result;
 }
-          PAResult PAResourceIsGreaterThan(struct PAResource one,struct PAResource other)
+          PABool PAResourceIsGreaterThan(struct PAResource one,struct PAResource other)
 {
-    PAResult result;
-    result = PANumberOperatorGreater(one.value,other.value);
+    PABool result;
+    result = PANumberIsGreaterThan(one.value,other.value);
     return result;
 }
-          PAResult PAResourceIsEqualTo(struct PAResource one,struct PAResource other)
+          PABool PAResourceIsEqualTo(struct PAResource one,struct PAResource other)
 {
-    PAResult result;
-    result = PANumberOperatorEqual(one.value,other.value);
+    PABool result;
+    result = PANumberIsEqualTo(one.value,other.value);
     return result;
 }
-          PAResult PAResourceIsNotEqualTo(struct PAResource one,struct PAResource other)
+          PABool PAResourceIsNotEqualTo(struct PAResource one,struct PAResource other)
 {
-    PAResult result;
-    result = PANumberOperatorNotEqual(one.value,other.value);
+    PABool result;
+    result = PANumberIsNotEqualTo(one.value,other.value);
     return result;
 }

@@ -2161,16 +2161,6 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     return returnCode;
 
 }
-          PAResult PARuinTransposeTree(struct PATransposeTree PA)
-{
-    int returnCode;
-
-
-
-
-
-    return returnCode;
-}
           int PATransposeTreeGetResult()
 {
     PAResult result;

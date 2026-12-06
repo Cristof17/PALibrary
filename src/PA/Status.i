@@ -1936,30 +1936,35 @@ struct Facade {
     to = temp;
     return to;
 }
-          struct PAStatus PADeleteStatus(struct PAStatus PA)
+          PAResult PADeleteStatus(struct PAStatus PA)
 {
+    PAResult result;
     struct PAStatus temp;;
     temp.visited = 0;
     PA = temp;
-    return PA;
+
+    return result;
 }
-          struct PAStatus PARuinStatus(struct PAStatus PA)
+          PAResult PARuinStatus(struct PAStatus PA)
 {
+    PAResult result;
     struct PAStatus temp;
     temp = PA;
     temp.visited = 0;
     PA = temp;
-    return PA;
+
+    return result;
 }
-          PAResult PAStatusIsNotEqualTo(struct PAStatus one,struct PAStatus other)
+          PABool PAStatusIsNotEqualTo(struct PAStatus one,struct PAStatus other)
 {
-    PAResult result;
+    PABool result;
+
     result = (one.visited != other.visited) ? ((int)1) : ((int)0);
     return result;
 }
-          PAResult PAStatusIsEqualToOperatorEqual(struct PAStatus one,struct PAStatus other)
+          PABool PAStatusIsEqualToOperatorEqual(struct PAStatus one,struct PAStatus other)
 {
-    PAResult result;
+    PABool result;
     result = (one.visited == other.visited) ? ((int)0) : ((int)1);
     return result;
 }

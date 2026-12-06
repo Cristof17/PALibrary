@@ -24,35 +24,39 @@ DllExport struct PAResource PACopyResource(struct PAResource from, struct PAReso
     to.value = temp.value;
     return to;
 }
-DllExport struct PAResource PARuinResource(struct PAResource PA)
-{
-    return PA;
-}
-DllExport struct PAResource PADeleteResource(struct PAResource Resource)
-{
-    return Resource;
-}
-DllExport PAResult PAResourceIsLessThan(struct PAResource one,struct PAResource other)
+DllExport PAResult PARuinResource(struct PAResource PA)
 {
     PAResult result;
-    result = PANumberOperatorLess(one.value,other.value);
+    return result;
+    // return PA;
+}
+DllExport PAResult PADeleteResource(struct PAResource Resource)
+{
+    PAResult result;
+    return result;
+    // return Resource;
+}
+DllExport PABool PAResourceIsLessThan(struct PAResource one,struct PAResource other)
+{
+    PABool result;
+    result = PANumberIsLessThan(one.value,other.value);
     return result;
 }
-DllExport PAResult PAResourceIsGreaterThan(struct PAResource one,struct PAResource other)
+DllExport PABool PAResourceIsGreaterThan(struct PAResource one,struct PAResource other)
 {
-    PAResult result;
-    result = PANumberOperatorGreater(one.value,other.value);
+    PABool result;
+    result = PANumberIsGreaterThan(one.value,other.value);
     return result;
 }
-DllExport PAResult PAResourceIsEqualTo(struct PAResource one,struct PAResource other)
+DllExport PABool PAResourceIsEqualTo(struct PAResource one,struct PAResource other)
 {
-    PAResult result;
-    result = PANumberOperatorEqual(one.value,other.value);
+    PABool result;
+    result = PANumberIsEqualTo(one.value,other.value);
     return result;
 }
-DllExport PAResult PAResourceIsNotEqualTo(struct PAResource one,struct PAResource other)
+DllExport PABool PAResourceIsNotEqualTo(struct PAResource one,struct PAResource other)
 {
-    PAResult result;
-    result = PANumberOperatorNotEqual(one.value,other.value);
+    PABool result;
+    result = PANumberIsNotEqualTo(one.value,other.value);
     return result;
 }

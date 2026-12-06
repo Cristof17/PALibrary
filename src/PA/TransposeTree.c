@@ -45,16 +45,6 @@ DllExport PAResult PARuinTransposeTree(struct PATransposeTree PA)
     return returnCode;
     // return returnCode;
 }
-DllExport PAResult PARuinTransposeTree(struct PATransposeTree PA)
-{
-    int returnCode;
-    // free(PA);
-    // returnCode = PARESULT_SUCCESS;
-    // PA.tree = PATreePerformRuin(PA.tree);
-    // returnCode = PATreeDelete(&PA->tree);
-    // return PA;
-    return returnCode;
-}
 DllExport HRESULT PATransposeTreeGetResult()
 {
     PAResult result;
