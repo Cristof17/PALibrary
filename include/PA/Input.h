@@ -5,12 +5,12 @@
 #include <defs.h>
 #include <types.h>
 
-DllExport struct PAInput PAInputPerformConstruct();
+DllExport struct PAInput PAAllocateInput();
 
-DllExport struct PAInput PAInputPerformInit(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
+DllExport struct PAInput PAInitialiseInput(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
 
-DllExport PAResult PAInputPerformRuin(struct PAInput PA);
-DllExport PAResult PAInputPerformDelete(struct PAInput PA);
-DllExport PAResult PAInputOperatorEqual(struct PAInput one, struct PAInput other);
-DllExport PAResult PAInputOperatorNotEqual(struct PAInput one, struct PAInput other);
+DllExport PAResult PARuinInput(struct PAInput PA);
+DllExport PAResult PADeleteInput(struct PAInput PA);
+DllExport PAResult PAInputIsEqualTo(struct PAInput one, struct PAInput other);
+DllExport PAResult PAInputIsNotEqualTo(struct PAInput one, struct PAInput other);
 #endif

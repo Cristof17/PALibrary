@@ -4,13 +4,13 @@
 
 #include <defs.h>
 #include <types.h>
-DllExport struct PANormalTree PANormalTreePerformConstruct(struct PATree tree);
-DllExport struct PANormalTree PANormalTreePerformInit(struct PANormalTree PA, struct PATree Tree );
-DllExport struct PANormalTree PANormalTreePerformCopy(struct PANormalTree from, struct PANormalTree to);
-DllExport PAResult PANormalTreePerformRuin(struct PANormalTree PA);
-DllExport PAResult PANormalTreePerformDelete(struct PANormalTree PA);
+DllExport struct PANormalTree PAAllocateNormalTree(struct PATree tree);
+DllExport struct PANormalTree PAInitialiseNormalTree(struct PANormalTree PA, struct PATree Tree );
+DllExport struct PANormalTree PACopyNormalTree(struct PANormalTree from, struct PANormalTree to);
+DllExport PAResult PARuinNormalTree(struct PANormalTree PA);
+DllExport PAResult PADeleteNormalTree(struct PANormalTree PA);
 DllExport struct PANormalTree PAGrafNormalBuildPart();
-DllExport PAResult PANormalTreeOperatorEqual(struct PANormalTree one, struct PANormalTree other);
-DllExport PAResult PANormalTreeOperatorNotEqual(struct PANormalTree one, struct PANormalTree other);
+DllExport PABool PANormalTreeIsEqualTo(struct PANormalTree one, struct PANormalTree other);
+DllExport PABool PANormalTreeIsNotEqualTo(struct PANormalTree one, struct PANormalTree other);
 DllExport HRESULT PAGrafNormalGetResult();
 #endif

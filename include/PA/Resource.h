@@ -4,13 +4,13 @@
 #include <types.h>
 #include <defs.h>
 
-DllExport struct PAResource PAResourcePerformInit(struct PAResource PA, struct PANumber Number);
-DllExport struct PAResource PAResourcePerformConstruct();
-DllExport struct PAResource PAResourcePerformRuin(struct PAResource PA);
-DllExport struct PAResource PAResourcePerformDelete(struct PAResource PA);
-DllExport struct PAResource PAResourcePerformCopy(struct PAResource from, struct PAResource to);
-DllExport PAResult PAResourceOperatorLess(struct PAResource one, struct PAResource other);
-DllExport PAResult PAResourceOperatorGreater(struct PAResource one, struct PAResource other);
-DllExport PAResult PAResourceOperatorEqual(struct PAResource one, struct PAResource other);
-DllExport PAResult PAResourceOperatorNotEqual(struct PAResource one, struct PAResource other);
+DllExport struct PAResource PAInitialiseResource(struct PAResource PA, struct PANumber Number);
+DllExport struct PAResource PAAllocateResource();
+DllExport struct PAResource PACopyResource(struct PAResource from, struct PAResource to);
+DllExport PAResult PADeleteResource(struct PAResource PA);
+DllExport PAResult PARuinResource(struct PAResource PA);
+DllExport PABool PAResourceIsLessThan(struct PAResource one, struct PAResource other);
+DllExport PABool PAResourceIsGreaterThan(struct PAResource one, struct PAResource other);
+DllExport PABool PAResourceIsEqualTo(struct PAResource one, struct PAResource other);
+DllExport PABool PAResourceIsNotEqualTo(struct PAResource one, struct PAResource other);
 #endif

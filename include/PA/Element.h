@@ -9,17 +9,17 @@
 #elif defined _WIN95
 #endif
 
-DllExport struct PAElement PAElementPerformConstruct();
-DllExport struct PAElement PAElementPerformInit(struct PAElement PA, PAData Data, PAStatus Status);
-DllExport void PAElementVisit(struct PAElement Element);
+DllExport struct PAElement PAAllocateElement();
+DllExport struct PAElement PAInitialiseElement(struct PAElement PA, PAData Data, PAStatus Status);
+DllExport void PAVisitElement(struct PAElement Element);
 DllExport PABool PAElementIsVisited(struct PAElement Element);
-DllExport void PAElementReset(struct PAElement Element);
-DllExport struct PAElement PAElementGetWithAddress(UIntPtr address);
-DllExport struct PAElement PAElementPerformRuin(struct PAElement PA);
-DllExport struct PAElement PAElementPerformDelete(struct PAElement PA);
-DllExport struct PAElement PAElementPerformCopy(struct PAElement from, struct PAElement to);
-DllExport PAResult PAElementOperatorLess(struct PAElement one, struct PAElement other);
-DllExport PAResult PAElementOperatorEqual(struct PAElement one, struct PAElement other);
-DllExport PAResult PAElementOperatorGreater(struct PAElement one, struct PAElement other);
-DllExport PAResult PAElementOperatorNotEqual(struct PAElement one, struct PAElement other);
+DllExport void PAResetElement(struct PAElement Element);
+DllExport struct PAElement PAGetElementWithAddress(UIntPtr address);
+DllExport struct PAElement PARuinElement(struct PAElement PA);
+DllExport struct PAElement PADeleteElement(struct PAElement PA);
+DllExport struct PAElement PACopyElement(struct PAElement from, struct PAElement to);
+DllExport PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other);
+DllExport PAResult PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
+DllExport PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
+DllExport PAResult PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
 #endif

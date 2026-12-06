@@ -5,10 +5,10 @@
 #include <stdlib.h>
 
 // PAMemory PASizePerformAllocate(size_t);
-DllExport struct PASize PASizePerformInitialise(PASize);
-DllExport struct PASize PASizePerformConstruct(size_t standardSize);
+DllExport struct PASize PAInitialiseSize(PASize);
+DllExport struct PASize PAAllocateSize(size_t standardSize);
 DllExport size_t PASizePerformConvertToStandard(PASize);
 DllExport struct PASize PASizePerformConvertStandardSize(size_t size);
-DllExport int PASizePerformDelete(PASize PA);
+DllExport int PADeleteSize(PASize PA);
 DllExport struct PASize PASizeSize();
 #endif

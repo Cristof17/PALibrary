@@ -8,11 +8,11 @@
 #include <string.h>
 #include <memory.h>
 
-DllExport struct PAPair PAPairPerformConstruct(struct PAElement, struct PAElement);
-DllExport struct PAPair PAPairPerformInit(struct PAPair PA, struct PAElement Element1, struct PAElement Element2);
-DllExport struct PAPair PAPairPerformCopy(struct PAPair from, struct PAPair to);
-DllExport struct PAPair PAPairPerformRuin(struct PAPair PA);
-DllExport struct PAPair PAPairPerformDelete(struct PAPair PA);
-DllExport PAResult PAPairOperatorEqual(struct PAPair one, struct PAPair other);
-DllExport PAResult PAPairOperatorNotEqual(struct PAPair one, struct PAPair other);
+DllExport struct PAPair PAAllocatePair(struct PAElement, struct PAElement);
+DllExport struct PAPair PAInitialisePair(struct PAPair PA, struct PAElement Element1, struct PAElement Element2);
+DllExport struct PAPair PACopyPair(struct PAPair from, struct PAPair to);
+DllExport PAResult PARuinPair(struct PAPair PA);
+DllExport PAResult PADeletePair(struct PAPair PA);
+DllExport PABool PAPairIsEqualTo(struct PAPair one, struct PAPair other);
+DllExport PABool PAPairIsNotEqualTo(struct PAPair one, struct PAPair other);
 #endif

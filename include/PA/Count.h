@@ -8,13 +8,13 @@
 #include <defs.h>
 #include <types.h>
 
-DllExport struct PACount PACountPerformConstruct();
-DllExport struct PACount PACountPerformInit(struct PACount Count, PAValue Number);
-DllExport struct PACount PACountPerformCopy(struct PACount from, struct PACount to);
-DllExport struct PACount PACountPerformRuin(struct PACount PA);
-DllExport struct PACount PACountPerformDelete(struct PACount PA);
-DllExport PAResult PACountOperatorLess(struct PACount one, struct PACount other);
-DllExport PAResult PACountOperatorEqual(struct PACount one, struct PACount other);
-DllExport PAResult PACountOperatorGreater(struct PACount one, struct PACount other);
-DllExport PAResult PACountOperatorNotEqual(struct PACount one, struct PACount other);
+DllExport struct PACount PAAllocateCount();
+DllExport struct PACount PAInitialiseCount(struct PACount Count, PAValue Number);
+DllExport struct PACount PACopyCount(struct PACount from, struct PACount to);
+DllExport struct PACount PARuinCount(struct PACount PA);
+DllExport struct PACount PADeleteCount(struct PACount PA);
+DllExport PAResult PACountIsLessThan(struct PACount one, struct PACount other);
+DllExport PAResult PACountIsEqualTo(struct PACount one, struct PACount other);
+DllExport PAResult PACountIsGreaterThan(struct PACount one, struct PACount other);
+DllExport PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other);
 #endif

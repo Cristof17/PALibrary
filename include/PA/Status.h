@@ -4,11 +4,11 @@
 
 #include <defs.h>
 #include <types.h>
-DllExport struct PAStatus PAStatusPerformInit(struct PAStatus PA, PAValue Resource);
-DllExport struct PAStatus PAStatusPerformDelete(struct PAStatus PA);
-DllExport struct PAStatus PAStatusPerformConstruct();
-DllExport struct PAStatus PAStatusPerformRuin(struct PAStatus PA);
-DllExport struct PAStatus PAStatusPerformCopy(struct PAStatus from, struct PAStatus to);
-DllExport PAResult PAStatusOperatorNotEqual(struct PAStatus one, struct PAStatus other);
-DllExport PAResult PAStatusOperatorEqual(struct PAStatus one, struct PAStatus other);
+DllExport struct PAStatus PAInitialiseStatus(struct PAStatus PA, PAValue Resource);
+DllExport struct PAStatus PAAllocateStatus();
+DllExport struct PAStatus PACopyStatus(struct PAStatus from, struct PAStatus to);
+DllExport PAResult PADeleteStatus(struct PAStatus PA);
+DllExport PAResult PARuinStatus(struct PAStatus PA);
+DllExport PABool PAStatusIsNotEqualTo(struct PAStatus one, struct PAStatus other);
+DllExport PABool PAStatusIsEqualTo(struct PAStatus one, struct PAStatus other);
 #endif

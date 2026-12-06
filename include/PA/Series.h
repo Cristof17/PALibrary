@@ -15,13 +15,13 @@
 #include <string.h>
 #include <memory.h>
 
-DllExport struct PASeries PASeriesPerformConstruct();
-DllExport struct PASeries PASeriesPerformInit(struct PASeries  PA, struct PACount Count, struct PAElement adj[]);
-DllExport PAResult PASeriesPerformDelete(struct PASeries PA);
-DllExport struct PASeries PASeriesPerformCopy(struct PASeries from, struct PASeries to);
-DllExport PAResult PASeriesPerformRuin(struct PASeries PA);
-DllExport struct PAResource PASeriesGet(struct PAData Data);
-DllExport PAResult PASeriesOperatorEqual(struct PASeries one, struct PASeries other);
-DllExport PAResult PASeriesOperatorNotEqual(struct PASeries one, struct PASeries other);
-DllExport void PASeriesPerformPrint(struct PASeries Series);
+DllExport struct PASeries PAAllocateSeries();
+DllExport struct PASeries PAInitialiseSeries(struct PASeries  PA, struct PACount Count, struct PAElement adj[]);
+DllExport struct PASeries PACopySeries(struct PASeries from, struct PASeries to);
+DllExport struct PAResource PAGetSeries(struct PAData Data);
+DllExport PAResult PADeleteSeries(struct PASeries PA);
+DllExport PAResult PARuinSeries(struct PASeries PA);
+DllExport PABool PASeriesIsEqualTo(struct PASeries one, struct PASeries other);
+DllExport PABool PASeriesIsNotEqualTo(struct PASeries one, struct PASeries other);
+DllExport void PAPrintSeries(struct PASeries Series);
 #endif /* INCLUDE_PASIR_H_ */

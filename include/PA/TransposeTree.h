@@ -8,12 +8,12 @@
 #include <string.h>
 // #include <memory.h>
 
-DllExport struct PATransposeTree PATransposeTreePerformConstruct(struct PATree tree);
-DllExport struct PATransposeTree PATransposeTreePerformInit(struct PATransposeTree PA, struct PATree Tree);
-DllExport struct PATransposeTree PATransposeTreePerformCopy(struct PATransposeTree from, struct PATransposeTree to);
-DllExport PAResult PATransposeTreeRuin(struct PATransposeTree PA);
-DllExport PAResult PATransposeTreeDelete(struct PATransposeTree PA);
-DllExport PAResult PATransposeTreeOperatorEqual(struct PATransposeTree one, struct PATransposeTree other);
-DllExport PAResult PATransposeTreeOperatorNotEqual(struct PATransposeTree one, struct PATransposeTree other);
+DllExport struct PATransposeTree PAAllocateTransposeTree(struct PATree tree);
+DllExport struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, struct PATree Tree);
+DllExport struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
+DllExport PAResult PARuinTransposeTree(struct PATransposeTree PA);
+DllExport PAResult PADeleteTransposeTree(struct PATransposeTree PA);
+DllExport PABool PATransposeTreeIsEqualTo(struct PATransposeTree one, struct PATransposeTree other);
+DllExport PABool PATransposeTreeIsNotEqualTo(struct PATransposeTree one, struct PATransposeTree other);
 DllExport HRESULT PATransposeTreeGetResult();
 #endif
