@@ -58,8 +58,12 @@ _PARuinResource:                        ; @PARuinResource
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	ldr	w0, [sp, #4]
+	mov	x9, x0
+	str	x9, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x8]
+	ldr	q0, [x0, #16]
+	str	q0, [x8, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
@@ -71,8 +75,12 @@ _PADeleteResource:                      ; @PADeleteResource
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	ldr	w0, [sp, #4]
+	mov	x9, x0
+	str	x9, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x8]
+	ldr	q0, [x0, #16]
+	str	q0, [x8, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc

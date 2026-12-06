@@ -61,11 +61,13 @@ _PADeleteStatus:                        ; @PADeleteStatus
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
 	mov	x8, x0
-	str	w8, [sp, #12]
+	str	w8, [sp, #8]
 	str	wzr, [sp, #4]
 	ldr	w8, [sp, #4]
+	str	w8, [sp, #8]
+	ldr	w8, [sp, #8]
 	str	w8, [sp, #12]
-	ldr	w0, [sp, #8]
+	ldr	w0, [sp, #12]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
@@ -78,13 +80,15 @@ _PARuinStatus:                          ; @PARuinStatus
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
 	mov	x8, x0
-	str	w8, [sp, #12]
-	ldr	w8, [sp, #12]
+	str	w8, [sp, #8]
+	ldr	w8, [sp, #8]
 	str	w8, [sp, #4]
 	str	wzr, [sp, #4]
 	ldr	w8, [sp, #4]
+	str	w8, [sp, #8]
+	ldr	w8, [sp, #8]
 	str	w8, [sp, #12]
-	ldr	w0, [sp, #8]
+	ldr	w0, [sp, #12]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc

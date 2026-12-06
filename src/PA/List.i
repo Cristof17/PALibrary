@@ -1889,8 +1889,8 @@ struct Facade {
           struct PAList PARuinList(struct PAList PA);
           struct PAList PADeleteList(struct PAList PA);
           struct PAList PACopyList(struct PAList from, struct PAList to);
-          PAResult PAListIsEqualTo(struct PAList one, struct PAList other);
-          PAResult PAListIsNotEqualTo(struct PAList one, struct PAList other);
+          PABool PAListIsEqualTo(struct PAList one, struct PAList other);
+          PABool PAListIsNotEqualTo(struct PAList one, struct PAList other);
 void PAPrintList(struct PAList List);
 # 8 "./src/PA/List.c" 2
 # 1 "./include/PA/Count.h" 1
@@ -1900,10 +1900,10 @@ void PAPrintList(struct PAList List);
           struct PACount PACopyCount(struct PACount from, struct PACount to);
           struct PACount PARuinCount(struct PACount PA);
           struct PACount PADeleteCount(struct PACount PA);
-          PAResult PACountIsLessThan(struct PACount one, struct PACount other);
-          PAResult PACountIsEqualTo(struct PACount one, struct PACount other);
-          PAResult PACountIsGreaterThan(struct PACount one, struct PACount other);
-          PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsLessThan(struct PACount one, struct PACount other);
+          PABool PACountIsEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsGreaterThan(struct PACount one, struct PACount other);
+          PABool PACountIsNotEqualTo(struct PACount one, struct PACount other);
 # 9 "./src/PA/List.c" 2
 # 1 "./include/PA/Series.h" 1
 # 14 "./include/PA/Series.h"
@@ -2119,8 +2119,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, struct PAElement adj[]);
           struct PASeries PACopySeries(struct PASeries from, struct PASeries to);
           struct PAResource PAGetSeries(struct PAData Data);
-          PAResult PADeleteSeries(struct PASeries PA);
-          PAResult PARuinSeries(struct PASeries PA);
+          struct PASeries PADeleteSeries(struct PASeries PA);
+          struct PASeries PARuinSeries(struct PASeries PA);
           PABool PASeriesIsEqualTo(struct PASeries one, struct PASeries other);
           PABool PASeriesIsNotEqualTo(struct PASeries one, struct PASeries other);
           void PAPrintSeries(struct PASeries Series);

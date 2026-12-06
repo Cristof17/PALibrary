@@ -2112,8 +2112,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAPair PAAllocatePair(struct PAElement, struct PAElement);
           struct PAPair PAInitialisePair(struct PAPair PA, struct PAElement Element1, struct PAElement Element2);
           struct PAPair PACopyPair(struct PAPair from, struct PAPair to);
-          PAResult PARuinPair(struct PAPair PA);
-          PAResult PADeletePair(struct PAPair PA);
+          struct PAPair PARuinPair(struct PAPair PA);
+          struct PAPair PADeletePair(struct PAPair PA);
           PABool PAPairIsEqualTo(struct PAPair one, struct PAPair other);
           PABool PAPairIsNotEqualTo(struct PAPair one, struct PAPair other);
 # 10 "./src/PA/Link.c" 2

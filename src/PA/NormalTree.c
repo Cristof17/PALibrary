@@ -15,19 +15,21 @@ DllExport struct PANormalTree PAAllocateNormalTree(struct PATree tree)
     struct PANormalTree normalTree;
     return normalTree;
 }
-DllExport PAResult PADeleteNormalTree(struct PANormalTree PA)
+DllExport struct PANormalTree PADeleteNormalTree(struct PANormalTree PA)
 {
-    PAResult result;
-    result = PARESULT_SUCCESS;
-    return result;
+    return PA;
+    // PAResult result;
+    // result = PARESULT_SUCCESS;
+    // return result;
 }
-DllExport PAResult PARuinNormalTree(struct PANormalTree PA)
+DllExport struct PANormalTree PARuinNormalTree(struct PANormalTree PA)
 {
-    PAResult returnCode;
-    returnCode = PARESULT_SUCCESS;
+    return PA;
+    // PAResult returnCode;
+    // returnCode = PARESULT_SUCCESS;
     // free(Tree);
     // returnCode = PATreeFinish(&PA->tree);
-    return returnCode;
+    // return returnCode;
     // struct PANormalTree Empty;
     // PA.tree = PATreePerformRuin(PA.tree);
     // return PA;

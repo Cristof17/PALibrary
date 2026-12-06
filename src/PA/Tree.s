@@ -70,12 +70,21 @@ _PACopyTree:                            ; @PACopyTree
 _PADeleteTree:                          ; @PADeleteTree
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #16
-	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	str	wzr, [sp, #4]
-	ldr	w0, [sp, #4]
-	add	sp, sp, #16
+	sub	sp, sp, #32
+	stp	x29, x30, [sp, #16]             ; 16-byte Folded Spill
+	add	x29, sp, #16
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x1, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	mov	x8, x1
+	str	x8, [sp, #8]
+	mov	x2, #64                         ; =0x40
+	bl	_memcpy
+	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
+	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function

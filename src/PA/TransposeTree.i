@@ -2092,8 +2092,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PATransposeTree PAAllocateTransposeTree(struct PATree tree);
           struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, struct PATree Tree);
           struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
-          PAResult PARuinTransposeTree(struct PATransposeTree PA);
-          PAResult PADeleteTransposeTree(struct PATransposeTree PA);
+          struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
+          struct PATransposeTree PADeleteTransposeTree(struct PATransposeTree PA);
           PABool PATransposeTreeIsEqualTo(struct PATransposeTree one, struct PATransposeTree other);
           PABool PATransposeTreeIsNotEqualTo(struct PATransposeTree one, struct PATransposeTree other);
           int PATransposeTreeGetResult();
@@ -2118,8 +2118,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PATree PAAllocateTree();
           struct PATree PACopyTree(struct PATree from, struct PATree to);
           struct PATree PAInitialiseTree(struct PATree PA, struct PACount N, struct PACount M, struct PAList Adj, struct PAElement Source);
-          PAResult PARuinTree(struct PATree PA);
-          PAResult PADeleteTree(struct PATree PA);
+          struct PATree PARuinTree(struct PATree PA);
+          struct PATree PADeleteTree(struct PATree PA);
           PABool PATreeIsEqualTo(struct PATree one, struct PATree other);
           PABool PATreeIsNotEqualTo(struct PATree one, struct PATree other);
 # 10 "./src/PA/TransposeTree.c" 2
@@ -2147,19 +2147,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     struct PATransposeTree copy;
     return copy;
 }
-          PAResult PARuinTransposeTree(struct PATransposeTree PA)
+          struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA)
 {
-
-
-    int returnCode;
-    returnCode = ((int)0);
-
-
-
-
-
-    return returnCode;
-
+    return PA;
+# 48 "./src/PA/TransposeTree.c"
 }
           int PATransposeTreeGetResult()
 {

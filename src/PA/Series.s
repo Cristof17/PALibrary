@@ -59,10 +59,12 @@ _PADeleteSeries:                        ; @PADeleteSeries
 ; %bb.0:
 	sub	sp, sp, #32
 	.cfi_def_cfa_offset 32
-	str	x0, [sp, #16]
-	str	x1, [sp, #24]
-	str	wzr, [sp, #12]
-	ldr	w0, [sp, #12]
+	str	x0, [sp]
+	str	x1, [sp, #8]
+	ldr	q0, [sp]
+	str	q0, [sp, #16]
+	ldr	x0, [sp, #16]
+	ldr	x1, [sp, #24]
 	add	sp, sp, #32
 	ret
 	.cfi_endproc
@@ -74,10 +76,12 @@ _PARuinSeries:                          ; @PARuinSeries
 ; %bb.0:
 	sub	sp, sp, #32
 	.cfi_def_cfa_offset 32
-	str	x0, [sp, #16]
-	str	x1, [sp, #24]
-	str	wzr, [sp, #12]
-	ldr	w0, [sp, #12]
+	str	x0, [sp]
+	str	x1, [sp, #8]
+	ldr	q0, [sp]
+	str	q0, [sp, #16]
+	ldr	x0, [sp, #16]
+	ldr	x1, [sp, #24]
 	add	sp, sp, #32
 	ret
 	.cfi_endproc

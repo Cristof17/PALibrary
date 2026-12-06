@@ -2091,8 +2091,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PATree PAAllocateTree();
           struct PATree PACopyTree(struct PATree from, struct PATree to);
           struct PATree PAInitialiseTree(struct PATree PA, struct PACount N, struct PACount M, struct PAList Adj, struct PAElement Source);
-          PAResult PARuinTree(struct PATree PA);
-          PAResult PADeleteTree(struct PATree PA);
+          struct PATree PARuinTree(struct PATree PA);
+          struct PATree PADeleteTree(struct PATree PA);
           PABool PATreeIsEqualTo(struct PATree one, struct PATree other);
           PABool PATreeIsNotEqualTo(struct PATree one, struct PATree other);
 # 4 "./src/PA/Tree.c" 2
@@ -2103,10 +2103,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PACount PACopyCount(struct PACount from, struct PACount to);
           struct PACount PARuinCount(struct PACount PA);
           struct PACount PADeleteCount(struct PACount PA);
-          PAResult PACountIsLessThan(struct PACount one, struct PACount other);
-          PAResult PACountIsEqualTo(struct PACount one, struct PACount other);
-          PAResult PACountIsGreaterThan(struct PACount one, struct PACount other);
-          PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsLessThan(struct PACount one, struct PACount other);
+          PABool PACountIsEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsGreaterThan(struct PACount one, struct PACount other);
+          PABool PACountIsNotEqualTo(struct PACount one, struct PACount other);
 # 5 "./src/PA/Tree.c" 2
 # 1 "./include/PA/Element.h" 1
 # 12 "./include/PA/Element.h"
@@ -2119,10 +2119,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAElement PARuinElement(struct PAElement PA);
           struct PAElement PADeleteElement(struct PAElement PA);
           struct PAElement PACopyElement(struct PAElement from, struct PAElement to);
-          PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
+          PABool PAElementIsLessThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
+          PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
 # 6 "./src/PA/Tree.c" 2
 # 1 "./include/PA/List.h" 1
 
@@ -2136,8 +2136,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAList PARuinList(struct PAList PA);
           struct PAList PADeleteList(struct PAList PA);
           struct PAList PACopyList(struct PAList from, struct PAList to);
-          PAResult PAListIsEqualTo(struct PAList one, struct PAList other);
-          PAResult PAListIsNotEqualTo(struct PAList one, struct PAList other);
+          PABool PAListIsEqualTo(struct PAList one, struct PAList other);
+          PABool PAListIsNotEqualTo(struct PAList one, struct PAList other);
 void PAPrintList(struct PAList List);
 # 7 "./src/PA/Tree.c" 2
 # 1 "./include/PA/Memory.h" 1
@@ -2156,11 +2156,12 @@ void PAPrintList(struct PAList List);
 {
     return to;
 }
-          PAResult PADeleteTree(struct PATree PA)
+          struct PATree PADeleteTree(struct PATree PA)
 {
-    PAResult result;
-    result = ((int)0);
-    return result;
+    return PA;
+
+
+
 }
           struct PATransposeTree PATransposeTreeBuildPart()
 {

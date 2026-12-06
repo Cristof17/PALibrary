@@ -34,18 +34,20 @@ DllExport struct PASeries PAInitialiseSeries(struct PASeries Series,
 {
     return Series;
 }
-    DllExport PAResult PADeleteSeries(struct PASeries PA)
-    {
-        PAResult result;
-        result = PARESULT_SUCCESS;
-        return result;
-    }
+DllExport struct PASeries PADeleteSeries(struct PASeries PA)
+{
+        return PA;
+        // PAResult result;
+        // result = PARESULT_SUCCESS;
+        // return result;
+}
 
-    DllExport PAResult PARuinSeries(struct PASeries PA)
+DllExport struct PASeries PARuinSeries(struct PASeries PA)
     {
-        PAResult result;
-        result = PARESULT_SUCCESS;
-        return result;
+        return PA;
+        // PAResult result;
+        // result = PARESULT_SUCCESS;
+        // return result;
     }
 
 DllExport

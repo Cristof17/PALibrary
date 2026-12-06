@@ -1888,8 +1888,8 @@ struct Facade {
           struct PAList PARuinList(struct PAList PA);
           struct PAList PADeleteList(struct PAList PA);
           struct PAList PACopyList(struct PAList from, struct PAList to);
-          PAResult PAListIsEqualTo(struct PAList one, struct PAList other);
-          PAResult PAListIsNotEqualTo(struct PAList one, struct PAList other);
+          PABool PAListIsEqualTo(struct PAList one, struct PAList other);
+          PABool PAListIsNotEqualTo(struct PAList one, struct PAList other);
 void PAPrintList(struct PAList List);
 # 7 "./src/BFS/Record.c" 2
 # 1 "./include/PA/Count.h" 1
@@ -1899,10 +1899,10 @@ void PAPrintList(struct PAList List);
           struct PACount PACopyCount(struct PACount from, struct PACount to);
           struct PACount PARuinCount(struct PACount PA);
           struct PACount PADeleteCount(struct PACount PA);
-          PAResult PACountIsLessThan(struct PACount one, struct PACount other);
-          PAResult PACountIsEqualTo(struct PACount one, struct PACount other);
-          PAResult PACountIsGreaterThan(struct PACount one, struct PACount other);
-          PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsLessThan(struct PACount one, struct PACount other);
+          PABool PACountIsEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsGreaterThan(struct PACount one, struct PACount other);
+          PABool PACountIsNotEqualTo(struct PACount one, struct PACount other);
 # 8 "./src/BFS/Record.c" 2
 # 1 "./include/PA/Result.h" 1
 # 9 "./src/BFS/Record.c" 2

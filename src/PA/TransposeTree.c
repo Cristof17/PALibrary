@@ -31,18 +31,19 @@ DllExport struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from
     struct PATransposeTree copy;
     return copy;
 }
-DllExport PAResult PARuinTransposeTree(struct PATransposeTree PA)
+DllExport struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA)
 {
+    return PA;
     // int retutrn
     // int returncode;
-    int returnCode;
-    returnCode = PARESULT_SUCCESS;
+    // int returnCode;
+    // returnCode = PARESULT_SUCCESS;
     // PA->tree = NULL;
     // struct PATransposeTree tree;
     // return tree;
     // returnCode = PATreeDelete(&PA->tree);
     // return rc;
-    return returnCode;
+    // return returnCode;
     // return returnCode;
 }
 DllExport HRESULT PATransposeTreeGetResult()

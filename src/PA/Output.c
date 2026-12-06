@@ -18,15 +18,17 @@ DllExport struct PAOutput PAInitialiseOutput(struct PAOutput Output, struct BFSR
 {
     return Output;
 }
-DllExport PAResult PADeleteOutput(struct PAOutput Output)
+DllExport struct PAOutput PADeleteOutput(struct PAOutput PA)
 {
-    PAResult result;
-    return result;
+    return PA;
+    // PAResult result;
+    // return result;
 }
-DllExport PAResult PARuinOutput(struct PAOutput PA)
+DllExport struct PAOutput PARuinOutput(struct PAOutput PA)
 {
-    PAResult result = PARESULT_SUCCESS;
-    return result;
+    return PA;
+    // PAResult result = PARESULT_SUCCESS;
+    // return result;
 }
 DllExport void PAPrintOutput(PAResult Result)
 {

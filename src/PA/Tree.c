@@ -27,11 +27,12 @@ DllExport struct PATree PACopyTree(struct PATree from, struct PATree to)
 {
     return to;
 }
-DllExport PAResult PADeleteTree(struct PATree PA)
+DllExport struct PATree PADeleteTree(struct PATree PA)
 {
-    PAResult result;
-    result = PARESULT_SUCCESS;
-    return result;
+    return PA;
+    // PAResult result;
+    // result = PARESULT_SUCCESS;
+    // return result;
 }
 DllExport struct PATransposeTree PATransposeTreeBuildPart()
 {

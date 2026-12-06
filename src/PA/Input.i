@@ -1892,10 +1892,10 @@ struct Facade {
 
           struct PAInput PAInitialiseInput(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
 
-          PAResult PARuinInput(struct PAInput PA);
-          PAResult PADeleteInput(struct PAInput PA);
-          PAResult PAInputIsEqualTo(struct PAInput one, struct PAInput other);
-          PAResult PAInputIsNotEqualTo(struct PAInput one, struct PAInput other);
+          PABool PARuinInput(struct PAInput PA);
+          PABool PADeleteInput(struct PAInput PA);
+          PABool PAInputIsEqualTo(struct PAInput one, struct PAInput other);
+          PABool PAInputIsNotEqualTo(struct PAInput one, struct PAInput other);
 # 11 "./src/PA/Input.c" 2
 # 1 "./include/PA/Count.h" 1
 # 11 "./include/PA/Count.h"
@@ -1904,10 +1904,10 @@ struct Facade {
           struct PACount PACopyCount(struct PACount from, struct PACount to);
           struct PACount PARuinCount(struct PACount PA);
           struct PACount PADeleteCount(struct PACount PA);
-          PAResult PACountIsLessThan(struct PACount one, struct PACount other);
-          PAResult PACountIsEqualTo(struct PACount one, struct PACount other);
-          PAResult PACountIsGreaterThan(struct PACount one, struct PACount other);
-          PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsLessThan(struct PACount one, struct PACount other);
+          PABool PACountIsEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsGreaterThan(struct PACount one, struct PACount other);
+          PABool PACountIsNotEqualTo(struct PACount one, struct PACount other);
 # 12 "./src/PA/Input.c" 2
 # 1 "./include/PA/Element.h" 1
 # 12 "./include/PA/Element.h"
@@ -1920,10 +1920,10 @@ struct Facade {
           struct PAElement PARuinElement(struct PAElement PA);
           struct PAElement PADeleteElement(struct PAElement PA);
           struct PAElement PACopyElement(struct PAElement from, struct PAElement to);
-          PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
+          PABool PAElementIsLessThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
+          PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
 # 13 "./src/PA/Input.c" 2
 
 

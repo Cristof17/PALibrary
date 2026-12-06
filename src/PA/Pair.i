@@ -2094,8 +2094,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAPair PAAllocatePair(struct PAElement, struct PAElement);
           struct PAPair PAInitialisePair(struct PAPair PA, struct PAElement Element1, struct PAElement Element2);
           struct PAPair PACopyPair(struct PAPair from, struct PAPair to);
-          PAResult PARuinPair(struct PAPair PA);
-          PAResult PADeletePair(struct PAPair PA);
+          struct PAPair PARuinPair(struct PAPair PA);
+          struct PAPair PADeletePair(struct PAPair PA);
           PABool PAPairIsEqualTo(struct PAPair one, struct PAPair other);
           PABool PAPairIsNotEqualTo(struct PAPair one, struct PAPair other);
 # 7 "./src/PA/Pair.c" 2
@@ -2110,10 +2110,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAElement PARuinElement(struct PAElement PA);
           struct PAElement PADeleteElement(struct PAElement PA);
           struct PAElement PACopyElement(struct PAElement from, struct PAElement to);
-          PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
+          PABool PAElementIsLessThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
+          PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
 # 8 "./src/PA/Pair.c" 2
 
 
@@ -2137,9 +2137,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     return temp;
     return temp;
 }
-          PAResult PARuinPair(struct PAPair PA)
+          struct PAPair PARuinPair(struct PAPair PA)
 {
-    PAResult result;
-    return result;
+    return PA;
+
+
 
 }

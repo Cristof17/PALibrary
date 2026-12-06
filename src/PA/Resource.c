@@ -24,16 +24,18 @@ DllExport struct PAResource PACopyResource(struct PAResource from, struct PAReso
     to.value = temp.value;
     return to;
 }
-DllExport PAResult PARuinResource(struct PAResource PA)
+DllExport struct PAResource PARuinResource(struct PAResource PA)
 {
-    PAResult result;
-    return result;
+    return PA;
+    // PAResult result;
+    // return result;
     // return PA;
 }
-DllExport PAResult PADeleteResource(struct PAResource Resource)
+DllExport struct PAResource PADeleteResource(struct PAResource PA)
 {
-    PAResult result;
-    return result;
+    return PA;
+    // PAResult result;
+    // return result;
     // return Resource;
 }
 DllExport PABool PAResourceIsLessThan(struct PAResource one,struct PAResource other)

@@ -2093,8 +2093,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, struct PAElement adj[]);
           struct PASeries PACopySeries(struct PASeries from, struct PASeries to);
           struct PAResource PAGetSeries(struct PAData Data);
-          PAResult PADeleteSeries(struct PASeries PA);
-          PAResult PARuinSeries(struct PASeries PA);
+          struct PASeries PADeleteSeries(struct PASeries PA);
+          struct PASeries PARuinSeries(struct PASeries PA);
           PABool PASeriesIsEqualTo(struct PASeries one, struct PASeries other);
           PABool PASeriesIsNotEqualTo(struct PASeries one, struct PASeries other);
           void PAPrintSeries(struct PASeries Series);
@@ -2106,10 +2106,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PACount PACopyCount(struct PACount from, struct PACount to);
           struct PACount PARuinCount(struct PACount PA);
           struct PACount PADeleteCount(struct PACount PA);
-          PAResult PACountIsLessThan(struct PACount one, struct PACount other);
-          PAResult PACountIsEqualTo(struct PACount one, struct PACount other);
-          PAResult PACountIsGreaterThan(struct PACount one, struct PACount other);
-          PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsLessThan(struct PACount one, struct PACount other);
+          PABool PACountIsEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsGreaterThan(struct PACount one, struct PACount other);
+          PABool PACountIsNotEqualTo(struct PACount one, struct PACount other);
 # 9 "./src/PA/Series.c" 2
 # 1 "./include/PA/Element.h" 1
 # 12 "./include/PA/Element.h"
@@ -2122,10 +2122,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAElement PARuinElement(struct PAElement PA);
           struct PAElement PADeleteElement(struct PAElement PA);
           struct PAElement PACopyElement(struct PAElement from, struct PAElement to);
-          PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
+          PABool PAElementIsLessThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
+          PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
 # 10 "./src/PA/Series.c" 2
 # 1 "./include/PA/Memory.h" 1
 # 11 "./src/PA/Series.c" 2
@@ -2144,18 +2144,20 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 {
     return Series;
 }
-              PAResult PADeleteSeries(struct PASeries PA)
-    {
-        PAResult result;
-        result = ((int)0);
-        return result;
-    }
+          struct PASeries PADeleteSeries(struct PASeries PA)
+{
+        return PA;
 
-              PAResult PARuinSeries(struct PASeries PA)
+
+
+}
+
+          struct PASeries PARuinSeries(struct PASeries PA)
     {
-        PAResult result;
-        result = ((int)0);
-        return result;
+        return PA;
+
+
+
     }
 
 

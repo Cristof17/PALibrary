@@ -1885,10 +1885,10 @@ struct Facade {
           struct PAData PARuinData(struct PAData PA);
           struct PAData PADeleteData(struct PAData PA);
           struct PAData PACopyData(struct PAData from, struct PAData to);
-          PAResult PADataIsLessThan(struct PAData one, struct PAData other);
-          PAResult PADataIsEqualTo(struct PAData one, struct PAData other);
-          PAResult PADataIsGreaterThan(struct PAData one, struct PAData other);
-          PAResult PADataIsNotEqualTo(struct PAData one, struct PAData other);
+          PABool PADataIsLessThan(struct PAData one, struct PAData other);
+          PABool PADataIsEqualTo(struct PAData one, struct PAData other);
+          PABool PADataIsGreaterThan(struct PAData one, struct PAData other);
+          PABool PADataIsNotEqualTo(struct PAData one, struct PAData other);
 # 4 "./src/PA/Data.c" 2
 # 1 "./include/PA/Resource.h" 1
 
@@ -1900,8 +1900,8 @@ struct Facade {
           struct PAResource PAInitialiseResource(struct PAResource PA, struct PANumber Number);
           struct PAResource PAAllocateResource();
           struct PAResource PACopyResource(struct PAResource from, struct PAResource to);
-          PAResult PADeleteResource(struct PAResource PA);
-          PAResult PARuinResource(struct PAResource PA);
+          struct PAResource PADeleteResource(struct PAResource PA);
+          struct PAResource PARuinResource(struct PAResource PA);
           PABool PAResourceIsLessThan(struct PAResource one, struct PAResource other);
           PABool PAResourceIsGreaterThan(struct PAResource one, struct PAResource other);
           PABool PAResourceIsEqualTo(struct PAResource one, struct PAResource other);

@@ -2133,8 +2133,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PATree PAAllocateTree();
           struct PATree PACopyTree(struct PATree from, struct PATree to);
           struct PATree PAInitialiseTree(struct PATree PA, struct PACount N, struct PACount M, struct PAList Adj, struct PAElement Source);
-          PAResult PARuinTree(struct PATree PA);
-          PAResult PADeleteTree(struct PATree PA);
+          struct PATree PARuinTree(struct PATree PA);
+          struct PATree PADeleteTree(struct PATree PA);
           PABool PATreeIsEqualTo(struct PATree one, struct PATree other);
           PABool PATreeIsNotEqualTo(struct PATree one, struct PATree other);
 # 9 "./src/BFS/Procedure.c" 2
@@ -2149,10 +2149,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PAElement PARuinElement(struct PAElement PA);
           struct PAElement PADeleteElement(struct PAElement PA);
           struct PAElement PACopyElement(struct PAElement from, struct PAElement to);
-          PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
-          PAResult PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
+          PABool PAElementIsLessThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
+          PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
 # 10 "./src/BFS/Procedure.c" 2
 # 1 "./include/BFS/Procedure.h" 1
 
@@ -2184,10 +2184,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
           struct PAInput PAInitialiseInput(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
 
-          PAResult PARuinInput(struct PAInput PA);
-          PAResult PADeleteInput(struct PAInput PA);
-          PAResult PAInputIsEqualTo(struct PAInput one, struct PAInput other);
-          PAResult PAInputIsNotEqualTo(struct PAInput one, struct PAInput other);
+          PABool PARuinInput(struct PAInput PA);
+          PABool PADeleteInput(struct PAInput PA);
+          PABool PAInputIsEqualTo(struct PAInput one, struct PAInput other);
+          PABool PAInputIsNotEqualTo(struct PAInput one, struct PAInput other);
 # 13 "./src/BFS/Procedure.c" 2
 # 26 "./src/BFS/Procedure.c"
 int BFS()

@@ -32,24 +32,24 @@ DllExport struct PAStatus PACopyStatus(struct PAStatus from, struct PAStatus to)
     to = temp;
     return to;
 }
-DllExport PAResult PADeleteStatus(struct PAStatus PA)
+DllExport struct PAStatus PADeleteStatus(struct PAStatus PA)
 {
-    PAResult result;
+    // PAResult result;
     struct PAStatus temp;;
     temp.visited = NULL;
     PA = temp;
-    // return PA;
-    return result;
+    return PA;
+    // return result;
 }
-DllExport PAResult PARuinStatus(struct PAStatus PA)
+DllExport struct PAStatus PARuinStatus(struct PAStatus PA)
 {
-    PAResult result;
+    // PAResult result;
     struct PAStatus temp;
     temp = PA;
     temp.visited = NULL;
     PA = temp;
-    // return PA;
-    return result;
+    return PA;
+    // return result;
 }
 DllExport PABool PAStatusIsNotEqualTo(struct PAStatus one,struct PAStatus other)
 {

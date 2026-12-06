@@ -1885,8 +1885,8 @@ struct Facade {
  struct PANormalTree PAAllocateNormalTree(struct PATree tree);
           struct PANormalTree PAInitialiseNormalTree(struct PANormalTree PA, struct PATree Tree );
           struct PANormalTree PACopyNormalTree(struct PANormalTree from, struct PANormalTree to);
-          PAResult PARuinNormalTree(struct PANormalTree PA);
-          PAResult PADeleteNormalTree(struct PANormalTree PA);
+          struct PANormalTree PARuinNormalTree(struct PANormalTree PA);
+          struct PANormalTree PADeleteNormalTree(struct PANormalTree PA);
           struct PANormalTree PAGrafNormalBuildPart();
           PABool PANormalTreeIsEqualTo(struct PANormalTree one, struct PANormalTree other);
           PABool PANormalTreeIsNotEqualTo(struct PANormalTree one, struct PANormalTree other);
@@ -2110,8 +2110,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PATree PAAllocateTree();
           struct PATree PACopyTree(struct PATree from, struct PATree to);
           struct PATree PAInitialiseTree(struct PATree PA, struct PACount N, struct PACount M, struct PAList Adj, struct PAElement Source);
-          PAResult PARuinTree(struct PATree PA);
-          PAResult PADeleteTree(struct PATree PA);
+          struct PATree PARuinTree(struct PATree PA);
+          struct PATree PADeleteTree(struct PATree PA);
           PABool PATreeIsEqualTo(struct PATree one, struct PATree other);
           PABool PATreeIsNotEqualTo(struct PATree one, struct PATree other);
 # 7 "./src/PA/NormalTree.c" 2
@@ -2126,20 +2126,15 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     struct PANormalTree normalTree;
     return normalTree;
 }
-          PAResult PADeleteNormalTree(struct PANormalTree PA)
+          struct PANormalTree PADeleteNormalTree(struct PANormalTree PA)
 {
-    PAResult result;
-    result = ((int)0);
-    return result;
+    return PA;
+
+
+
 }
-          PAResult PARuinNormalTree(struct PANormalTree PA)
+          struct PANormalTree PARuinNormalTree(struct PANormalTree PA)
 {
-    PAResult returnCode;
-    returnCode = ((int)0);
-
-
-    return returnCode;
-
-
-
+    return PA;
+# 36 "./src/PA/NormalTree.c"
 }

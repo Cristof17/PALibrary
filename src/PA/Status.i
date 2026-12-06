@@ -1886,8 +1886,8 @@ struct Facade {
  struct PAStatus PAInitialiseStatus(struct PAStatus PA, PAValue Resource);
           struct PAStatus PAAllocateStatus();
           struct PAStatus PACopyStatus(struct PAStatus from, struct PAStatus to);
-          PAResult PADeleteStatus(struct PAStatus PA);
-          PAResult PARuinStatus(struct PAStatus PA);
+          struct PAStatus PADeleteStatus(struct PAStatus PA);
+          struct PAStatus PARuinStatus(struct PAStatus PA);
           PABool PAStatusIsNotEqualTo(struct PAStatus one, struct PAStatus other);
           PABool PAStatusIsEqualTo(struct PAStatus one, struct PAStatus other);
 # 7 "./src/PA/Status.c" 2
@@ -1901,8 +1901,8 @@ struct Facade {
           struct PAResource PAInitialiseResource(struct PAResource PA, struct PANumber Number);
           struct PAResource PAAllocateResource();
           struct PAResource PACopyResource(struct PAResource from, struct PAResource to);
-          PAResult PADeleteResource(struct PAResource PA);
-          PAResult PARuinResource(struct PAResource PA);
+          struct PAResource PADeleteResource(struct PAResource PA);
+          struct PAResource PARuinResource(struct PAResource PA);
           PABool PAResourceIsLessThan(struct PAResource one, struct PAResource other);
           PABool PAResourceIsGreaterThan(struct PAResource one, struct PAResource other);
           PABool PAResourceIsEqualTo(struct PAResource one, struct PAResource other);
@@ -1936,24 +1936,24 @@ struct Facade {
     to = temp;
     return to;
 }
-          PAResult PADeleteStatus(struct PAStatus PA)
+          struct PAStatus PADeleteStatus(struct PAStatus PA)
 {
-    PAResult result;
+
     struct PAStatus temp;;
     temp.visited = 0;
     PA = temp;
+    return PA;
 
-    return result;
 }
-          PAResult PARuinStatus(struct PAStatus PA)
+          struct PAStatus PARuinStatus(struct PAStatus PA)
 {
-    PAResult result;
+
     struct PAStatus temp;
     temp = PA;
     temp.visited = 0;
     PA = temp;
+    return PA;
 
-    return result;
 }
           PABool PAStatusIsNotEqualTo(struct PAStatus one,struct PAStatus other)
 {

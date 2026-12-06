@@ -1884,8 +1884,8 @@ struct Facade {
 # 7 "./include/PA/Output.h" 2
  struct PAOutput PAAllocateOutput();
           struct PAOutput PAInitialiseOutput(struct PAOutput PA, struct BFSRecord Value);
-          PAResult PADeleteOutput(struct PAOutput PA);
-          PAResult PARuinOutput(struct PAOutput PA);
+          struct PAOutput PADeleteOutput(struct PAOutput PA);
+          struct PAOutput PARuinOutput(struct PAOutput PA);
           PABool PAOutputIsEqualTo(struct PAOutput one, struct PAOutput other);
           PABool PAOutputIsNotEqualTo(struct PAOutput one, struct PAOutput other);
           void PAPrintOutput(PAResult Result);
@@ -1920,15 +1920,17 @@ struct Facade {
 {
     return Output;
 }
-          PAResult PADeleteOutput(struct PAOutput Output)
+          struct PAOutput PADeleteOutput(struct PAOutput PA)
 {
-    PAResult result;
-    return result;
+    return PA;
+
+
 }
-          PAResult PARuinOutput(struct PAOutput PA)
+          struct PAOutput PARuinOutput(struct PAOutput PA)
 {
-    PAResult result = ((int)0);
-    return result;
+    return PA;
+
+
 }
           void PAPrintOutput(PAResult Result)
 {

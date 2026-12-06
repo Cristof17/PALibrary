@@ -1883,8 +1883,8 @@ struct Facade {
           struct PAResource PAInitialiseResource(struct PAResource PA, struct PANumber Number);
           struct PAResource PAAllocateResource();
           struct PAResource PACopyResource(struct PAResource from, struct PAResource to);
-          PAResult PADeleteResource(struct PAResource PA);
-          PAResult PARuinResource(struct PAResource PA);
+          struct PAResource PADeleteResource(struct PAResource PA);
+          struct PAResource PARuinResource(struct PAResource PA);
           PABool PAResourceIsLessThan(struct PAResource one, struct PAResource other);
           PABool PAResourceIsGreaterThan(struct PAResource one, struct PAResource other);
           PABool PAResourceIsEqualTo(struct PAResource one, struct PAResource other);
@@ -1927,16 +1927,18 @@ struct Facade {
     to.value = temp.value;
     return to;
 }
-          PAResult PARuinResource(struct PAResource PA)
+          struct PAResource PARuinResource(struct PAResource PA)
 {
-    PAResult result;
-    return result;
+    return PA;
+
+
 
 }
-          PAResult PADeleteResource(struct PAResource Resource)
+          struct PAResource PADeleteResource(struct PAResource PA)
 {
-    PAResult result;
-    return result;
+    return PA;
+
+
 
 }
           PABool PAResourceIsLessThan(struct PAResource one,struct PAResource other)

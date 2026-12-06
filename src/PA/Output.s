@@ -34,8 +34,13 @@ _PADeleteOutput:                        ; @PADeleteOutput
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	ldr	w0, [sp, #4]
+	mov	x9, x8
+	mov	x8, x0
+	str	x8, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x9]
+	ldr	x8, [x0, #16]
+	str	x8, [x9, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
@@ -47,9 +52,13 @@ _PARuinOutput:                          ; @PARuinOutput
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	str	wzr, [sp, #4]
-	ldr	w0, [sp, #4]
+	mov	x9, x8
+	mov	x8, x0
+	str	x8, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x9]
+	ldr	x8, [x0, #16]
+	str	x8, [x9, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
