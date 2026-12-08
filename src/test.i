@@ -2232,7 +2232,6 @@ void PAPrintList(struct PAList List);
           struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
           struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
           struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
-          struct PATransposeTree PADeleteTransposeTree(struct PATransposeTree PA);
           PABool PATransposeTreeIsEqualTo(struct PATransposeTree one, struct PATransposeTree other);
           PABool PATransposeTreeIsNotEqualTo(struct PATransposeTree one, struct PATransposeTree other);
           int PATransposeTreeGetResult();

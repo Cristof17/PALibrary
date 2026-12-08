@@ -1,5 +1,5 @@
-#ifndef _INCLUDE_PA_NUMBER_H_
-#define _INCLUDE_PA_NUMBER_H_   1
+#ifndef INCLUDE_PA_NUMBER_H_
+#define INCLUDE_PA_NUMBER_H_   1
 #include <types.h>
 #include <defs.h>
 DllExport struct PANumber PAAllocateNumber();

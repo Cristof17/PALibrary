@@ -1,5 +1,5 @@
-#ifndef INCLUDE_PADATA_H_
-#define INCLUDE_PADATA_H_	1
+#ifndef INCLUDE_PA_DATA_H_
+#define INCLUDE_PA_DATA_H_	1
 
 #include <types.h>
 #include <defs.h>

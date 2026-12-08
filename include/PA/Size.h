@@ -1,5 +1,5 @@
-#ifndef PA_SIZE_H
-#define PA_SIZE_H 1
+#ifndef INCLUDE_PA_SIZE_H
+#define INCLUDE_PA_SIZE_H 1
 #include <defs.h>
 #include <types.h>
 #include <stdlib.h>
