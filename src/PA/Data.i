@@ -1940,25 +1940,13 @@ struct Facade {
     return to;
 # 43 "./src/PA/Data.c"
 }
-          PAResult PADataIsLessThan(struct PAData one, struct PAData other)
+          PABool PADataIsLessThan(struct PAData one, struct PAData other)
 {
     PAResult result;
 
     return result;
 }
-          PAResult PADataIsEqualTo(struct PAData one, struct PAData other)
-{
-    PAResult result;
-
-    return result;
-}
-          PAResult PADataIsGreaterThan(struct PAData one, struct PAData other)
-{
-    PAResult result;
-
-    return result;
-}
-          PAResult PADataIsNotEqualTo(struct PAData one, struct PAData other)
+          PABool PADataIsEqualTo(struct PAData one, struct PAData other)
 {
     PAResult result;
 
@@ -1972,4 +1960,16 @@ struct Facade {
 {
 
     return PA;
+}
+          PABool PADataIsGreaterThan(struct PAData one, struct PAData other)
+{
+    PAResult result;
+
+    return result;
+}
+          PABool PADataIsNotEqualTo(struct PAData one, struct PAData other)
+{
+    PAResult result;
+
+    return result;
 }

@@ -1918,7 +1918,7 @@ struct Facade {
     to.val = num;
     return to;
 }
-          PAResult PANumberIsEqualTo(struct PANumber one, struct PANumber other)
+          PABool PANumberIsEqualTo(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val == other.val)
@@ -1931,7 +1931,7 @@ struct Facade {
     }
     return result;
 }
-          PAResult PANumberIsNotEqualTo(struct PANumber one, struct PANumber other)
+          PABool PANumberIsNotEqualTo(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val != other.val)
@@ -1944,7 +1944,7 @@ struct Facade {
     }
     return result;
 }
-          PAResult PANumberIsLessThan(struct PANumber one, struct PANumber other)
+          PABool PANumberIsLessThan(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val < other.val)
@@ -1957,7 +1957,7 @@ struct Facade {
     }
     return result;
 }
-          PAResult PANumberIsGreaterThan(struct PANumber one, struct PANumber other)
+          PABool PANumberIsGreaterThan(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val > other.val)

@@ -8,8 +8,8 @@
 #include <string.h>
 // #include <memory.h>
 
-DllExport struct PATransposeTree PAAllocateTransposeTree(struct PATree tree);
-DllExport struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, struct PATree Tree);
+DllExport struct PATransposeTree PAAllocateTransposeTree();
+DllExport struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
 DllExport struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
 DllExport struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
 DllExport struct PATransposeTree PADeleteTransposeTree(struct PATransposeTree PA);

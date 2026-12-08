@@ -1933,25 +1933,25 @@ struct Facade {
 {
     return PA;
 }
-          PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other)
+          PABool PAElementIsLessThan(struct PAElement one, struct PAElement other)
 {
     PAResult result;
 
     return result;
 }
-          PAResult PAElementIsEqualTo(struct PAElement one,struct PAElement other)
+          PABool PAElementIsEqualTo(struct PAElement one,struct PAElement other)
 {
     PAResult result;
 
     return result;
 }
-          PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other)
+          PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other)
 {
     PAResult result;
 
     return result;
 }
-          PAResult PAElementIsNotEqaulTo(struct PAElement one, struct PAElement other)
+          PABool PAElementIsNotEqaulTo(struct PAElement one, struct PAElement other)
 {
     PAResult result;
 

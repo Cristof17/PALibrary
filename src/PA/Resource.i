@@ -1936,6 +1936,10 @@ struct Facade {
 }
           struct PAResource PADeleteResource(struct PAResource PA)
 {
+
+
+
+
     return PA;
 
 

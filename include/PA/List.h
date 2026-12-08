@@ -5,7 +5,7 @@
 #include <defs.h>
 #include <types.h>
 DllExport struct PAList PAAllocateList();
-DllExport struct PAList PAInitialiseList(struct PAList PA, PAValue N, PAAdress adj);
+DllExport struct PAList PAInitialiseList(struct PAList PA, struct PACount N, PAAdress adj);
 DllExport struct PAList PARuinList(struct PAList PA);
 DllExport struct PAList PADeleteList(struct PAList PA);
 DllExport struct PAList PACopyList(struct PAList from, struct PAList to);

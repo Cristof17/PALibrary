@@ -2149,7 +2149,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
           struct PAList PAAllocateList();
-          struct PAList PAInitialiseList(struct PAList PA, PAValue N, PAAdress adj);
+          struct PAList PAInitialiseList(struct PAList PA, struct PACount N, PAAdress adj);
           struct PAList PARuinList(struct PAList PA);
           struct PAList PADeleteList(struct PAList PA);
           struct PAList PACopyList(struct PAList from, struct PAList to);
@@ -2202,7 +2202,7 @@ void PAPrintList(struct PAList List);
 # 17 "./include/PA/Series.h" 2
 
           struct PASeries PAAllocateSeries();
-          struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, struct PAElement adj[]);
+          struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, UIntPtr adj);
           struct PASeries PACopySeries(struct PASeries from, struct PASeries to);
           struct PAResource PAGetSeries(struct PAData Data);
           struct PASeries PADeleteSeries(struct PASeries PA);
@@ -2239,8 +2239,8 @@ void PAPrintList(struct PAList List);
 # 9 "./include/PA/TransposeTree.h" 2
 
 
-          struct PATransposeTree PAAllocateTransposeTree(struct PATree tree);
-          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, struct PATree Tree);
+          struct PATransposeTree PAAllocateTransposeTree();
+          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
           struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
           struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
           struct PATransposeTree PADeleteTransposeTree(struct PATransposeTree PA);

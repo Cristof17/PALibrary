@@ -2089,8 +2089,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 # 9 "./include/PA/TransposeTree.h" 2
 
 
-          struct PATransposeTree PAAllocateTransposeTree(struct PATree tree);
-          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, struct PATree Tree);
+          struct PATransposeTree PAAllocateTransposeTree();
+          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
           struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
           struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
           struct PATransposeTree PADeleteTransposeTree(struct PATransposeTree PA);
@@ -2130,13 +2130,13 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
 
-          struct PATransposeTree PAAllocateTransposeTree(struct PATree rtree)
+          struct PATransposeTree PAAllocateTransposeTree()
 {
     struct PATransposeTree transposeTree;
     return transposeTree;
 }
 
-          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree TransposeTree, struct PATree Value)
+          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree TransposeTree, UIntPtr Tree)
 {
     struct PATransposeTree tree;
     return TransposeTree;

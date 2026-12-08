@@ -31,25 +31,25 @@ DllExport PAResult PAPrintCount(struct PACount Count)
     return result;
 }
 // DllExport PASize PASizePerformInitialise(PASize Size, int value);
-DllExport PAResult PACountIsLessThan(struct PACount one, struct PACount other)
+DllExport PABool PACountIsLessThan(struct PACount one, struct PACount other)
 {
     PAResult result;
     // result = (one.number < other.number) ? PARESULT_LESS_THAN : PARESULT_GREATER_THAN;
     return result;
 }
-DllExport PAResult PACountIsEqualTo(struct PACount one,struct PACount other)
+DllExport PABool PACountIsEqualTo(struct PACount one,struct PACount other)
 {
     PAResult result;
     // result = (one.number == other.number) ? PARESULT_EQUAL : PARESULT_NOT_EQUAL;
     return result;
 }
-DllExport PAResult PACountIsGreaterThan(struct PACount one, struct PACount other)
+DllExport PABool PACountIsGreaterThan(struct PACount one, struct PACount other)
 {
     PAResult result;
     // result = (one.number > other.number) ? PARESULT_GREATER_THAN : PARESULT_LESS_THAN;
     return result;
 }
-DllExport PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other)
+DllExport PABool PACountIsNotEqualTo(struct PACount one, struct PACount other)
 {
     PAResult result;
     // result = (one.number != other.number) ? PARESULT_NOT_EQUAL : PARESULT_EQUAL;

@@ -33,6 +33,10 @@ DllExport struct PAResource PARuinResource(struct PAResource PA)
 }
 DllExport struct PAResource PADeleteResource(struct PAResource PA)
 {
+    // struct PAResource aux;
+    // aux = PA;
+    // PA = aux;
+    // return aux;;
     return PA;
     // PAResult result;
     // return result;

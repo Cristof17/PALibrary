@@ -1885,7 +1885,7 @@ struct Facade {
 };
 # 7 "./include/PA/List.h" 2
  struct PAList PAAllocateList();
-          struct PAList PAInitialiseList(struct PAList PA, PAValue N, PAAdress adj);
+          struct PAList PAInitialiseList(struct PAList PA, struct PACount N, PAAdress adj);
           struct PAList PARuinList(struct PAList PA);
           struct PAList PADeleteList(struct PAList PA);
           struct PAList PACopyList(struct PAList from, struct PAList to);
@@ -2116,7 +2116,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 # 17 "./include/PA/Series.h" 2
 
           struct PASeries PAAllocateSeries();
-          struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, struct PAElement adj[]);
+          struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, UIntPtr adj);
           struct PASeries PACopySeries(struct PASeries from, struct PASeries to);
           struct PAResource PAGetSeries(struct PAData Data);
           struct PASeries PADeleteSeries(struct PASeries PA);
@@ -2158,7 +2158,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     return List;
 }
 
-          struct PAList PAInitialiseList(struct PAList List, PAValue N, PAAdress adj)
+          struct PAList PAInitialiseList(struct PAList List, struct PACount N, PAAdress adj)
 {
 # 98 "./src/PA/List.c"
 }

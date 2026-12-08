@@ -31,7 +31,7 @@ DllExport struct PANumber PACopyNumber(struct PANumber from, struct PANumber to)
     to.val = num;  
     return to;
 }
-DllExport PAResult PANumberIsEqualTo(struct PANumber one, struct PANumber other)
+DllExport PABool PANumberIsEqualTo(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val == other.val)
@@ -44,7 +44,7 @@ DllExport PAResult PANumberIsEqualTo(struct PANumber one, struct PANumber other)
     }
     return result;
 }
-DllExport PAResult PANumberIsNotEqualTo(struct PANumber one, struct PANumber other)
+DllExport PABool PANumberIsNotEqualTo(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val != other.val)
@@ -57,7 +57,7 @@ DllExport PAResult PANumberIsNotEqualTo(struct PANumber one, struct PANumber oth
     }
     return result;
 }
-DllExport PAResult PANumberIsLessThan(struct PANumber one, struct PANumber other)
+DllExport PABool PANumberIsLessThan(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val < other.val)
@@ -70,7 +70,7 @@ DllExport PAResult PANumberIsLessThan(struct PANumber one, struct PANumber other
     }
     return result;
 }
-DllExport PAResult PANumberIsGreaterThan(struct PANumber one, struct PANumber other)
+DllExport PABool PANumberIsGreaterThan(struct PANumber one, struct PANumber other)
 {
     PAResult result;
     if (one.val > other.val)

@@ -79,4 +79,27 @@ _PARuinPair:                            ; @PARuinPair
 	ret
 	.cfi_endproc
                                         ; -- End function
+	.globl	_PADeletePair                   ; -- Begin function PADeletePair
+	.p2align	2
+_PADeletePair:                          ; @PADeletePair
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #32
+	stp	x29, x30, [sp, #16]             ; 16-byte Folded Spill
+	add	x29, sp, #16
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x1, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	mov	x8, x1
+	str	x8, [sp, #8]
+	mov	x2, #80                         ; =0x50
+	bl	_memcpy
+	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
+	add	sp, sp, #32
+	ret
+	.cfi_endproc
+                                        ; -- End function
 .subsections_via_symbols

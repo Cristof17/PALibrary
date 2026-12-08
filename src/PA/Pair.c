@@ -34,3 +34,10 @@ DllExport struct PAPair PARuinPair(struct PAPair PA)
     // return result;
     // return PA;
 }
+DllExport struct PAPair PADeletePair(struct PAPair PA)
+{
+    return PA;
+    // PAResult result;
+    // return result;
+    // return PA;
+}

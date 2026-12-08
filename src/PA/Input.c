@@ -26,13 +26,18 @@ DllExport struct PAInput PAInitialiseInput(struct PAInput Input, struct PACount 
 	Input = temp;
 	return Input;
 }
-DllExport PAResult PARuinInput(struct PAInput PA) {
-	int returnCode;
-	return returnCode;
-}
-DllExport PAResult PADeleteInput(struct PAInput Input)
+DllExport struct PAInput PARuinInput(struct PAInput PA) 
 {
-	int returnCode;
-	return returnCode;
+	return PA;
+	// struct PAInput input;
+	// int returnCode;
+	// return returnCode;
+}
+DllExport struct PAInput PADeleteInput(struct PAInput Input)
+{
+	struct PAInput input;
+	return input;
+	// int returnCode;
+	// return returnCode;
 }
 

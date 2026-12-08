@@ -10,10 +10,15 @@
 
 #endif
 
-DllExport struct PANormalTree PAAllocateNormalTree(struct PATree tree)
+DllExport struct PANormalTree PAAllocateNormalTree()
 {
     struct PANormalTree normalTree;
     return normalTree;
+}
+DllExport struct PANormalTree PAInitialiseNormalTree(struct PANormalTree NormalTree, UIntPtr Tree)
+{
+    struct PANormalTree tree;
+    return tree;
 }
 DllExport struct PANormalTree PADeleteNormalTree(struct PANormalTree PA)
 {

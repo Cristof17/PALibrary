@@ -2144,3 +2144,10 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
 }
+          struct PAPair PADeletePair(struct PAPair PA)
+{
+    return PA;
+
+
+
+}

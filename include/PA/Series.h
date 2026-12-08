@@ -16,7 +16,7 @@
 #include <memory.h>
 
 DllExport struct PASeries PAAllocateSeries();
-DllExport struct PASeries PAInitialiseSeries(struct PASeries  PA, struct PACount Count, struct PAElement adj[]);
+DllExport struct PASeries PAInitialiseSeries(struct PASeries  PA, struct PACount Count, UIntPtr adj);
 DllExport struct PASeries PACopySeries(struct PASeries from, struct PASeries to);
 DllExport struct PAResource PAGetSeries(struct PAData Data);
 DllExport struct PASeries PADeleteSeries(struct PASeries PA);

@@ -80,7 +80,7 @@ DllExport struct PAList PAInitialiseListtWithSize(struct PAList List, PAValue Si
     return List;
 }
 
-DllExport struct PAList PAInitialiseList(struct PAList List, PAValue N, PAAdress adj)
+DllExport struct PAList PAInitialiseList(struct PAList List, struct PACount N, PAAdress adj)
 {
     // struct PAList list;
     // list.n = N;

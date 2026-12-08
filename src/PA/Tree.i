@@ -2132,7 +2132,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
           struct PAList PAAllocateList();
-          struct PAList PAInitialiseList(struct PAList PA, PAValue N, PAAdress adj);
+          struct PAList PAInitialiseList(struct PAList PA, struct PACount N, PAAdress adj);
           struct PAList PARuinList(struct PAList PA);
           struct PAList PADeleteList(struct PAList PA);
           struct PAList PACopyList(struct PAList from, struct PAList to);

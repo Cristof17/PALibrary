@@ -1886,7 +1886,7 @@ struct Facade {
 };
 # 7 "./include/PA/Link.h" 2
 
-          struct PALink PAAllocateLink(struct PAPair pair);
+          struct PALink PAAllocateLink();
           struct PALink PACopyLink(struct PALink from, struct PALink to);
           struct PALink PAInitialiseLink(struct PALink PA, struct PAPair Pair);
           struct PALink PARuinLink(struct PALink PA);
@@ -2126,15 +2126,27 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
 
-          struct PALink PAAllocateLink(struct PAPair p)
+          struct PALink PAAllocateLink()
 {
     struct PALink link;
     return link;
 }
-          struct PALink PACopyLink(struct PALink from, struct PALink to)
+          struct PALink PAInitiliseLink(struct PALink Link, struct PAPair Pair)
 {
-    return from;
+    struct PALink link;
+    return link;
+}
+          struct PALink PACopyLink(struct PALink From, struct PALink To)
+{
+    return From;
+
+}
+          struct PALink PARuinLink(struct PALink PA)
+{
+    struct PALink link;
+    return link;
 }
           struct PALink PADeleteLink(struct PALink PA){
+    struct PALink Link;
     return PA;
 }

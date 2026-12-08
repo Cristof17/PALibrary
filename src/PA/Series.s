@@ -86,15 +86,18 @@ _PARuinSeries:                          ; @PARuinSeries
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PASeriesGet                    ; -- Begin function PASeriesGet
+	.globl	_PASeriesGetWithNumber          ; -- Begin function PASeriesGetWithNumber
 	.p2align	2
-_PASeriesGet:                           ; @PASeriesGet
+_PASeriesGetWithNumber:                 ; @PASeriesGetWithNumber
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #16
-	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	add	sp, sp, #16
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #16]
+	str	x1, [sp, #24]
+	mov	x8, x2
+	str	w8, [sp, #12]
+	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function

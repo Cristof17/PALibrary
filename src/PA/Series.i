@@ -2090,7 +2090,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 # 17 "./include/PA/Series.h" 2
 
           struct PASeries PAAllocateSeries();
-          struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, struct PAElement adj[]);
+          struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, UIntPtr adj);
           struct PASeries PACopySeries(struct PASeries from, struct PASeries to);
           struct PAResource PAGetSeries(struct PAData Data);
           struct PASeries PADeleteSeries(struct PASeries PA);
@@ -2140,7 +2140,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     return to;
 }
           struct PASeries PAInitialiseSeries(struct PASeries Series,
-    struct PACount M, struct PAElement adj[])
+    struct PACount M, UIntPtr adj)
 {
     return Series;
 }
@@ -2161,10 +2161,12 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
     }
 
 
-struct PAResource PASeriesGet(struct PAData Data)
+struct PAElement PASeriesGetWithNumber(struct PASeries Series,struct PANumber Number)
 {
-    struct PAResource resource;
-    return resource;
+    struct PAElement element;
+    return element;
+
+
 }
           void PAPrintSeries(struct PASeries Series)
 {

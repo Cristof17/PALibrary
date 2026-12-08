@@ -30,7 +30,7 @@ DllExport struct PASeries PACopySeries(struct PASeries from, struct PASeries to)
     return to;
 }
 DllExport struct PASeries PAInitialiseSeries(struct PASeries Series,
-    struct PACount M, struct PAElement adj[])
+    struct PACount M, UIntPtr adj)
 {
     return Series;
 }
@@ -51,10 +51,12 @@ DllExport struct PASeries PARuinSeries(struct PASeries PA)
     }
 
 DllExport
-struct PAResource PASeriesGet(struct PAData Data)
+struct PAElement PASeriesGetWithNumber(struct PASeries Series,struct PANumber Number)
 {
-    struct PAResource resource;
-    return resource;
+    struct PAElement element;
+    return element;
+    // struct PAResource resource;
+    // return resource;
 }
 DllExport void PAPrintSeries(struct PASeries Series)
 {

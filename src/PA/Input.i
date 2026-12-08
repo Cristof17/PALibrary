@@ -1892,8 +1892,8 @@ struct Facade {
 
           struct PAInput PAInitialiseInput(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
 
-          PABool PARuinInput(struct PAInput PA);
-          PABool PADeleteInput(struct PAInput PA);
+          struct PAInput PARuinInput(struct PAInput PA);
+          struct PAInput PADeleteInput(struct PAInput PA);
           PABool PAInputIsEqualTo(struct PAInput one, struct PAInput other);
           PABool PAInputIsNotEqualTo(struct PAInput one, struct PAInput other);
 # 11 "./src/PA/Input.c" 2
@@ -1941,12 +1941,17 @@ struct Facade {
  Input = temp;
  return Input;
 }
-          PAResult PARuinInput(struct PAInput PA) {
- int returnCode;
- return returnCode;
-}
-          PAResult PADeleteInput(struct PAInput Input)
+          struct PAInput PARuinInput(struct PAInput PA)
 {
- int returnCode;
- return returnCode;
+ return PA;
+
+
+
+}
+          struct PAInput PADeleteInput(struct PAInput Input)
+{
+ struct PAInput input;
+ return input;
+
+
 }

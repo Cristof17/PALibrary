@@ -68,25 +68,25 @@ DllExport struct PAElement PADeleteElement(struct PAElement PA)
 {
     return PA;
 }
-DllExport PAResult PAElementIsLessThan(struct PAElement one, struct PAElement other)
+DllExport PABool PAElementIsLessThan(struct PAElement one, struct PAElement other)
 {
     PAResult result;
     // result = one.index < other.index ? PARESULT_LESS_THAN : PARESULT_GREATER_THAN;
     return result;
 }
-DllExport PAResult PAElementIsEqualTo(struct PAElement one,struct PAElement other)
+DllExport PABool PAElementIsEqualTo(struct PAElement one,struct PAElement other)
 {
     PAResult result;
     // result = (one.index == other.index) ? PARESULT_EQUAL : PARESULT_NOT_EQUAL;
     return result;
 }
-DllExport PAResult PAElementIsGreaterThan(struct PAElement one, struct PAElement other)
+DllExport PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other)
 {
     PAResult result;
     // result = (one.index > other.index) ? PARESULT_GREATER_THAN : PARESULT_LESS_THAN;
     return result;
 }
-DllExport PAResult PAElementIsNotEqaulTo(struct PAElement one, struct PAElement other)
+DllExport PABool PAElementIsNotEqaulTo(struct PAElement one, struct PAElement other)
 {
     PAResult result;
     // result = (one.index != other.index) ? PARESULT_NOT_EQUAL : PARESULT_EQUAL;

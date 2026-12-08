@@ -1938,25 +1938,25 @@ struct Facade {
     return result;
 }
 
-          PAResult PACountIsLessThan(struct PACount one, struct PACount other)
+          PABool PACountIsLessThan(struct PACount one, struct PACount other)
 {
     PAResult result;
 
     return result;
 }
-          PAResult PACountIsEqualTo(struct PACount one,struct PACount other)
+          PABool PACountIsEqualTo(struct PACount one,struct PACount other)
 {
     PAResult result;
 
     return result;
 }
-          PAResult PACountIsGreaterThan(struct PACount one, struct PACount other)
+          PABool PACountIsGreaterThan(struct PACount one, struct PACount other)
 {
     PAResult result;
 
     return result;
 }
-          PAResult PACountIsNotEqualTo(struct PACount one, struct PACount other)
+          PABool PACountIsNotEqualTo(struct PACount one, struct PACount other)
 {
     PAResult result;
 

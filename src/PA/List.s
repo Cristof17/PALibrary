@@ -74,7 +74,8 @@ _PAInitialiseList:                      ; @PAInitialiseList
 	.cfi_def_cfa_offset 48
 	str	x0, [sp, #16]
 	str	x1, [sp, #24]
-	str	w2, [sp, #12]
+	mov	x8, x2
+	str	w8, [sp, #12]
 	str	x3, [sp]
 	ldr	x0, [sp, #32]
 	ldr	x1, [sp, #40]

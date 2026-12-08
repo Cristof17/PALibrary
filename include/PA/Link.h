@@ -5,7 +5,7 @@
 #include <defs.h>
 #include <types.h>
 
-DllExport struct PALink PAAllocateLink(struct PAPair pair);
+DllExport struct PALink PAAllocateLink();
 DllExport struct PALink PACopyLink(struct PALink from, struct PALink to);
 DllExport struct PALink PAInitialiseLink(struct PALink PA, struct PAPair Pair);
 DllExport struct PALink PARuinLink(struct PALink PA);

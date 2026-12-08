@@ -2184,8 +2184,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
           struct PAInput PAInitialiseInput(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
 
-          PABool PARuinInput(struct PAInput PA);
-          PABool PADeleteInput(struct PAInput PA);
+          struct PAInput PARuinInput(struct PAInput PA);
+          struct PAInput PADeleteInput(struct PAInput PA);
           PABool PAInputIsEqualTo(struct PAInput one, struct PAInput other);
           PABool PAInputIsNotEqualTo(struct PAInput one, struct PAInput other);
 # 13 "./src/BFS/Procedure.c" 2

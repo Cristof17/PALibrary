@@ -1882,8 +1882,8 @@ struct Facade {
  struct FactoryCreator factory;
 };
 # 7 "./include/PA/NormalTree.h" 2
- struct PANormalTree PAAllocateNormalTree(struct PATree tree);
-          struct PANormalTree PAInitialiseNormalTree(struct PANormalTree PA, struct PATree Tree );
+ struct PANormalTree PAAllocateNormalTree();
+          struct PANormalTree PAInitialiseNormalTree(struct PANormalTree PA, UIntPtr Tree);
           struct PANormalTree PACopyNormalTree(struct PANormalTree from, struct PANormalTree to);
           struct PANormalTree PARuinNormalTree(struct PANormalTree PA);
           struct PANormalTree PADeleteNormalTree(struct PANormalTree PA);
@@ -2121,10 +2121,15 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
 
-          struct PANormalTree PAAllocateNormalTree(struct PATree tree)
+          struct PANormalTree PAAllocateNormalTree()
 {
     struct PANormalTree normalTree;
     return normalTree;
+}
+          struct PANormalTree PAInitialiseNormalTree(struct PANormalTree NormalTree, UIntPtr Tree)
+{
+    struct PANormalTree tree;
+    return tree;
 }
           struct PANormalTree PADeleteNormalTree(struct PANormalTree PA)
 {
@@ -2136,5 +2141,5 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
           struct PANormalTree PARuinNormalTree(struct PANormalTree PA)
 {
     return PA;
-# 36 "./src/PA/NormalTree.c"
+# 41 "./src/PA/NormalTree.c"
 }

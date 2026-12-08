@@ -14,13 +14,13 @@
 #include <PA\Memory.h>
 #include <PA\Size.h>
 #endif
-DllExport struct PATransposeTree PAAllocateTransposeTree(struct PATree rtree)
+DllExport struct PATransposeTree PAAllocateTransposeTree()
 {
     struct PATransposeTree transposeTree;
     return transposeTree;
 }
 
-DllExport struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree TransposeTree, struct PATree Value)
+DllExport struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree TransposeTree, UIntPtr Tree)
 {
     struct PATransposeTree tree;
     return TransposeTree;
