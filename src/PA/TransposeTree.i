@@ -1885,8 +1885,28 @@ struct Facade {
  struct FactoryCreator factory;
 };
 # 7 "./include/PA/TransposeTree.h" 2
+
+
+
+
+          struct PATransposeTree PAAllocateTransposeTree();
+          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
+          struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
+          struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
+          struct PATransposeTree PADeleteTransposeTree(struct PATransposeTree PA);
+          PABool PATransposeTreeIsEqualTo(struct PATransposeTree one, struct PATransposeTree other);
+          PABool PATransposeTreeIsNotEqualTo(struct PATransposeTree one, struct PATransposeTree other);
+          int PATransposeTreeGetResult();
+# 9 "./src/PA/TransposeTree.c" 2
+# 1 "./include/PA/Tree.h" 1
+
+
+
+
+
+
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
-# 8 "./include/PA/TransposeTree.h" 2
+# 8 "./include/PA/Tree.h" 2
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 1 3 4
 # 58 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 1 3 4
@@ -2086,28 +2106,6 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 # 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_string.h" 2 3 4
 # 229 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
 # 59 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 2 3 4
-# 9 "./include/PA/TransposeTree.h" 2
-
-
-          struct PATransposeTree PAAllocateTransposeTree();
-          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
-          struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
-          struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
-          struct PATransposeTree PADeleteTransposeTree(struct PATransposeTree PA);
-          PABool PATransposeTreeIsEqualTo(struct PATransposeTree one, struct PATransposeTree other);
-          PABool PATransposeTreeIsNotEqualTo(struct PATransposeTree one, struct PATransposeTree other);
-          int PATransposeTreeGetResult();
-# 9 "./src/PA/TransposeTree.c" 2
-# 1 "./include/PA/Tree.h" 1
-
-
-
-
-
-
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
-# 8 "./include/PA/Tree.h" 2
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 1 3 4
 # 9 "./include/PA/Tree.h" 2
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/memory.h" 1 3 4
 # 36 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/memory.h" 3 4

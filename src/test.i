@@ -2227,18 +2227,7 @@ void PAPrintList(struct PAList List);
           PABool PAStatusIsEqualTo(struct PAStatus one, struct PAStatus other);
 # 12 "test/test.c" 2
 # 1 "./include/PA/TransposeTree.h" 1
-
-
-
-
-
-
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
-# 8 "./include/PA/TransposeTree.h" 2
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 1 3 4
-# 9 "./include/PA/TransposeTree.h" 2
-
-
+# 11 "./include/PA/TransposeTree.h"
           struct PATransposeTree PAAllocateTransposeTree();
           struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
           struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);

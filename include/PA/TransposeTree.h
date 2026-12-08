@@ -4,8 +4,8 @@
 
 #include <defs.h>
 #include <types.h>
-#include <stdlib.h>
-#include <string.h>
+// #include <stdlib.h>
+// #include <string.h>
 // #include <memory.h>
 
 DllExport struct PATransposeTree PAAllocateTransposeTree();
