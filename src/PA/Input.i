@@ -1889,9 +1889,7 @@ struct Facade {
 
 
           struct PAInput PAAllocateInput();
-
           struct PAInput PAInitialiseInput(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
-
           struct PAInput PARuinInput(struct PAInput PA);
           struct PAInput PADeleteInput(struct PAInput PA);
           PABool PAInputIsEqualTo(struct PAInput one, struct PAInput other);

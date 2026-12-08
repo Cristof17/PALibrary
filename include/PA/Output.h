@@ -1,6 +1,6 @@
 //@Author Cristofor Rotsching
-#ifndef INCLUDE_BFSOUTPUT_H_
-#define INCLUDE_BFSOUTPUT_H_	1
+#ifndef INCLUDE_PA_OUTPUT_H
+#define INCLUDE_PA_OUTPUT_H	1
 
 #include <defs.h>
 #include <types.h>
