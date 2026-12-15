@@ -1,10 +1,10 @@
-# 1 "src/PA/Object.c"
+# 1 "./src/PA/Object.c"
 # 1 "<built-in>" 1
 # 1 "<built-in>" 3
 # 466 "<built-in>" 3
 # 1 "<command line>" 1
 # 1 "<built-in>" 2
-# 1 "src/PA/Object.c" 2
+# 1 "./src/PA/Object.c" 2
 
 
 
@@ -19,7 +19,6 @@
 # 1 "./include/defs.h" 1
 # 6 "./include/PA/Object.h" 2
 # 1 "./include/types.h" 1
-
 
 
 
@@ -1463,26 +1462,68 @@ unsigned long long
 
 extern char * suboptarg;
 # 59 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 2 3 4
-# 8 "./include/types.h" 2
-# 18 "./include/types.h"
-typedef char* PANumber;
-# 35 "./include/types.h"
-typedef int PAResult;
+# 7 "./include/types.h" 2
+
+
+
+
+
+typedef void* UIntPtr;
+typedef void* PAAdress;
+
+
+
+
+typedef int ArrayListObject;
+
+
+
+
+
+typedef long ArrayListOffset;
+typedef int ArrayListPosition;
+
+
+
+
+
+typedef int ArrayListCount;
+
+
+
+
+
+typedef int ArrayListValue;
+
+
+
+
+
+
+struct ArrayListPosition {
+    ArrayListPosition position;
+};
+
+struct ArrayList {
+
+    ArrayListObject elements[4];
+    ArrayListPosition place;
+
+    ArrayListCount count;
+
+
+};
+# 74 "./include/types.h"
+typedef int PAValue;
 typedef int PABool;
-typedef PABool PAStatus;
-typedef void* PAMemory;
-typedef void* PAObject;
-typedef int Offset;
-typedef void* Object;
-
-
-
-
-
-
-
-struct ArrayListObject;
-# 59 "./include/types.h"
+typedef int PAResult;
+typedef int ArrayListSize;
+typedef int PAData;
+typedef int PAStatus;
+typedef int PAResult;
+# 93 "./include/types.h"
+struct PANumber;
+# 110 "./include/types.h"
 struct Adapter;
 struct PADestination;
 struct PAArrow;
@@ -1510,16 +1551,17 @@ struct PATransposeTree;
 struct PASize;
 struct PAInput;
 struct PAOutput;
+struct PAObject;
 
 struct PAData;
-struct PAValue;
+
 struct List;
 struct PAList;
+struct PAMemory;
 
 
 
 
-struct PAStatus ;
 
 struct PAElement;
 struct PADestination;
@@ -1532,7 +1574,7 @@ struct PASeries;
 struct PATree;
 struct PALink;
 struct PAInt;
-# 118 "./include/types.h"
+# 170 "./include/types.h"
 struct AdapterTarget;
 struct AdapterClient;
 struct Adapter;
@@ -1569,94 +1611,79 @@ struct BridgeConcreteImplementorB;
 struct BridgeImplementor;
 struct PrototypePrototype;
 struct PrototypeClient;
+struct PANumber {
 
 
+ PAValue val;
 
-
-
-
+};
 struct PrototypeConcretePrototype1;
 struct PrototypeConcretePrototype2;
 struct Facade;
-# 178 "./include/types.h"
+# 230 "./include/types.h"
 struct Input {
  ;
 };
 struct Algorithm {
  struct Input input;
 };
-struct ArrayListSize {
- int* n;
-};
-struct ArrayListPosition {
- int* position;
-};
-struct ArrayListObject {
- int element;
-};
-typedef struct PASize {
+# 249 "./include/types.h"
+struct PASize {
 
  size_t size;
  char* value;
  char* digits;
-}* PASize;
-typedef struct ArrayList {
-
- int* array;
- struct ArrayListPosition place;
- struct ArrayListSize size;
-
-}* ArrayList;
-
-typedef struct PAResource {
+};
+struct PAResource {
 
 
 
- PANumber value;
+ struct PANumber value;
  struct PASize size;
 
-}* PAResource;
+};
+struct PAStatus {
+ PAValue visited;
+};
+struct PAData {
+ struct PAResource resource;
+
+};
 
 
+struct PAElement {
 
-
-typedef struct PAData {
- struct PAResource* Resource;
-
-}* PAData;
-typedef struct PAElement {
-
- struct PAElement* next;
- struct PAData* index;
+ struct PAData data;
 
  PAStatus status;
 
-
-}* PAElement;
-typedef struct PAInt {
- char* value;
- size_t size;
-}* PAInt;
-typedef struct PAFeature {
- PAInt kind;
-}* PAFeature;
-typedef struct PACount {
-
- PAInt number;
-}* PACount;
+ struct PANumber index;
 
 
+};
+struct PAFeature {
+ PAValue kind;
+};
 
-typedef struct PASeries {
- struct PACount* m;
+struct PACount {
 
- struct PAList** adj;
-}* PASeries;
-typedef struct PAList {
- struct PACount* m;
- struct ArrayList* neigh;
+ struct PANumber number;
+};
 
-}* PAList;
+
+struct PASeries {
+ struct PACount m;
+ void* adj;
+
+
+};
+struct PAList {
+ struct PACount n;
+ void* neigh;
+
+
+
+};
 struct FlyweightFlyweightClient {
 
 
@@ -1678,14 +1705,24 @@ struct FlyweightUnsharedConcreteFlyweight {
  struct PASeries intrinsicState;
 
 };
-typedef struct PATree {
- struct PACount* n;
- struct PACount* m;
- struct PAElement* source;
- struct PAList* adj;
-}* PATree;
+struct PAObject
+{
+ UIntPtr address;
+
+};
+struct PATree {
+ struct PACount n;
+ struct PACount m;
+ struct PAElement source;
+ struct PAList adj;
+};
+struct PAMemory {
+
+ struct PAObject object;
+ PAValue size;
+};
 struct BridgeAbstraction {
- struct PAElement elements[2];
+ struct PAElement elements[4];
 };
 struct BridgeClient{
  struct PATree tree;
@@ -1695,38 +1732,31 @@ struct BridgeConcreteImplementorA {
 };
 struct BridgeConcreteImplementorB {
 };
-# 302 "./include/types.h"
-typedef struct PAInput {
- struct PACount* n;
- struct PACount* m;
- struct PAElement* source;
- struct PAList* adj;
-}* PAInput;
+# 361 "./include/types.h"
+struct PAInput {
+ struct PACount n;
+ struct PACount m;
+ struct PAElement source;
+ struct PAList adj;
+};
 struct BFSRecord {
  struct PACount n;
  struct PAList d;
 };
-typedef struct PAOutput {
- struct BFSRecord* result;
-}* PAOutput;
-
-
-
-
-typedef struct PAValue {
- PAInt value;
-}* PAValue;
-typedef struct PADestination {
+struct PAOutput {
+ struct BFSRecord result;
+};
+struct PADestination {
     struct PAElement element;
-}* PADestination;
-typedef struct PAPair {
- struct PAElement* Node;
- struct PAElement* Neigh;
+};
+struct PAPair {
+ struct PAElement node;
+ struct PAElement neigh;
 
-}* PAPair;
-typedef struct PAArrow {
+};
+struct PAArrow {
  struct PAPair p;
-}* PAArrow;
+};
 struct BFSInput {
  struct PACount n;
  struct PACount m;
@@ -1743,21 +1773,22 @@ struct Output {
 
 
 
-typedef struct PALink {
- struct PAPair* p;
+struct PALink {
+ struct PAPair p;
 
-}* PALink;
+};
 
 
 
-typedef struct PANormalTree {
- struct PATree* tree;
+struct PANormalTree {
+ struct PATree adj;
 
-}* PANormalTree;
-typedef struct PATransposeTree {
- struct PATree* tree;
+};
+struct PATransposeTree {
+ struct PATree adj_trans;
 
-}* PATransposeTree;
+};
+
 struct FactoryProduct1 {
  struct PANormalTree tree;
 };
@@ -1783,7 +1814,7 @@ struct FactoryCreator
  struct PATransposeTree transposeTree;
 };
 struct FlyWeight {
-
+ PAValue todo;
 };
 struct Adaptee {
  struct ArrayList list;
@@ -1808,7 +1839,7 @@ struct BuilderProduct {
 struct Builder {
 
 
- struct BuilderProduct Product;
+ struct BuilderProduct product;
 };
 struct Director {
  struct Builder builder;
@@ -1823,7 +1854,7 @@ struct ConcreteBuilder {
  struct Builder builder;
 };
 struct IteratorConcreteIterator {
- PAInt position;
+ PAValue position;
 };
 struct IteratorConcreteAggregate {
  struct IteratorConcreteIterator iterator;
@@ -2068,46 +2099,48 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
 
-          PAObject PAObjectPerformCopy(PAObject, PAObject, PASize size);
+          struct PAObject PAAllocateObject();
+          struct PAObject PAInitialiseObject(struct PAObject, PAAdress adress);
+          struct PAObject PACopyObject(struct PAObject, struct PAObject);
+          struct PAObject PADeleteObject(struct PAObject);
+          struct PAObject PARuinObject(struct PAObject);
           struct PASize PAObjectSize();
-# 8 "src/PA/Object.c" 2
-# 1 "./include/PA/Size.h" 1
-
-
-
-
-
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
-# 7 "./include/PA/Size.h" 2
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 1 3 4
-# 8 "./include/PA/Size.h" 2
-# 21 "./include/PA/Size.h"
-          PAMemory PASizePerformAllocate(size_t);
-          PASize PASizePerformInitialise(PASize);
-          struct PASize PASizePerformConstruct(size_t standardSize);
-          size_t PASizePerformConvertToStandard(PASize);
-          PASize PASizePerformConvertStandardSize(size_t size);
-          int PASizePerformDelete(PASize PA);
-          struct PASize PASizeSize();
-
-          struct PASize* PASizePerformBegin(PASize, size_t* digits, size_t num_digits);
-# 9 "src/PA/Object.c" 2
-# 142 "src/PA/Object.c"
-          PAObject PAObjectPerformCopy(PAObject from,PAObject to,PASize size) {
- PAMemory aux;
- size_t standardSize = PASizePerformConvertToStandard(size);
- aux = malloc (standardSize);
-
- __builtin___memcpy_chk (aux, from,standardSize, __builtin_object_size (aux, 0));
- __builtin___memcpy_chk (from, to,standardSize, __builtin_object_size (from, 0));
- return aux;
+# 8 "./src/PA/Object.c" 2
+# 17 "./src/PA/Object.c"
+          struct PAObject PAObjectPerformCreate()
+{
+ struct PAObject object;
+ return object;
 }
-# 308 "src/PA/Object.c"
+          struct PAObject PAObjectPerformInit(struct PAObject object, PAAdress adress)
+{
+ struct PAObject temp;
+ temp.address = adress;
+ object = temp;
+ return object;
+}
+          struct PAObject PAObjectPerformCopy(struct PAObject from, struct PAObject to)
+{
+ struct PAObject temp;
+ temp = from;
+ to = temp;
+ return to;
+}
+          struct PAObject PAObjectPerformDelete(struct PAObject object)
+{
+ struct PAObject temp;
+ temp.address = 0;
+ object = temp;
+ return object;
+}
+          struct PAObject PAObjectPerformRuin(struct PAObject object)
+{
+ struct PAObject temp;
+ temp.address = 0;
+ object = temp;
+ return object;
+}
           struct PASize PAObjectSize()
 {
- size_t standardSize = sizeof(PAObject);
 
- struct PASize size = PASizePerformConstruct(standardSize);
-
- return size;
 }

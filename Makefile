@@ -307,7 +307,8 @@ objects_pa= Input.o \
 	PA/Arrow.o \
 	PA/Destination.o \
 	PA/Feature.o \
-	PA/Memory.o
+	PA/Memory.o \
+	PA/Object.o
 # 	src/PA/Data.i \
 
 sources_algorithm= Algorithm.i \
@@ -344,7 +345,8 @@ sources_pa= Input.i \
 	PA/Arrow.i \
 	PA/Destination.i \
 	PA/Feature.i \
-	PA/Memory.i
+	PA/Memory.i \
+	PA/Object.i
 # sources_arraylist= src/Input.i
 
 designs_algorithm= Algorithm.c \
@@ -380,7 +382,8 @@ designs_pa= PA/Input.c \
 	PA/Destination.c \
 	PA/Feature.c \
 	PA/PATextView.c \
-	PA/Memory.c
+	PA/Memory.c \
+	PA/Object.c
 
 assemblies_algorithm= Algorithm.s \
 	Input.s \
@@ -729,6 +732,8 @@ PA/Arrow.h: $(includedir)/PA/Arrow.h $(includedir)/PA/Arrow.h
 PA/Destination.h: $(includedir)/PA/Destination.h
 PA/Feature.h: $(includedir)/PA/Feature.h $(includedir)/PA/Feature.h
 PA/Size.h: $(includedir)/PA/Size.h
+PA/Memory.h: $(includedir)/PA/Memory.h
+PA/Object.h: $(includedir)/PA/Object.h
 
 Input.c: Input.h $(srcdir)/Input.c
 Output.c: Output.h $(srcdir)/Output.c
@@ -764,7 +769,8 @@ PA/Arrow.c: $(srcdir)/PA/Arrow.c PA/Arrow.h
 PA/Destination.c: $(srcdir)/PA/Destination.c PA/Destination.h
 PA/Feature.c: $(srcdir)/PA/Feature.c PA/Feature.h
 PA/Size.c: $(srcdir)/PA/Size.c PA/Size.h
-PA/Memory.c: $(srcdir)/PA/Memory.c 
+PA/Memory.c: $(srcdir)/PA/Memory.c PA/Memory.h
+PA/Object.c: $(srcdir)/PA/Object.c PA/Object.h
 
 Input.i : Input.c ArrayList/ArrayList.h PA/Result.h Input.h types.h
 	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
@@ -835,6 +841,8 @@ PA/Feature.i : PA/Feature.c
 PA/Size.i : PA/Size.c
 	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
 PA/Memory.i : PA/Memory.c
+	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
+PA/Object.i : PA/Object.c
 	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
 
 ArrayList/ArrayList.i: $(srcdir)/ArrayList/ArrayList.c $(includedir)/defs.h $(includedir)/types.h $(includedir)/ArrayList/ArrayList.h
