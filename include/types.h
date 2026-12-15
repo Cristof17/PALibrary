@@ -140,6 +140,7 @@ struct PAData;
 // struct PAValue;
 struct List;
 struct PAList;
+struct PAMemory;
 // struct PAStatus;
 // struct PAFeature;
 // struct PAValue;
@@ -332,6 +333,11 @@ struct PATree  {
 	struct PACount m;
 	struct PAElement source;
 	struct PAList adj;
+};
+struct PAMemory {
+	// UIntPtr data;
+	UIntPtr address;
+	PAValue size;
 };
 struct BridgeAbstraction {
 	struct PAElement elements[SIZE];

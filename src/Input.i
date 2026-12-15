@@ -1553,6 +1553,7 @@ struct PAData;
 
 struct List;
 struct PAList;
+struct PAMemory;
 
 
 
@@ -1569,7 +1570,7 @@ struct PASeries;
 struct PATree;
 struct PALink;
 struct PAInt;
-# 169 "./include/types.h"
+# 170 "./include/types.h"
 struct AdapterTarget;
 struct AdapterClient;
 struct Adapter;
@@ -1615,14 +1616,14 @@ struct PANumber {
 struct PrototypeConcretePrototype1;
 struct PrototypeConcretePrototype2;
 struct Facade;
-# 229 "./include/types.h"
+# 230 "./include/types.h"
 struct Input {
  ;
 };
 struct Algorithm {
  struct Input input;
 };
-# 248 "./include/types.h"
+# 249 "./include/types.h"
 struct PASize {
 
  size_t size;
@@ -1711,6 +1712,11 @@ struct PATree {
  struct PAElement source;
  struct PAList adj;
 };
+struct PAMemory {
+
+ UIntPtr address;
+ PAValue size;
+};
 struct BridgeAbstraction {
  struct PAElement elements[4];
 };
@@ -1722,7 +1728,7 @@ struct BridgeConcreteImplementorA {
 };
 struct BridgeConcreteImplementorB {
 };
-# 355 "./include/types.h"
+# 361 "./include/types.h"
 struct PAInput {
  struct PACount n;
  struct PACount m;
@@ -1896,6 +1902,18 @@ struct Facade {
 # 4 "./src/Input.c" 2
 
 # 1 "./include/PA/Memory.h" 1
+
+
+
+
+
+
+          struct PAMemory PAAllocateMemory();
+          struct PAMemory PAInitialiseMemory(struct PAMemory PA, UIntPtr data);
+          struct PAMemory PAInitialiseMemoryWithAddress(struct PAMemory PA, PAValue size);
+          struct PAMemory PAInitialiseMemoryWithSize(struct PAMemory PA, PAValue size);
+          struct PAMemory PARuinMemory(struct PAMemory PA);
+          struct PAMemory PADeleteMemory(struct PAMemory PA);
 # 6 "./src/Input.c" 2
 # 1 "./include/ArrayList/ArrayList.h" 1
 
