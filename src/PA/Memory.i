@@ -1914,14 +1914,17 @@ struct Facade {
           struct PAMemory PAInitialiseMemoryWithSize(struct PAMemory PA, PAValue size)
 {
     PA.size = size;
+    return PA;
 }
           struct PAMemory PARuinMemory(struct PAMemory PA)
 {
     PA.address = 0;
     PA.size = 0;
+    return PA;
 }
           struct PAMemory PADeleteMemory(struct PAMemory PA)
 {
     PA.address = 0;
     PA.size = 0;
+    return PA;
 }

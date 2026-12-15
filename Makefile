@@ -411,7 +411,8 @@ assemblies_pa= PA/Input.s \
 	PA/PATextView.s \
 	PA/Arrow.s \
 	PA/Destination.s \
-	PA/Feature.s
+	PA/Feature.s \
+	PA/Memory.s
 
 sources_test_algorithm= test.i
 sources_test_pa= test.i

@@ -45,6 +45,8 @@ _PAInitialiseMemoryWithSize:            ; @PAInitialiseMemoryWithSize
 	str	w2, [sp, #12]
 	ldr	w8, [sp, #12]
 	str	w8, [sp, #24]
+	ldr	q0, [sp, #16]
+	str	q0, [sp, #32]
 	ldr	x0, [sp, #32]
 	ldr	x1, [sp, #40]
 	add	sp, sp, #48
@@ -63,6 +65,8 @@ _PARuinMemory:                          ; @PARuinMemory
                                         ; kill: def $x8 killed $xzr
 	str	xzr, [sp]
 	str	wzr, [sp, #8]
+	ldr	q0, [sp]
+	str	q0, [sp, #16]
 	ldr	x0, [sp, #16]
 	ldr	x1, [sp, #24]
 	add	sp, sp, #32
@@ -81,6 +85,8 @@ _PADeleteMemory:                        ; @PADeleteMemory
                                         ; kill: def $x8 killed $xzr
 	str	xzr, [sp]
 	str	wzr, [sp, #8]
+	ldr	q0, [sp]
+	str	q0, [sp, #16]
 	ldr	x0, [sp, #16]
 	ldr	x1, [sp, #24]
 	add	sp, sp, #32
