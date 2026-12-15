@@ -2141,8 +2141,7 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
           struct PAMemory PAAllocateMemory();
-          struct PAMemory PAInitialiseMemory(struct PAMemory PA, UIntPtr data);
-          struct PAMemory PAInitialiseMemoryWithAddress(struct PAMemory PA, PAValue size);
+          struct PAMemory PAInitialiseMemoryWithAddress(struct PAMemory PA, UIntPtr size);
           struct PAMemory PAInitialiseMemoryWithSize(struct PAMemory PA, PAValue size);
           struct PAMemory PARuinMemory(struct PAMemory PA);
           struct PAMemory PADeleteMemory(struct PAMemory PA);
