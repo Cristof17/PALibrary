@@ -415,7 +415,8 @@ assemblies_pa= PA/Input.s \
 	PA/Arrow.s \
 	PA/Destination.s \
 	PA/Feature.s \
-	PA/Memory.s
+	PA/Memory.s \
+	PA/Object.s
 
 sources_test_algorithm= test.i
 sources_test_pa= test.i
