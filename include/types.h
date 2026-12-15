@@ -291,13 +291,13 @@ struct PACount {
 
 struct PASeries {
 	struct PACount m;
-	void* adj;
+	PAAdress adj;
 	// struct PAElement* adj;
 	// struct PAElement adj[SIZE];
 };
 struct PAList {
 	struct PACount n;
-	void* neigh;
+	PAAdress neigh;
 	// struct PAElement* neigh;
 	// struct PASeries neigh[SIZE];
 	// struct PANod Nod;
@@ -325,7 +325,7 @@ struct FlyweightUnsharedConcreteFlyweight {
 };
 struct PAObject
 {
-	UIntPtr address;
+	PAAdress address;
 	// long address;
 };
 struct PATree  {

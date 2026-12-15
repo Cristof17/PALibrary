@@ -1674,13 +1674,13 @@ struct PACount {
 
 struct PASeries {
  struct PACount m;
- void* adj;
+ PAAdress adj;
 
 
 };
 struct PAList {
  struct PACount n;
- void* neigh;
+ PAAdress neigh;
 
 
 
@@ -1708,7 +1708,7 @@ struct FlyweightUnsharedConcreteFlyweight {
 };
 struct PAObject
 {
- UIntPtr address;
+ PAAdress address;
 
 };
 struct PATree {
