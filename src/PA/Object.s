@@ -1,8 +1,8 @@
 	.section	__TEXT,__text,regular,pure_instructions
 	.build_version macos, 15, 0	sdk_version 26, 2
-	.globl	_PAObjectPerformCreate          ; -- Begin function PAObjectPerformCreate
+	.globl	_PAAllocateObject               ; -- Begin function PAAllocateObject
 	.p2align	2
-_PAObjectPerformCreate:                 ; @PAObjectPerformCreate
+_PAAllocateObject:                      ; @PAAllocateObject
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -12,9 +12,9 @@ _PAObjectPerformCreate:                 ; @PAObjectPerformCreate
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAObjectPerformInit            ; -- Begin function PAObjectPerformInit
+	.globl	_PAInitialiseObject             ; -- Begin function PAInitialiseObject
 	.p2align	2
-_PAObjectPerformInit:                   ; @PAObjectPerformInit
+_PAInitialiseObject:                    ; @PAInitialiseObject
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #32
@@ -32,9 +32,9 @@ _PAObjectPerformInit:                   ; @PAObjectPerformInit
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAObjectPerformCopy            ; -- Begin function PAObjectPerformCopy
+	.globl	_PACopyObject                   ; -- Begin function PACopyObject
 	.p2align	2
-_PAObjectPerformCopy:                   ; @PAObjectPerformCopy
+_PACopyObject:                          ; @PACopyObject
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #32
@@ -52,9 +52,9 @@ _PAObjectPerformCopy:                   ; @PAObjectPerformCopy
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAObjectPerformDelete          ; -- Begin function PAObjectPerformDelete
+	.globl	_PADeleteObject                 ; -- Begin function PADeleteObject
 	.p2align	2
-_PAObjectPerformDelete:                 ; @PAObjectPerformDelete
+_PADeleteObject:                        ; @PADeleteObject
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #32
@@ -71,9 +71,9 @@ _PAObjectPerformDelete:                 ; @PAObjectPerformDelete
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAObjectPerformRuin            ; -- Begin function PAObjectPerformRuin
+	.globl	_PARuinObject                   ; -- Begin function PARuinObject
 	.p2align	2
-_PAObjectPerformRuin:                   ; @PAObjectPerformRuin
+_PARuinObject:                          ; @PARuinObject
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #32
@@ -87,14 +87,6 @@ _PAObjectPerformRuin:                   ; @PAObjectPerformRuin
 	str	x8, [sp, #24]
 	ldr	x0, [sp, #24]
 	add	sp, sp, #32
-	ret
-	.cfi_endproc
-                                        ; -- End function
-	.globl	_PAObjectSize                   ; -- Begin function PAObjectSize
-	.p2align	2
-_PAObjectSize:                          ; @PAObjectSize
-	.cfi_startproc
-; %bb.0:
 	ret
 	.cfi_endproc
                                         ; -- End function
