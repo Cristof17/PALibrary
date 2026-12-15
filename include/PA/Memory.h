@@ -5,7 +5,7 @@
 #include <defs.h>
 
 DllExport struct PAMemory PAAllocateMemory();
-DllExport struct PAMemory PAInitialiseMemory(struct PAMemory PA, UIntPtr address, PAValue size);
+DllExport struct PAMemory PAInitialiseMemory(struct PAMemory PA, struct PAObject object, PAValue size);
 // DllExport struct PAMemory PAInitialiseMemoryWithSize(struct PAMemory PA, PAValue size);
 DllExport struct PAMemory PARuinMemory(struct PAMemory PA);
 DllExport struct PAMemory PADeleteMemory(struct PAMemory PA);

@@ -15,10 +15,10 @@ DllExport struct PAMemory PAAllocateMemory()
     struct PAMemory PA;
     return PA;
 }
-DllExport struct PAMemory PAInitialiseMemory(struct PAMemory PA, UIntPtr address, PAValue size)
+DllExport struct PAMemory PAInitialiseMemory(struct PAMemory PA, struct PAObject object, PAValue size)
 {
     // PA.address = data;
-    PA.address = address;
+    PA.object = object;
     PA.size = size;
     return PA;
 }
@@ -29,13 +29,15 @@ DllExport struct PAMemory PAInitialiseMemory(struct PAMemory PA, UIntPtr address
 // }
 DllExport struct PAMemory PARuinMemory(struct PAMemory PA)
 {
-    PA.address = 0;
+    // PA.address = 0;
+    // PA.object = 
+    //PAObjectPerformRuin(PA.object);
     PA.size = 0;
     return PA;
 }
 DllExport struct PAMemory PADeleteMemory(struct PAMemory PA)
 {
-    PA.address = 0;
+    // PA.address = 0;
     PA.size = 0;
     return PA;
 }

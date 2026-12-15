@@ -1719,7 +1719,7 @@ struct PATree {
 };
 struct PAMemory {
 
- UIntPtr address;
+ struct PAObject object;
  PAValue size;
 };
 struct BridgeAbstraction {
@@ -2131,8 +2131,8 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
           struct PAMemory PAAllocateMemory();
-          struct PAMemory PAInitialiseMemoryWithAddress(struct PAMemory PA, UIntPtr size);
-          struct PAMemory PAInitialiseMemoryWithSize(struct PAMemory PA, PAValue size);
+          struct PAMemory PAInitialiseMemory(struct PAMemory PA, struct PAObject object, PAValue size);
+
           struct PAMemory PARuinMemory(struct PAMemory PA);
           struct PAMemory PADeleteMemory(struct PAMemory PA);
 # 11 "./src/PA/Link.c" 2

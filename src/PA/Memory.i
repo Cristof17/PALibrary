@@ -1714,7 +1714,7 @@ struct PATree {
 };
 struct PAMemory {
 
- UIntPtr address;
+ struct PAObject object;
  PAValue size;
 };
 struct BridgeAbstraction {
@@ -1889,8 +1889,8 @@ struct Facade {
 
 
           struct PAMemory PAAllocateMemory();
-          struct PAMemory PAInitialiseMemoryWithAddress(struct PAMemory PA, UIntPtr size);
-          struct PAMemory PAInitialiseMemoryWithSize(struct PAMemory PA, PAValue size);
+          struct PAMemory PAInitialiseMemory(struct PAMemory PA, struct PAObject object, PAValue size);
+
           struct PAMemory PARuinMemory(struct PAMemory PA);
           struct PAMemory PADeleteMemory(struct PAMemory PA);
 # 6 "./src/PA/Memory.c" 2
@@ -1906,25 +1906,29 @@ struct Facade {
     struct PAMemory PA;
     return PA;
 }
-          struct PAMemory PAInitialiseMemoryWithAddress(struct PAMemory PA, UIntPtr data)
+          struct PAMemory PAInitialiseMemory(struct PAMemory PA, struct PAObject object, PAValue size)
 {
-    PA.address = data;
-    return PA;
-}
-          struct PAMemory PAInitialiseMemoryWithSize(struct PAMemory PA, PAValue size)
-{
+
+    PA.object = object;
     PA.size = size;
     return PA;
 }
+
+
+
+
+
           struct PAMemory PARuinMemory(struct PAMemory PA)
 {
-    PA.address = 0;
+
+
+
     PA.size = 0;
     return PA;
 }
           struct PAMemory PADeleteMemory(struct PAMemory PA)
 {
-    PA.address = 0;
+
     PA.size = 0;
     return PA;
 }

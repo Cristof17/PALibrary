@@ -336,7 +336,7 @@ struct PATree  {
 };
 struct PAMemory {
 	// UIntPtr data;
-	UIntPtr address;
+	struct PAObject object;
 	PAValue size;
 };
 struct BridgeAbstraction {

@@ -13,9 +13,9 @@ _PAAllocateMemory:                      ; @PAAllocateMemory
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAInitialiseMemoryWithAddress  ; -- Begin function PAInitialiseMemoryWithAddress
+	.globl	_PAInitialiseMemory             ; -- Begin function PAInitialiseMemory
 	.p2align	2
-_PAInitialiseMemoryWithAddress:         ; @PAInitialiseMemoryWithAddress
+_PAInitialiseMemory:                    ; @PAInitialiseMemory
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -23,27 +23,10 @@ _PAInitialiseMemoryWithAddress:         ; @PAInitialiseMemoryWithAddress
 	str	x0, [sp, #16]
 	str	x1, [sp, #24]
 	str	x2, [sp, #8]
+	str	w3, [sp, #4]
 	ldr	x8, [sp, #8]
 	str	x8, [sp, #16]
-	ldr	q0, [sp, #16]
-	str	q0, [sp, #32]
-	ldr	x0, [sp, #32]
-	ldr	x1, [sp, #40]
-	add	sp, sp, #48
-	ret
-	.cfi_endproc
-                                        ; -- End function
-	.globl	_PAInitialiseMemoryWithSize     ; -- Begin function PAInitialiseMemoryWithSize
-	.p2align	2
-_PAInitialiseMemoryWithSize:            ; @PAInitialiseMemoryWithSize
-	.cfi_startproc
-; %bb.0:
-	sub	sp, sp, #48
-	.cfi_def_cfa_offset 48
-	str	x0, [sp, #16]
-	str	x1, [sp, #24]
-	str	w2, [sp, #12]
-	ldr	w8, [sp, #12]
+	ldr	w8, [sp, #4]
 	str	w8, [sp, #24]
 	ldr	q0, [sp, #16]
 	str	q0, [sp, #32]
@@ -62,8 +45,6 @@ _PARuinMemory:                          ; @PARuinMemory
 	.cfi_def_cfa_offset 32
 	str	x0, [sp]
 	str	x1, [sp, #8]
-                                        ; kill: def $x8 killed $xzr
-	str	xzr, [sp]
 	str	wzr, [sp, #8]
 	ldr	q0, [sp]
 	str	q0, [sp, #16]
@@ -82,8 +63,6 @@ _PADeleteMemory:                        ; @PADeleteMemory
 	.cfi_def_cfa_offset 32
 	str	x0, [sp]
 	str	x1, [sp, #8]
-                                        ; kill: def $x8 killed $xzr
-	str	xzr, [sp]
 	str	wzr, [sp, #8]
 	ldr	q0, [sp]
 	str	q0, [sp, #16]
