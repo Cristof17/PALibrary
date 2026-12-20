@@ -1,8 +1,8 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
-	.globl	_PASeriesPerformConstruct       ; -- Begin function PASeriesPerformConstruct
+	.build_version macos, 15, 0	sdk_version 26, 2
+	.globl	_PAAllocateSeries               ; -- Begin function PAAllocateSeries
 	.p2align	2
-_PASeriesPerformConstruct:              ; @PASeriesPerformConstruct
+_PAAllocateSeries:                      ; @PAAllocateSeries
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -13,9 +13,9 @@ _PASeriesPerformConstruct:              ; @PASeriesPerformConstruct
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PASeriesPerformCopy            ; -- Begin function PASeriesPerformCopy
+	.globl	_PACopySeries                   ; -- Begin function PACopySeries
 	.p2align	2
-_PASeriesPerformCopy:                   ; @PASeriesPerformCopy
+_PACopySeries:                          ; @PACopySeries
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -32,9 +32,9 @@ _PASeriesPerformCopy:                   ; @PASeriesPerformCopy
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PASeriesPerformInit            ; -- Begin function PASeriesPerformInit
+	.globl	_PAInitialiseSeries             ; -- Begin function PAInitialiseSeries
 	.p2align	2
-_PASeriesPerformInit:                   ; @PASeriesPerformInit
+_PAInitialiseSeries:                    ; @PAInitialiseSeries
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -52,52 +52,58 @@ _PASeriesPerformInit:                   ; @PASeriesPerformInit
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PASeriesPerformDelete          ; -- Begin function PASeriesPerformDelete
+	.globl	_PADeleteSeries                 ; -- Begin function PADeleteSeries
 	.p2align	2
-_PASeriesPerformDelete:                 ; @PASeriesPerformDelete
+_PADeleteSeries:                        ; @PADeleteSeries
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp]
+	str	x1, [sp, #8]
+	ldr	q0, [sp]
+	str	q0, [sp, #16]
+	ldr	x0, [sp, #16]
+	ldr	x1, [sp, #24]
+	add	sp, sp, #32
+	ret
+	.cfi_endproc
+                                        ; -- End function
+	.globl	_PARuinSeries                   ; -- Begin function PARuinSeries
+	.p2align	2
+_PARuinSeries:                          ; @PARuinSeries
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp]
+	str	x1, [sp, #8]
+	ldr	q0, [sp]
+	str	q0, [sp, #16]
+	ldr	x0, [sp, #16]
+	ldr	x1, [sp, #24]
+	add	sp, sp, #32
+	ret
+	.cfi_endproc
+                                        ; -- End function
+	.globl	_PASeriesGetWithNumber          ; -- Begin function PASeriesGetWithNumber
+	.p2align	2
+_PASeriesGetWithNumber:                 ; @PASeriesGetWithNumber
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #32
 	.cfi_def_cfa_offset 32
 	str	x0, [sp, #16]
 	str	x1, [sp, #24]
-	str	wzr, [sp, #12]
-	ldr	w0, [sp, #12]
-	add	sp, sp, #32
-	ret
-	.cfi_endproc
-                                        ; -- End function
-	.globl	_PASeriesPerformRuin            ; -- Begin function PASeriesPerformRuin
-	.p2align	2
-_PASeriesPerformRuin:                   ; @PASeriesPerformRuin
-	.cfi_startproc
-; %bb.0:
-	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp, #16]
-	str	x1, [sp, #24]
-	str	wzr, [sp, #12]
-	ldr	w0, [sp, #12]
-	add	sp, sp, #32
-	ret
-	.cfi_endproc
-                                        ; -- End function
-	.globl	_PASeriesGet                    ; -- Begin function PASeriesGet
-	.p2align	2
-_PASeriesGet:                           ; @PASeriesGet
-	.cfi_startproc
-; %bb.0:
-	sub	sp, sp, #16
-	.cfi_def_cfa_offset 16
-	mov	x8, x0
+	mov	x8, x2
 	str	w8, [sp, #12]
-	add	sp, sp, #16
+	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PASeriesPerformPrint           ; -- Begin function PASeriesPerformPrint
+	.globl	_PAPrintSeries                  ; -- Begin function PAPrintSeries
 	.p2align	2
-_PASeriesPerformPrint:                  ; @PASeriesPerformPrint
+_PAPrintSeries:                         ; @PAPrintSeries
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -108,5 +114,4 @@ _PASeriesPerformPrint:                  ; @PASeriesPerformPrint
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

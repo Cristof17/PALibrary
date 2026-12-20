@@ -1,5 +1,5 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
+	.build_version macos, 15, 0	sdk_version 26, 2
 	.globl	_main                           ; -- Begin function main
 	.p2align	2
 _main:                                  ; @main
@@ -13,5 +13,4 @@ _main:                                  ; @main
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

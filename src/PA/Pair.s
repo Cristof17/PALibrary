@@ -1,74 +1,105 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
-	.globl	_PAPairPerformConstruct         ; -- Begin function PAPairPerformConstruct
+	.build_version macos, 15, 0	sdk_version 26, 2
+	.globl	_PAAllocatePair                 ; -- Begin function PAAllocatePair
 	.p2align	2
-_PAPairPerformConstruct:                ; @PAPairPerformConstruct
+_PAAllocatePair:                        ; @PAAllocatePair
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
+	sub	sp, sp, #16
+	.cfi_def_cfa_offset 16
 	str	x0, [sp, #8]
 	str	x1, [sp]
-	ldr	x0, [sp, #16]
-	ldr	x1, [sp, #24]
-	add	sp, sp, #32
+	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAPairPerformInit              ; -- Begin function PAPairPerformInit
+	.globl	_PAInitialisePair               ; -- Begin function PAInitialisePair
 	.p2align	2
-_PAPairPerformInit:                     ; @PAPairPerformInit
+_PAInitialisePair:                      ; @PAInitialisePair
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #64
-	.cfi_def_cfa_offset 64
-	str	x0, [sp, #32]
-	str	x1, [sp, #40]
-	str	x2, [sp, #24]
-	str	x3, [sp, #16]
-	ldr	q0, [sp]
-	str	q0, [sp, #32]
-	ldr	q0, [sp, #32]
-	str	q0, [sp, #48]
-	ldr	x0, [sp, #48]
-	ldr	x1, [sp, #56]
-	add	sp, sp, #64
+	sub	sp, sp, #144
+	stp	x29, x30, [sp, #128]            ; 16-byte Folded Spill
+	add	x29, sp, #128
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	str	x0, [sp, #8]                    ; 8-byte Folded Spill
+	mov	x8, x0
+	stur	x8, [x29, #-8]
+	stur	x1, [x29, #-16]
+	stur	x2, [x29, #-24]
+	add	x1, sp, #24
+	mov	x2, #80                         ; =0x50
+	str	x2, [sp, #16]                   ; 8-byte Folded Spill
+	bl	_memcpy
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	ldr	x1, [sp, #8]                    ; 8-byte Folded Reload
+	ldr	x2, [sp, #16]                   ; 8-byte Folded Reload
+	bl	_memcpy
+	ldp	x29, x30, [sp, #128]            ; 16-byte Folded Reload
+	add	sp, sp, #144
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAPairPerformCopy              ; -- Begin function PAPairPerformCopy
+	.globl	_PACopyPair                     ; -- Begin function PACopyPair
 	.p2align	2
-_PAPairPerformCopy:                     ; @PAPairPerformCopy
+_PACopyPair:                            ; @PACopyPair
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #48
-	.cfi_def_cfa_offset 48
-	str	x0, [sp, #16]
-	str	x1, [sp, #24]
-	str	x2, [sp]
-	str	x3, [sp, #8]
-	ldr	x0, [sp, #32]
-	ldr	x1, [sp, #40]
-	add	sp, sp, #48
+	sub	sp, sp, #16
+	.cfi_def_cfa_offset 16
+	str	x0, [sp, #8]
+	str	x1, [sp]
+	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAPairPerformRuin              ; -- Begin function PAPairPerformRuin
+	.globl	_PARuinPair                     ; -- Begin function PARuinPair
 	.p2align	2
-_PAPairPerformRuin:                     ; @PAPairPerformRuin
+_PARuinPair:                            ; @PARuinPair
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp]
-	str	x1, [sp, #8]
-	ldr	q0, [sp]
-	str	q0, [sp, #16]
-	ldr	x0, [sp, #16]
-	ldr	x1, [sp, #24]
+	stp	x29, x30, [sp, #16]             ; 16-byte Folded Spill
+	add	x29, sp, #16
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x1, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	mov	x8, x1
+	str	x8, [sp, #8]
+	mov	x2, #80                         ; =0x50
+	bl	_memcpy
+	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
 	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
+	.globl	_PADeletePair                   ; -- Begin function PADeletePair
+	.p2align	2
+_PADeletePair:                          ; @PADeletePair
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #32
+	stp	x29, x30, [sp, #16]             ; 16-byte Folded Spill
+	add	x29, sp, #16
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x1, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	mov	x8, x1
+	str	x8, [sp, #8]
+	mov	x2, #80                         ; =0x50
+	bl	_memcpy
+	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
+	add	sp, sp, #32
+	ret
+	.cfi_endproc
+                                        ; -- End function
 .subsections_via_symbols

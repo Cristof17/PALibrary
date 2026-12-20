@@ -9,22 +9,22 @@
 #include <PA\Memory.h>
 #endif
 
-DllExport struct PAData PADataPerformConstruct()
+DllExport struct PAData PAAllocateData()
 {
     struct PAData data;
     return data;
 }
-DllExport struct PAData PADataPerformInit(struct PAData Data, PAValue Value)
+DllExport struct PAData PAInitialiseData(struct PAData Data, PAValue Value)
 {
     struct PAData temp;
     // temp = PAResourcePerformConstruct();
     temp = Data;
-    temp.resource = Value;
+    // temp.resource = Value;
     Data = temp;
 
     return Data;
 }
-DllExport struct PAData PADataPerformCopy(struct PAData from, struct PAData to)
+DllExport struct PAData PACopyData(struct PAData from, struct PAData to)
 {
     struct PAData temp;
     temp = from;
@@ -41,36 +41,36 @@ DllExport struct PAData PADataPerformCopy(struct PAData from, struct PAData to)
     // return dataPointer;
     // return temp;
 }
-DllExport PAResult PADataOperatorLess(struct PAData one, struct PAData other)
+DllExport PABool PADataIsLessThan(struct PAData one, struct PAData other)
 {
     PAResult result;
-    result = one.resource < other.resource ? PARESULT_LESS_THAN : PARESULT_GREATER_THAN;
+    // result = one.resource < other.resource ? PARESULT_LESS_THAN : PARESULT_GREATER_THAN;
     return result;
 }
-DllExport PAResult PADataOperatorEqual(struct PAData one, struct PAData other)
+DllExport PABool PADataIsEqualTo(struct PAData one, struct PAData other)
 {
     PAResult result;
-    result = one.resource == other.resource ? PARESULT_EQUAL : PARESULT_NOT_EQUAL;
+    // result = one.resource == other.resource ? PARESULT_EQUAL : PARESULT_NOT_EQUAL;
     return result;
 }
-DllExport PAResult PADataOperatorGreater(struct PAData one, struct PAData other)
-{
-    PAResult result;
-    result = one.resource > other.resource ? PARESULT_GREATER_THAN : PARESULT_LESS_THAN;
-    return result;
-}
-DllExport PAResult PADataOperatorNotEqual(struct PAData one, struct PAData other)
-{
-    PAResult result;
-    result = one.resource != other.resource ? PARESULT_NOT_EQUAL : PARESULT_EQUAL;
-    return result;
-}
-DllExport struct PAData PADataPerformRuin(struct PAData Data) 
+DllExport struct PAData PARuinData(struct PAData Data) 
 {
     return Data;
 }
-DllExport struct PAData PADataPerformDelete(struct PAData PA)
+DllExport struct PAData PADeleteData(struct PAData PA)
 {
-    PA.resource = NULL;
+    // PA.resource = NULL;
     return PA;
+}
+DllExport PABool PADataIsGreaterThan(struct PAData one, struct PAData other)
+{
+    PAResult result;
+    // result = one.resource > other.resource ? PARESULT_GREATER_THAN : PARESULT_LESS_THAN;
+    return result;
+}
+DllExport PABool PADataIsNotEqualTo(struct PAData one, struct PAData other)
+{
+    PAResult result;
+    // result = one.resource != other.resource ? PARESULT_NOT_EQUAL : PARESULT_EQUAL;
+    return result;
 }

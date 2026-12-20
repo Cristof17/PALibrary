@@ -306,7 +306,9 @@ objects_pa= Input.o \
 	PA/PATextView.o \
 	PA/Arrow.o \
 	PA/Destination.o \
-	PA/Feature.o
+	PA/Feature.o \
+	PA/Memory.o \
+	PA/Object.o
 # 	src/PA/Data.i \
 
 sources_algorithm= Algorithm.i \
@@ -342,7 +344,9 @@ sources_pa= Input.i \
 	PA/PATextView.i \
 	PA/Arrow.i \
 	PA/Destination.i \
-	PA/Feature.i
+	PA/Feature.i \
+	PA/Memory.i \
+	PA/Object.i
 # sources_arraylist= src/Input.i
 
 designs_algorithm= Algorithm.c \
@@ -377,7 +381,9 @@ designs_pa= PA/Input.c \
 	PA/Arrow.c \
 	PA/Destination.c \
 	PA/Feature.c \
-	PA/PATextView.c
+	PA/PATextView.c \
+	PA/Memory.c \
+	PA/Object.c
 
 assemblies_algorithm= Algorithm.s \
 	Input.s \
@@ -408,7 +414,9 @@ assemblies_pa= PA/Input.s \
 	PA/PATextView.s \
 	PA/Arrow.s \
 	PA/Destination.s \
-	PA/Feature.s
+	PA/Feature.s \
+	PA/Memory.s \
+	PA/Object.s
 
 sources_test_algorithm= test.i
 sources_test_pa= test.i
@@ -725,6 +733,8 @@ PA/Arrow.h: $(includedir)/PA/Arrow.h $(includedir)/PA/Arrow.h
 PA/Destination.h: $(includedir)/PA/Destination.h
 PA/Feature.h: $(includedir)/PA/Feature.h $(includedir)/PA/Feature.h
 PA/Size.h: $(includedir)/PA/Size.h
+PA/Memory.h: $(includedir)/PA/Memory.h
+PA/Object.h: $(includedir)/PA/Object.h
 
 Input.c: Input.h $(srcdir)/Input.c
 Output.c: Output.h $(srcdir)/Output.c
@@ -760,6 +770,8 @@ PA/Arrow.c: $(srcdir)/PA/Arrow.c PA/Arrow.h
 PA/Destination.c: $(srcdir)/PA/Destination.c PA/Destination.h
 PA/Feature.c: $(srcdir)/PA/Feature.c PA/Feature.h
 PA/Size.c: $(srcdir)/PA/Size.c PA/Size.h
+PA/Memory.c: $(srcdir)/PA/Memory.c PA/Memory.h
+PA/Object.c: $(srcdir)/PA/Object.c PA/Object.h
 
 Input.i : Input.c ArrayList/ArrayList.h PA/Result.h Input.h types.h
 	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
@@ -828,6 +840,10 @@ PA/Destination.i : PA/Destination.c
 PA/Feature.i : PA/Feature.c
 	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
 PA/Size.i : PA/Size.c
+	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
+PA/Memory.i : PA/Memory.c
+	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
+PA/Object.i : PA/Object.c
 	$(CPP) $(CPPFLAGS) -E $(srcdir)/$< > $(srcdir)/$@
 
 ArrayList/ArrayList.i: $(srcdir)/ArrayList/ArrayList.c $(includedir)/defs.h $(includedir)/types.h $(includedir)/ArrayList/ArrayList.h
@@ -909,6 +925,9 @@ PA/Object.s: PA/Object.i
 	$(CC) -S src/$< -o src/$@
 PA/Size.s: PA/Size.i
 	$(CC) -S src/$< -o src/$@
+PA/Memory.s: PA/Memory.i
+	$(CC) -S src/$< -o src/$@
+
 test.i: test/test.c
 	$(CPP) $(CPPFLAGS) -E $< > $(srcdir)/$@
 test.s: test.i
@@ -1188,6 +1207,16 @@ ifeq ($(host-type),AArch64)
 	$(AS) $(ASFLAGS) src/$< -o lib/$@
 endif
 
+PA/Memory.o: PA/Memory.s
+ifeq ($(host-type),arm64)
+	$(AS) $(ASFLAGS) src/$< -o lib/$@
+endif
+ifeq ($(host-type),x86_64)
+	$(CC) -c $(CFLAGS) src/$< -o lib/$@
+endif
+ifeq ($(host-type),AArch64)
+	$(AS) $(ASFLAGS) src/$< -o lib/$@
+endif
 
 # obj/PA/Feature.o: src/PA/Feature.s
 # ifeq ($(host-type),arm64)

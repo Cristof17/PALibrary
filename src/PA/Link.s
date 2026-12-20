@@ -1,55 +1,86 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
-	.globl	_PALinkPerformConstruct         ; -- Begin function PALinkPerformConstruct
+	.build_version macos, 15, 0	sdk_version 26, 2
+	.globl	_PAAllocateLink                 ; -- Begin function PAAllocateLink
 	.p2align	2
-_PALinkPerformConstruct:                ; @PALinkPerformConstruct
+_PAAllocateLink:                        ; @PAAllocateLink
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp]
-	str	x1, [sp, #8]
-	ldr	x0, [sp, #16]
-	ldr	x1, [sp, #24]
-	add	sp, sp, #32
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PALinkPerformCopy              ; -- Begin function PALinkPerformCopy
+	.globl	_PAInitiliseLink                ; -- Begin function PAInitiliseLink
 	.p2align	2
-_PALinkPerformCopy:                     ; @PALinkPerformCopy
+_PAInitiliseLink:                       ; @PAInitiliseLink
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #16
+	.cfi_def_cfa_offset 16
+	str	x0, [sp, #8]
+	str	x1, [sp]
+	add	sp, sp, #16
+	ret
+	.cfi_endproc
+                                        ; -- End function
+	.globl	_PACopyLink                     ; -- Begin function PACopyLink
+	.p2align	2
+_PACopyLink:                            ; @PACopyLink
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
-	.cfi_def_cfa_offset 48
-	str	x0, [sp, #16]
-	str	x1, [sp, #24]
-	str	x2, [sp]
-	str	x3, [sp, #8]
-	ldr	q0, [sp, #16]
-	str	q0, [sp, #32]
-	ldr	x0, [sp, #32]
-	ldr	x1, [sp, #40]
+	stp	x29, x30, [sp, #32]             ; 16-byte Folded Spill
+	add	x29, sp, #32
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x2, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	str	x2, [sp, #8]                    ; 8-byte Folded Spill
+	mov	x8, x1
+	ldr	x1, [sp, #8]                    ; 8-byte Folded Reload
+	mov	x9, x1
+	stur	x9, [x29, #-8]
+	str	x8, [sp, #16]
+	mov	x2, #80                         ; =0x50
+	bl	_memcpy
+	ldp	x29, x30, [sp, #32]             ; 16-byte Folded Reload
 	add	sp, sp, #48
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PALinkPerformDelete            ; -- Begin function PALinkPerformDelete
+	.globl	_PARuinLink                     ; -- Begin function PARuinLink
 	.p2align	2
-_PALinkPerformDelete:                   ; @PALinkPerformDelete
+_PARuinLink:                            ; @PARuinLink
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #32
-	.cfi_def_cfa_offset 32
-	str	x0, [sp]
-	str	x1, [sp, #8]
-	ldr	q0, [sp]
-	str	q0, [sp, #16]
-	ldr	x0, [sp, #16]
-	ldr	x1, [sp, #24]
-	add	sp, sp, #32
+	sub	sp, sp, #16
+	.cfi_def_cfa_offset 16
+	str	x0, [sp, #8]
+	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
+	.globl	_PADeleteLink                   ; -- Begin function PADeleteLink
+	.p2align	2
+_PADeleteLink:                          ; @PADeleteLink
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #112
+	stp	x29, x30, [sp, #96]             ; 16-byte Folded Spill
+	add	x29, sp, #96
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x1, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	mov	x8, x1
+	stur	x8, [x29, #-8]
+	mov	x2, #80                         ; =0x50
+	bl	_memcpy
+	ldp	x29, x30, [sp, #96]             ; 16-byte Folded Reload
+	add	sp, sp, #112
+	ret
+	.cfi_endproc
+                                        ; -- End function
 .subsections_via_symbols

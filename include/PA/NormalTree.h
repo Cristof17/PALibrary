@@ -1,16 +1,16 @@
 //@Author Cristofor Rotsching
-#ifndef PAGRAFNORMAL_H_
-#define PAGRAFNORMAL_H_	1
+#ifndef INCLUDE_PA_NORMAL_TREE
+#define INCLUDE_PA_NORMAL_TREE  1
 
 #include <defs.h>
 #include <types.h>
-DllExport struct PANormalTree PANormalTreePerformConstruct(struct PATree tree);
-DllExport struct PANormalTree PANormalTreePerformInit(struct PANormalTree PA, struct PATree Tree );
-DllExport struct PANormalTree PANormalTreePerformCopy(struct PANormalTree from, struct PANormalTree to);
-DllExport PAResult PANormalTreePerformRuin(struct PANormalTree PA);
-DllExport PAResult PANormalTreePerformDelete(struct PANormalTree PA);
+DllExport struct PANormalTree PAAllocateNormalTree();
+DllExport struct PANormalTree PAInitialiseNormalTree(struct PANormalTree PA, UIntPtr Tree);
+DllExport struct PANormalTree PACopyNormalTree(struct PANormalTree from, struct PANormalTree to);
+DllExport struct PANormalTree PARuinNormalTree(struct PANormalTree PA);
+DllExport struct PANormalTree PADeleteNormalTree(struct PANormalTree PA);
 DllExport struct PANormalTree PAGrafNormalBuildPart();
-DllExport PAResult PANormalTreeOperatorEqual(struct PANormalTree one, struct PANormalTree other);
-DllExport PAResult PANormalTreeOperatorNotEqual(struct PANormalTree one, struct PANormalTree other);
+DllExport PABool PANormalTreeIsEqualTo(struct PANormalTree one, struct PANormalTree other);
+DllExport PABool PANormalTreeIsNotEqualTo(struct PANormalTree one, struct PANormalTree other);
 DllExport HRESULT PAGrafNormalGetResult();
 #endif

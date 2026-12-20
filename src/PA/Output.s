@@ -1,16 +1,16 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
-	.globl	_PAOutputPerformConstruct       ; -- Begin function PAOutputPerformConstruct
+	.build_version macos, 15, 0	sdk_version 26, 2
+	.globl	_PAAllocateOutput               ; -- Begin function PAAllocateOutput
 	.p2align	2
-_PAOutputPerformConstruct:              ; @PAOutputPerformConstruct
+_PAAllocateOutput:                      ; @PAAllocateOutput
 	.cfi_startproc
 ; %bb.0:
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAOutputPerformInit            ; -- Begin function PAOutputPerformInit
+	.globl	_PAInitialiseOutput             ; -- Begin function PAInitialiseOutput
 	.p2align	2
-_PAOutputPerformInit:                   ; @PAOutputPerformInit
+_PAInitialiseOutput:                    ; @PAInitialiseOutput
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -27,36 +27,45 @@ _PAOutputPerformInit:                   ; @PAOutputPerformInit
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAOutputPerformDelete          ; -- Begin function PAOutputPerformDelete
+	.globl	_PADeleteOutput                 ; -- Begin function PADeleteOutput
 	.p2align	2
-_PAOutputPerformDelete:                 ; @PAOutputPerformDelete
+_PADeleteOutput:                        ; @PADeleteOutput
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	ldr	w0, [sp, #4]
+	mov	x9, x8
+	mov	x8, x0
+	str	x8, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x9]
+	ldr	x8, [x0, #16]
+	str	x8, [x9, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAOutputPerformRuin            ; -- Begin function PAOutputPerformRuin
+	.globl	_PARuinOutput                   ; -- Begin function PARuinOutput
 	.p2align	2
-_PAOutputPerformRuin:                   ; @PAOutputPerformRuin
+_PARuinOutput:                          ; @PARuinOutput
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	str	wzr, [sp, #4]
-	ldr	w0, [sp, #4]
+	mov	x9, x8
+	mov	x8, x0
+	str	x8, [sp, #8]
+	ldr	q0, [x0]
+	str	q0, [x9]
+	ldr	x8, [x0, #16]
+	str	x8, [x9, #16]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAOutputPrint                  ; -- Begin function PAOutputPrint
+	.globl	_PAPrintOutput                  ; -- Begin function PAPrintOutput
 	.p2align	2
-_PAOutputPrint:                         ; @PAOutputPrint
+_PAPrintOutput:                         ; @PAPrintOutput
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -66,5 +75,4 @@ _PAOutputPrint:                         ; @PAOutputPrint
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

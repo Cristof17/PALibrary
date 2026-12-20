@@ -15,24 +15,29 @@
 #include <PA\Count.h>
 #include <PA\Element.h>
 #endif
-DllExport struct PAInput PAInputPerformConstruct()
+DllExport struct PAInput PAAllocateInput()
 {
 	struct PAInput input;
 	return input;
 }
-DllExport struct PAInput PAInputPerformInit(struct PAInput Input, struct PACount Value, struct PACount Value2, struct PAElement Value3)
+DllExport struct PAInput PAInitialiseInput(struct PAInput Input, struct PACount Value, struct PACount Value2, struct PAElement Value3)
 {
 	struct PAInput temp;
 	Input = temp;
 	return Input;
 }
-DllExport PAResult PAInputPerformRuin(struct PAInput PA) {
-	int returnCode;
-	return returnCode;
-}
-DllExport PAResult PAInputPerformDelete(struct PAInput Input)
+DllExport struct PAInput PARuinInput(struct PAInput PA) 
 {
-	int returnCode;
-	return returnCode;
+	return PA;
+	// struct PAInput input;
+	// int returnCode;
+	// return returnCode;
+}
+DllExport struct PAInput PADeleteInput(struct PAInput Input)
+{
+	struct PAInput input;
+	return input;
+	// int returnCode;
+	// return returnCode;
 }
 

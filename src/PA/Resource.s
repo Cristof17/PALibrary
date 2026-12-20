@@ -1,16 +1,16 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
-	.globl	_PAResourcePerformConstruct     ; -- Begin function PAResourcePerformConstruct
+	.build_version macos, 15, 0	sdk_version 26, 2
+	.globl	_PAAllocateResource             ; -- Begin function PAAllocateResource
 	.p2align	2
-_PAResourcePerformConstruct:            ; @PAResourcePerformConstruct
+_PAAllocateResource:                    ; @PAAllocateResource
 	.cfi_startproc
 ; %bb.0:
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAResourcePerformInit          ; -- Begin function PAResourcePerformInit
+	.globl	_PAInitialiseResource           ; -- Begin function PAInitialiseResource
 	.p2align	2
-_PAResourcePerformInit:                 ; @PAResourcePerformInit
+_PAInitialiseResource:                  ; @PAInitialiseResource
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -31,9 +31,9 @@ _PAResourcePerformInit:                 ; @PAResourcePerformInit
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAResourcePerformCopy          ; -- Begin function PAResourcePerformCopy
+	.globl	_PACopyResource                 ; -- Begin function PACopyResource
 	.p2align	2
-_PAResourcePerformCopy:                 ; @PAResourcePerformCopy
+_PACopyResource:                        ; @PACopyResource
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -51,9 +51,9 @@ _PAResourcePerformCopy:                 ; @PAResourcePerformCopy
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAResourcePerformRuin          ; -- Begin function PAResourcePerformRuin
+	.globl	_PARuinResource                 ; -- Begin function PARuinResource
 	.p2align	2
-_PAResourcePerformRuin:                 ; @PAResourcePerformRuin
+_PARuinResource:                        ; @PARuinResource
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -68,9 +68,9 @@ _PAResourcePerformRuin:                 ; @PAResourcePerformRuin
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAResourcePerformDelete        ; -- Begin function PAResourcePerformDelete
+	.globl	_PADeleteResource               ; -- Begin function PADeleteResource
 	.p2align	2
-_PAResourcePerformDelete:               ; @PAResourcePerformDelete
+_PADeleteResource:                      ; @PADeleteResource
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -85,9 +85,9 @@ _PAResourcePerformDelete:               ; @PAResourcePerformDelete
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAResourceOperatorLess         ; -- Begin function PAResourceOperatorLess
+	.globl	_PAResourceIsLessThan           ; -- Begin function PAResourceIsLessThan
 	.p2align	2
-_PAResourceOperatorLess:                ; @PAResourceOperatorLess
+_PAResourceIsLessThan:                  ; @PAResourceIsLessThan
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -104,7 +104,7 @@ _PAResourceOperatorLess:                ; @PAResourceOperatorLess
 	mov	x0, x8
 	ldr	w8, [x1]
 	mov	x1, x8
-	bl	_PANumberOperatorLess
+	bl	_PANumberIsLessThan
 	str	w0, [sp, #12]
 	ldr	w0, [sp, #12]
 	ldp	x29, x30, [sp, #32]             ; 16-byte Folded Reload
@@ -112,9 +112,9 @@ _PAResourceOperatorLess:                ; @PAResourceOperatorLess
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAResourceOperatorGreater      ; -- Begin function PAResourceOperatorGreater
+	.globl	_PAResourceIsGreaterThan        ; -- Begin function PAResourceIsGreaterThan
 	.p2align	2
-_PAResourceOperatorGreater:             ; @PAResourceOperatorGreater
+_PAResourceIsGreaterThan:               ; @PAResourceIsGreaterThan
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -131,7 +131,7 @@ _PAResourceOperatorGreater:             ; @PAResourceOperatorGreater
 	mov	x0, x8
 	ldr	w8, [x1]
 	mov	x1, x8
-	bl	_PANumberOperatorGreater
+	bl	_PANumberIsGreaterThan
 	str	w0, [sp, #12]
 	ldr	w0, [sp, #12]
 	ldp	x29, x30, [sp, #32]             ; 16-byte Folded Reload
@@ -139,9 +139,9 @@ _PAResourceOperatorGreater:             ; @PAResourceOperatorGreater
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAResourceOperatorEqual        ; -- Begin function PAResourceOperatorEqual
+	.globl	_PAResourceIsEqualTo            ; -- Begin function PAResourceIsEqualTo
 	.p2align	2
-_PAResourceOperatorEqual:               ; @PAResourceOperatorEqual
+_PAResourceIsEqualTo:                   ; @PAResourceIsEqualTo
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -158,7 +158,7 @@ _PAResourceOperatorEqual:               ; @PAResourceOperatorEqual
 	mov	x0, x8
 	ldr	w8, [x1]
 	mov	x1, x8
-	bl	_PANumberOperatorEqual
+	bl	_PANumberIsEqualTo
 	str	w0, [sp, #12]
 	ldr	w0, [sp, #12]
 	ldp	x29, x30, [sp, #32]             ; 16-byte Folded Reload
@@ -166,9 +166,9 @@ _PAResourceOperatorEqual:               ; @PAResourceOperatorEqual
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAResourceOperatorNotEqual     ; -- Begin function PAResourceOperatorNotEqual
+	.globl	_PAResourceIsNotEqualTo         ; -- Begin function PAResourceIsNotEqualTo
 	.p2align	2
-_PAResourceOperatorNotEqual:            ; @PAResourceOperatorNotEqual
+_PAResourceIsNotEqualTo:                ; @PAResourceIsNotEqualTo
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #48
@@ -185,7 +185,7 @@ _PAResourceOperatorNotEqual:            ; @PAResourceOperatorNotEqual
 	mov	x0, x8
 	ldr	w8, [x1]
 	mov	x1, x8
-	bl	_PANumberOperatorNotEqual
+	bl	_PANumberIsNotEqualTo
 	str	w0, [sp, #12]
 	ldr	w0, [sp, #12]
 	ldp	x29, x30, [sp, #32]             ; 16-byte Folded Reload
@@ -193,5 +193,4 @@ _PAResourceOperatorNotEqual:            ; @PAResourceOperatorNotEqual
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

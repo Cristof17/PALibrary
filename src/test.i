@@ -1,7 +1,7 @@
 # 1 "test/test.c"
 # 1 "<built-in>" 1
 # 1 "<built-in>" 3
-# 424 "<built-in>" 3
+# 466 "<built-in>" 3
 # 1 "<command line>" 1
 # 1 "<built-in>" 2
 # 1 "test/test.c" 2
@@ -21,25 +21,36 @@
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
 # 58 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 1 3 4
-# 61 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
+# 64 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
-# 176 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
+# 196 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
-# 177 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+# 197 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
-# 178 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+# 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+# 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 2 3 4
+# 198 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 1 3 4
-# 179 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
-# 62 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+# 35 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 2 3 4
+# 199 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+# 65 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 1 3 4
-# 782 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 3 4
+# 808 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_symbol_aliasing.h" 1 3 4
-# 783 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 2 3 4
-# 848 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 3 4
+# 809 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 2 3 4
+# 874 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_posix_availability.h" 1 3 4
-# 849 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 2 3 4
-# 63 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 875 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 2 3 4
+# 992 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h" 1 3 4
+# 993 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h" 2 3 4
+# 66 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_bounds.h" 1 3 4
+# 68 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types.h" 1 3 4
 # 27 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types.h" 1 3 4
@@ -210,12 +221,12 @@ typedef struct _opaque_pthread_rwlockattr_t __darwin_pthread_rwlockattr_t;
 typedef struct _opaque_pthread_t *__darwin_pthread_t;
 # 95 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types.h" 2 3 4
 # 28 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types.h" 2 3 4
-# 40 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types.h" 3 4
+# 43 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types.h" 3 4
 typedef int __darwin_nl_item;
 typedef int __darwin_wctrans_t;
 
 typedef __uint32_t __darwin_wctype_t;
-# 65 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 69 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h" 1 3 4
 # 79 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h" 3 4
@@ -242,7 +253,8 @@ typedef __darwin_id_t id_t;
 # 73 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/appleapiopts.h" 1 3 4
 # 74 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 2 3 4
-
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+# 75 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 2 3 4
 
 
 
@@ -400,7 +412,40 @@ struct __arm_pagein_state
 {
  int __pagein_error;
 };
-# 646 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/mach/arm/_structs.h" 3 4
+
+
+
+struct __darwin_arm_sme_state
+{
+ __uint64_t __svcr;
+ __uint64_t __tpidr2_el0;
+ __uint16_t __svl_b;
+};
+
+
+struct __darwin_arm_sve_z_state
+{
+ char __z[16][256];
+} __attribute__((aligned(4)));
+
+
+struct __darwin_arm_sve_p_state
+{
+ char __p[16][256 / 8];
+} __attribute__((aligned(4)));
+
+
+struct __darwin_arm_sme_za_state
+{
+ char __za[4096];
+} __attribute__((aligned(4)));
+
+
+struct __darwin_arm_sme2_state
+{
+ char __zt0[64];
+} __attribute__((aligned(4)));
+# 712 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/mach/arm/_structs.h" 3 4
 struct __arm_legacy_debug_state
 {
  __uint32_t __bvr[16];
@@ -408,7 +453,7 @@ struct __arm_legacy_debug_state
  __uint32_t __wvr[16];
  __uint32_t __wcr[16];
 };
-# 669 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/mach/arm/_structs.h" 3 4
+# 735 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/mach/arm/_structs.h" 3 4
 struct __darwin_arm_debug_state32
 {
  __uint32_t __bvr[16];
@@ -427,7 +472,7 @@ struct __darwin_arm_debug_state64
  __uint64_t __wcr[16];
  __uint64_t __mdscr_el1;
 };
-# 711 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/mach/arm/_structs.h" 3 4
+# 777 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/mach/arm/_structs.h" 3 4
 struct __darwin_arm_cpmu_state64
 {
  __uint64_t __ctrs[16];
@@ -514,6 +559,7 @@ union sigval {
 
 
 
+
 struct sigevent {
  int sigev_notify;
  int sigev_signo;
@@ -535,7 +581,7 @@ typedef struct __siginfo {
  long si_band;
  unsigned long __pad[7];
 } siginfo_t;
-# 269 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
+# 270 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
 union __sigaction_u {
  void (*__sa_handler)(int);
  void (*__sa_sigaction)(int, struct __siginfo *,
@@ -558,26 +604,26 @@ struct sigaction {
  sigset_t sa_mask;
  int sa_flags;
 };
-# 331 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
+# 332 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
 typedef void (*sig_t)(int);
-# 348 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
+# 349 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
 struct sigvec {
  void (*sv_handler)(int);
  int sv_mask;
  int sv_flags;
 };
-# 367 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
+# 368 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
 struct sigstack {
  char *ss_sp;
  int ss_onstack;
 };
-# 390 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
+# 391 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h" 3 4
 void(*signal(int, void (*)(int)))(int);
 # 110 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/resource.h" 1 3 4
 # 72 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/resource.h" 3 4
-# 1 "/Library/Developer/CommandLineTools/usr/lib/clang/16/include/stdint.h" 1 3 4
-# 52 "/Library/Developer/CommandLineTools/usr/lib/clang/16/include/stdint.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h" 1 3 4
+# 56 "/Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdint.h" 1 3 4
 # 23 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdint.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types/_uint8_t.h" 1 3 4
@@ -626,11 +672,12 @@ typedef long int intmax_t;
 # 32 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types/_uintmax_t.h" 3 4
 typedef long unsigned int uintmax_t;
 # 60 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdint.h" 2 3 4
-# 53 "/Library/Developer/CommandLineTools/usr/lib/clang/16/include/stdint.h" 2 3 4
+# 57 "/Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h" 2 3 4
 # 73 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/resource.h" 2 3 4
 
 
-
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+# 76 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/resource.h" 2 3 4
 
 
 
@@ -907,7 +954,7 @@ struct proc_rlimit_control_wakeupmon {
  uint32_t wm_flags;
  int32_t wm_rate;
 };
-# 570 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/resource.h" 3 4
+# 578 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/resource.h" 3 4
 int getpriority(int, id_t);
 
 int getiopolicy_np(int, int) __attribute__((availability(macosx,introduced=10.5)));
@@ -1005,7 +1052,6 @@ union wait {
 
 
 
-
  } w_T;
 
 
@@ -1022,10 +1068,9 @@ union wait {
 
 
 
-
  } w_S;
 };
-# 248 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h" 3 4
+# 246 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h" 3 4
 pid_t wait(int *) __asm("_" "wait" );
 pid_t waitpid(pid_t, int *, int) __asm("_" "waitpid" );
 
@@ -1034,39 +1079,39 @@ int waitid(idtype_t, id_t, siginfo_t *, int) __asm("_" "waitid" );
 
 pid_t wait3(int *, int, struct rusage *);
 pid_t wait4(pid_t, int *, int, struct rusage *);
-# 67 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 71 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/alloca.h" 1 3 4
-# 29 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/alloca.h" 3 4
+# 30 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/alloca.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
-# 30 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/alloca.h" 2 3 4
-
-
-void *alloca(size_t);
-# 69 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 31 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/alloca.h" 2 3 4
 
 
 
 
-
+void * alloca(size_t __size);
+# 73 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 91 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
-# 75 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 92 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_ct_rune_t.h" 1 3 4
 # 32 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_ct_rune_t.h" 3 4
 typedef __darwin_ct_rune_t ct_rune_t;
-# 78 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 95 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_rune_t.h" 1 3 4
 # 31 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_rune_t.h" 3 4
 typedef __darwin_rune_t rune_t;
-# 79 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 96 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_wchar_t.h" 1 3 4
 # 53 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_wchar_t.h" 3 4
 typedef __darwin_wchar_t wchar_t;
-# 82 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 99 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+
+
 
 typedef struct {
  int quot;
@@ -1086,15 +1131,20 @@ typedef struct {
 
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_null.h" 1 3 4
-# 101 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
-# 115 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
+# 120 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 138 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
 extern int __mb_cur_max;
 
 
 
 
+
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc.h" 1 3 4
-# 36 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc.h" 3 4
+# 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+# 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc.h" 2 3 4
+
+
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
 # 37 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc.h" 2 3 4
 
@@ -1115,39 +1165,52 @@ typedef unsigned long long malloc_type_id_t;
 
 
 
-
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+# 36 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc_type.h" 2 3 4
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
 # 38 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc_type.h" 2 3 4
-# 51 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc_type.h" 3 4
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_malloc(size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1)));
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_calloc(size_t count, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1,2)));
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void malloc_type_free(void * ptr, malloc_type_id_t type_id);
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_realloc(void * ptr, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_valloc(size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1)));
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_aligned_alloc(size_t alignment, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
+# 92 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc_type.h" 3 4
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_malloc(size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_calloc(size_t count, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1,2)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void malloc_type_free(void * ptr, malloc_type_id_t type_id);
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_realloc(void * ptr, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_valloc(size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_aligned_alloc(size_t alignment, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_align(1))) __attribute__((alloc_size(2)));
 
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) int malloc_type_posix_memalign(void * *memptr, size_t alignment, size_t size, malloc_type_id_t type_id) ;
-
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+int malloc_type_posix_memalign(void * *memptr, size_t alignment, size_t size, malloc_type_id_t type_id) ;
 
 
 
 typedef struct _malloc_zone_t malloc_zone_t;
 
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_zone_malloc(malloc_zone_t *zone, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_zone_calloc(malloc_zone_t *zone, size_t count, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2,3)));
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void malloc_type_zone_free(malloc_zone_t *zone, void * ptr, malloc_type_id_t type_id);
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_zone_realloc(malloc_zone_t *zone, void * ptr, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(3)));
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_zone_valloc(malloc_zone_t *zone, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
-__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0))) void * malloc_type_zone_memalign(malloc_zone_t *zone, size_t alignment, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(3)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_zone_malloc(malloc_zone_t *zone, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_zone_calloc(malloc_zone_t *zone, size_t count, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2,3)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void malloc_type_zone_free(malloc_zone_t *zone, void * ptr, malloc_type_id_t type_id);
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_zone_realloc(malloc_zone_t *zone, void * ptr, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(3)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_zone_valloc(malloc_zone_t *zone, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
+__attribute__((availability(macos,introduced=14.0))) __attribute__((availability(ios,introduced=17.0))) __attribute__((availability(tvos,introduced=17.0))) __attribute__((availability(watchos,introduced=10.0))) __attribute__((availability(visionos,introduced=1.0))) __attribute__((availability(driverkit,introduced=23.0)))
+void * malloc_type_zone_memalign(malloc_zone_t *zone, size_t alignment, size_t size, malloc_type_id_t type_id) __attribute__((__warn_unused_result__)) __attribute__((alloc_align(2))) __attribute__((alloc_size(3)));
 # 45 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc.h" 2 3 4
 # 54 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc.h" 3 4
 void * malloc(size_t __size) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1))) ;
 void * calloc(size_t __count, size_t __size) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1,2))) ;
 void free(void * );
 void * realloc(void * __ptr, size_t __size) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2))) ;
-void * reallocf(void * __ptr, size_t __size) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
 
+void * reallocf(void * __ptr, size_t __size) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(2)));
 void * valloc(size_t __size) __attribute__((__warn_unused_result__)) __attribute__((alloc_size(1))) ;
 
 
@@ -1157,11 +1220,11 @@ void * aligned_alloc(size_t __alignment, size_t __size) __attribute__((__warn_un
 
 
 int posix_memalign(void * *__memptr, size_t __alignment, size_t __size) __attribute__((availability(macosx,introduced=10.6)));
-# 121 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 145 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_abort.h" 1 3 4
-# 30 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_abort.h" 3 4
+# 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_abort.h" 3 4
 void abort(void) __attribute__((__cold__)) __attribute__((__noreturn__));
-# 122 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 146 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 
 
 int abs(int) __attribute__((__const__));
@@ -1177,13 +1240,13 @@ long atol(const char *);
 long long
   atoll(const char *);
 
-void *bsearch(const void *__key, const void *__base, size_t __nel,
+void *bsearch(const void * __key, const void * __base, size_t __nel,
      size_t __width, int (* _Nonnull __compar)(const void *, const void *));
 
 div_t div(int, int) __attribute__((__const__));
 void exit(int) __attribute__((__noreturn__));
 
-char *getenv(const char *);
+char * getenv(const char *);
 long labs(long) __attribute__((__const__));
 ldiv_t ldiv(long, long) __attribute__((__const__));
 
@@ -1192,11 +1255,11 @@ long long
 lldiv_t lldiv(long long, long long);
 
 
-int mblen(const char *__s, size_t __n);
-size_t mbstowcs(wchar_t * restrict , const char * restrict, size_t);
-int mbtowc(wchar_t * restrict, const char * restrict, size_t);
+int mblen(const char * __s, size_t __n);
+size_t mbstowcs(wchar_t * restrict , const char * restrict, size_t __n);
+int mbtowc(wchar_t * restrict, const char * restrict , size_t __n);
 
-void qsort(void *__base, size_t __nel, size_t __width,
+void qsort(void * __base, size_t __nel, size_t __width,
      int (* _Nonnull __compar)(const void *, const void *));
 
 
@@ -1205,20 +1268,20 @@ void quick_exit(int) __attribute__((__noreturn__));
 int rand(void) __attribute__((__availability__(swift, unavailable, message="Use arc4random instead.")));
 
 void srand(unsigned) __attribute__((__availability__(swift, unavailable, message="Use arc4random instead.")));
-double strtod(const char *, char **) __asm("_" "strtod" );
-float strtof(const char *, char **) __asm("_" "strtof" );
-long strtol(const char *__str, char **__endptr, int __base);
+double strtod(const char *, char * *) __asm("_" "strtod" );
+float strtof(const char *, char * *) __asm("_" "strtof" );
+long strtol(const char *__str, char * *__endptr, int __base);
 long double
-  strtold(const char *, char **);
+  strtold(const char *, char * *);
 
 long long
-  strtoll(const char *__str, char **__endptr, int __base);
+  strtoll(const char *__str, char * *__endptr, int __base);
 
 unsigned long
-  strtoul(const char *__str, char **__endptr, int __base);
+  strtoul(const char *__str, char * *__endptr, int __base);
 
 unsigned long long
-  strtoull(const char *__str, char **__endptr, int __base);
+  strtoull(const char *__str, char * *__endptr, int __base);
 
 
 __attribute__((__availability__(swift, unavailable, message="Use posix_spawn APIs or NSTask instead. (On iOS, process spawning is unavailable.)")))
@@ -1227,21 +1290,23 @@ __attribute__((availability(watchos,unavailable))) __attribute__((availability(t
 int system(const char *) __asm("_" "system" );
 
 
-size_t wcstombs(char * restrict, const wchar_t * restrict, size_t);
+size_t wcstombs(char * restrict , const wchar_t * restrict, size_t __n);
 int wctomb(char *, wchar_t);
 
 
 void _Exit(int) __attribute__((__noreturn__));
 long a64l(const char *);
 double drand48(void);
-char *ecvt(double, int, int *restrict, int *restrict);
+char * ecvt(double, int, int *restrict, int *restrict);
 double erand48(unsigned short[3]);
-char *fcvt(double, int, int *restrict, int *restrict);
-char *gcvt(double, int, char *);
-int getsubopt(char **, char * const *, char **);
+char * fcvt(double, int, int *restrict, int *restrict);
+char * gcvt(double, int, char *) ;
+int getsubopt(char * *, char * const *, char * *);
 int grantpt(int);
 
-char *initstate(unsigned, char *, size_t);
+char *
+  initstate(unsigned, char *, size_t __size);
+
 
 
 
@@ -1252,34 +1317,33 @@ long lrand48(void) __attribute__((__availability__(swift, unavailable, message="
 
 __attribute__((__deprecated__("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of mktemp(3), it is highly recommended that you use mkstemp(3) instead.")))
 
-char *mktemp(char *);
+char * mktemp(char *);
 int mkstemp(char *);
 long mrand48(void) __attribute__((__availability__(swift, unavailable, message="Use arc4random instead.")));
 long nrand48(unsigned short[3]) __attribute__((__availability__(swift, unavailable, message="Use arc4random instead.")));
 int posix_openpt(int);
-char *ptsname(int);
+char * ptsname(int);
 
 
-int ptsname_r(int fildes, char *buffer, size_t buflen) __attribute__((availability(macos,introduced=10.13.4))) __attribute__((availability(ios,introduced=11.3))) __attribute__((availability(tvos,introduced=11.3))) __attribute__((availability(watchos,introduced=4.3)));
+int ptsname_r(int fildes, char * buffer, size_t buflen) __attribute__((availability(macos,introduced=10.13.4))) __attribute__((availability(ios,introduced=11.3))) __attribute__((availability(tvos,introduced=11.3))) __attribute__((availability(watchos,introduced=4.3)));
 
 
 int putenv(char *) __asm("_" "putenv" );
 long random(void) __attribute__((__availability__(swift, unavailable, message="Use arc4random instead.")));
 int rand_r(unsigned *) __attribute__((__availability__(swift, unavailable, message="Use arc4random instead.")));
 
-char *realpath(const char * restrict, char * restrict) __asm("_" "realpath" "$DARWIN_EXTSN");
+char * realpath(const char * restrict, char * restrict ) __asm("_" "realpath" "$DARWIN_EXTSN");
 
 
 
-unsigned short
- *seed48(unsigned short[3]);
+unsigned short * seed48(unsigned short[3]);
 int setenv(const char * __name, const char * __value, int __overwrite) __asm("_" "setenv" );
 
 void setkey(const char *) __asm("_" "setkey" );
 
 
 
-char *setstate(const char *);
+char * setstate(const char *);
 void srand48(long);
 
 void srandom(unsigned);
@@ -1289,20 +1353,20 @@ void srandom(unsigned);
 int unlockpt(int);
 
 int unsetenv(const char *) __asm("_" "unsetenv" );
-# 257 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
+# 282 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_dev_t.h" 1 3 4
 # 31 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_dev_t.h" 3 4
 typedef __darwin_dev_t dev_t;
-# 258 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 283 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_mode_t.h" 1 3 4
 # 31 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_mode_t.h" 3 4
 typedef __darwin_mode_t mode_t;
-# 259 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
+# 284 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 2 3 4
 
 
 
 uint32_t arc4random(void);
-void arc4random_addrandom(unsigned char * , int )
+void arc4random_addrandom(unsigned char * , int __datlen)
     __attribute__((availability(macosx,introduced=10.0))) __attribute__((availability(macosx,deprecated=10.12,message="use arc4random_stir")))
     __attribute__((availability(ios,introduced=2.0))) __attribute__((availability(ios,deprecated=10.0,message="use arc4random_stir")))
     __attribute__((availability(tvos,introduced=2.0))) __attribute__((availability(tvos,deprecated=10.0,message="use arc4random_stir")))
@@ -1313,87 +1377,97 @@ uint32_t
   arc4random_uniform(uint32_t __upper_bound) __attribute__((availability(macosx,introduced=10.7)));
 
 int atexit_b(void (^ _Nonnull)(void)) __attribute__((availability(macosx,introduced=10.6)));
-# 282 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
-void *bsearch_b(const void *__key, const void *__base, size_t __nel,
+# 307 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
+void *bsearch_b(const void * __key, const void * __base, size_t __nel,
      size_t __width, int (^ _Nonnull __compar)(const void *, const void *) __attribute__((__noescape__)))
      __attribute__((availability(macosx,introduced=10.6)));
 
 
 
-char *cgetcap(char *, const char *, int);
+char * cgetcap(char *, const char *, int);
 int cgetclose(void);
-int cgetent(char **, char **, const char *);
-int cgetfirst(char **, char **);
+int cgetent(char * *, char * *, const char *);
+int cgetfirst(char * *, char * *);
 int cgetmatch(const char *, const char *);
-int cgetnext(char **, char **);
+int cgetnext(char * *, char * *);
 int cgetnum(char *, const char *, long *);
 int cgetset(const char *);
-int cgetstr(char *, const char *, char **);
-int cgetustr(char *, const char *, char **);
+int cgetstr(char *, const char *, char * *);
+int cgetustr(char *, const char *, char * *);
 
 int daemon(int, int) __asm("_" "daemon" ) __attribute__((availability(macosx,introduced=10.0,deprecated=10.5,message="Use posix_spawn APIs instead."))) __attribute__((availability(watchos,unavailable))) __attribute__((availability(tvos,unavailable)));
-char *devname(dev_t, mode_t);
-char *devname_r(dev_t, mode_t, char *buf, int len);
-char *getbsize(int *, long *);
-int getloadavg(double [], int);
+char * devname(dev_t, mode_t);
+char * devname_r(dev_t, mode_t, char * buf, int len);
+char * getbsize(int *, long *);
+int getloadavg(double [], int __nelem);
 const char
  *getprogname(void);
 void setprogname(const char *);
-# 316 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
-int heapsort(void *__base, size_t __nel, size_t __width,
+# 341 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 3 4
+int heapsort(void * __base, size_t __nel, size_t __width,
      int (* _Nonnull __compar)(const void *, const void *));
 
-int heapsort_b(void *__base, size_t __nel, size_t __width,
+int heapsort_b(void * __base, size_t __nel, size_t __width,
      int (^ _Nonnull __compar)(const void *, const void *) __attribute__((__noescape__)))
      __attribute__((availability(macosx,introduced=10.6)));
 
-int mergesort(void *__base, size_t __nel, size_t __width,
+int mergesort(void * __base, size_t __nel, size_t __width,
      int (* _Nonnull __compar)(const void *, const void *));
 
-int mergesort_b(void *__base, size_t __nel, size_t __width,
+int mergesort_b(void * __base, size_t __nel, size_t __width,
      int (^ _Nonnull __compar)(const void *, const void *) __attribute__((__noescape__)))
      __attribute__((availability(macosx,introduced=10.6)));
 
-void psort(void *__base, size_t __nel, size_t __width,
+void psort(void * __base, size_t __nel, size_t __width,
      int (* _Nonnull __compar)(const void *, const void *))
      __attribute__((availability(macosx,introduced=10.6)));
 
-void psort_b(void *__base, size_t __nel, size_t __width,
+void psort_b(void * __base, size_t __nel, size_t __width,
      int (^ _Nonnull __compar)(const void *, const void *) __attribute__((__noescape__)))
      __attribute__((availability(macosx,introduced=10.6)));
 
-void psort_r(void *__base, size_t __nel, size_t __width, void *,
+void psort_r(void * __base, size_t __nel, size_t __width, void *,
      int (* _Nonnull __compar)(void *, const void *, const void *))
      __attribute__((availability(macosx,introduced=10.6)));
 
-void qsort_b(void *__base, size_t __nel, size_t __width,
+void qsort_b(void * __base, size_t __nel, size_t __width,
      int (^ _Nonnull __compar)(const void *, const void *) __attribute__((__noescape__)))
      __attribute__((availability(macosx,introduced=10.6)));
 
-void qsort_r(void *__base, size_t __nel, size_t __width, void *,
+void qsort_r(void * __base, size_t __nel, size_t __width, void *,
      int (* _Nonnull __compar)(void *, const void *, const void *));
-int radixsort(const unsigned char **__base, int __nel, const unsigned char *__table,
+int radixsort(const unsigned char * * __base, int __nel, const unsigned char * __table,
      unsigned __endbyte);
 int rpmatch(const char *)
  __attribute__((availability(macos,introduced=10.15))) __attribute__((availability(ios,introduced=13.0))) __attribute__((availability(tvos,introduced=13.0))) __attribute__((availability(watchos,introduced=6.0)));
-int sradixsort(const unsigned char **__base, int __nel, const unsigned char *__table,
+int sradixsort(const unsigned char * * __base, int __nel, const unsigned char * __table,
      unsigned __endbyte);
 void sranddev(void);
 void srandomdev(void);
 
 long long
- strtonum(const char *__numstr, long long __minval, long long __maxval, const char **__errstrp)
+ strtonum(const char *__numstr, long long __minval, long long __maxval, const char * *__errstrp)
  __attribute__((availability(macos,introduced=11.0))) __attribute__((availability(ios,introduced=14.0))) __attribute__((availability(tvos,introduced=14.0))) __attribute__((availability(watchos,introduced=7.0)));
 
 long long
-  strtoq(const char *__str, char **__endptr, int __base);
+  strtoq(const char *__str, char * *__endptr, int __base);
 unsigned long long
-  strtouq(const char *__str, char **__endptr, int __base);
+  strtouq(const char *__str, char * *__endptr, int __base);
 
-extern char *suboptarg;
+extern char * suboptarg;
 # 59 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 2 3 4
 # 7 "./include/types.h" 2
-# 16 "./include/types.h"
+
+
+
+
+
+typedef void* UIntPtr;
+typedef void* PAAdress;
+
+
+
+
 typedef int ArrayListObject;
 
 
@@ -1406,7 +1480,9 @@ typedef int ArrayListPosition;
 
 
 
+
 typedef int ArrayListCount;
+
 
 
 
@@ -1431,7 +1507,7 @@ struct ArrayList {
 
 
 };
-# 70 "./include/types.h"
+# 74 "./include/types.h"
 typedef int PAValue;
 typedef int PABool;
 typedef int PAResult;
@@ -1439,9 +1515,9 @@ typedef int ArrayListSize;
 typedef int PAData;
 typedef int PAStatus;
 typedef int PAResult;
-# 89 "./include/types.h"
+# 93 "./include/types.h"
 struct PANumber;
-# 106 "./include/types.h"
+# 110 "./include/types.h"
 struct Adapter;
 struct PADestination;
 struct PAArrow;
@@ -1475,6 +1551,7 @@ struct PAData;
 
 struct List;
 struct PAList;
+struct PAMemory;
 
 
 
@@ -1491,7 +1568,7 @@ struct PASeries;
 struct PATree;
 struct PALink;
 struct PAInt;
-# 165 "./include/types.h"
+# 170 "./include/types.h"
 struct AdapterTarget;
 struct AdapterClient;
 struct Adapter;
@@ -1537,14 +1614,14 @@ struct PANumber {
 struct PrototypeConcretePrototype1;
 struct PrototypeConcretePrototype2;
 struct Facade;
-# 225 "./include/types.h"
+# 230 "./include/types.h"
 struct Input {
  ;
 };
 struct Algorithm {
  struct Input input;
 };
-# 244 "./include/types.h"
+# 249 "./include/types.h"
 struct PASize {
 
  size_t size;
@@ -1563,16 +1640,18 @@ struct PAStatus {
  PAValue visited;
 };
 struct PAData {
- PAValue resource;
+ struct PAResource resource;
 
 };
 
 
 struct PAElement {
 
- PAData index;
+ struct PAData data;
 
  PAStatus status;
+
+ struct PANumber index;
 
 
 };
@@ -1582,29 +1661,23 @@ struct PAFeature {
 
 struct PACount {
 
- PAValue number;
+ struct PANumber number;
 };
 
 
 struct PASeries {
  struct PACount m;
-
- struct PAElement* adj;
-
-
+ PAAdress adj;
 
 
 };
 struct PAList {
- PAValue n;
-
- struct PAElement* neigh;
-
+ struct PACount n;
+ PAAdress neigh;
 
 
 
-
-} PAList;
+};
 struct FlyweightFlyweightClient {
 
 
@@ -1628,13 +1701,19 @@ struct FlyweightUnsharedConcreteFlyweight {
 };
 struct PAObject
 {
- long address;
+ PAAdress address;
+
 };
 struct PATree {
  struct PACount n;
  struct PACount m;
  struct PAElement source;
  struct PAList adj;
+};
+struct PAMemory {
+
+ struct PAObject object;
+ PAValue size;
 };
 struct BridgeAbstraction {
  struct PAElement elements[4];
@@ -1647,7 +1726,7 @@ struct BridgeConcreteImplementorA {
 };
 struct BridgeConcreteImplementorB {
 };
-# 354 "./include/types.h"
+# 361 "./include/types.h"
 struct PAInput {
  struct PACount n;
  struct PACount m;
@@ -1811,48 +1890,80 @@ struct Facade {
 # 58 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 1 3 4
 # 64 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 3 4
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
 # 65 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_null.h" 1 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
 # 66 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_null.h" 1 3 4
+# 67 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
 
 
 
 
-void *memchr(const void *__s, int __c, size_t __n);
-int memcmp(const void *__s1, const void *__s2, size_t __n);
-void *memcpy(void *__dst, const void *__src, size_t __n);
-void *memmove(void *__dst, const void *__src, size_t __len);
-void *memset(void *__b, int __c, size_t __len);
-char *strcat(char *__s1, const char *__s2);
-char *strchr(const char *__s, int __c);
+
+
+void *
+  memchr(const void * __s, int __c, size_t __n);
+int memcmp(const void * __s1, const void * __s2,
+  size_t __n);
+void *
+  memcpy(void * __dst, const void * __src,
+  size_t __n);
+void *
+  memmove(void * __dst,
+  const void * __src, size_t __len);
+void *
+  memset(void * __b, int __c, size_t __len);
+char *
+  strcat(char * __s1, const char *__s2)
+                                  ;
+char * strchr(const char *__s, int __c);
 int strcmp(const char *__s1, const char *__s2);
 int strcoll(const char *__s1, const char *__s2);
-char *strcpy(char *__dst, const char *__src);
+char *
+  strcpy(char * __dst, const char *__src)
+                                  ;
 size_t strcspn(const char *__s, const char *__charset);
-char *strerror(int __errnum) __asm("_" "strerror" );
+char * strerror(int __errnum) __asm("_" "strerror" );
 size_t strlen(const char *__s);
-char *strncat(char *__s1, const char *__s2, size_t __n);
-int strncmp(const char *__s1, const char *__s2, size_t __n);
-char *strncpy(char *__dst, const char *__src, size_t __n);
-char *strpbrk(const char *__s, const char *__charset);
-char *strrchr(const char *__s, int __c);
+char *
+  strncat(char * __s1,
+  const char * __s2, size_t __n)
+                                  ;
+int strncmp(const char * __s1,
+  const char * __s2, size_t __n);
+char *
+  strncpy(char * __dst,
+        const char * __src, size_t __n)
+                                        ;
+char * strpbrk(const char *__s, const char *__charset);
+char * strrchr(const char *__s, int __c);
 size_t strspn(const char *__s, const char *__charset);
-char *strstr(const char *__big, const char *__little);
-char *strtok(char *__str, const char *__sep);
-size_t strxfrm(char *__s1, const char *__s2, size_t __n);
-# 104 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 3 4
-char *strtok_r(char *__str, const char *__sep, char **__lasts);
-# 116 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 3 4
-int strerror_r(int __errnum, char *__strerrbuf, size_t __buflen);
-char *strdup(const char *__s1);
-void *memccpy(void *__dst, const void *__src, int __c, size_t __n);
-# 130 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 3 4
-char *stpcpy(char *__dst, const char *__src);
-char *stpncpy(char *__dst, const char *__src, size_t __n) __attribute__((availability(macosx,introduced=10.7)));
-char *strndup(const char *__s1, size_t __n) __attribute__((availability(macosx,introduced=10.7)));
-size_t strnlen(const char *__s1, size_t __n) __attribute__((availability(macosx,introduced=10.7)));
-char *strsignal(int __sig);
+char * strstr(const char *__big, const char *__little);
+char * strtok(char * __str, const char *__sep);
+size_t strxfrm(char * __s1, const char *__s2, size_t __n);
+# 125 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 3 4
+char *
+        strtok_r(char * __str, const char *__sep,
+        char * *__lasts);
+# 139 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 3 4
+int strerror_r(int __errnum, char * __strerrbuf,
+        size_t __buflen);
+char * strdup(const char *__s1);
+void *
+        memccpy(void * __dst, const void * __src,
+        int __c, size_t __n);
+# 156 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 3 4
+char *
+        stpcpy(char * __dst, const char *__src) ;
+char *
+        stpncpy(char * __dst,
+        const char * __src, size_t __n)
+        __attribute__((availability(macosx,introduced=10.7)))
+                                        ;
+char * strndup(const char * __s1, size_t __n) __attribute__((availability(macosx,introduced=10.7)));
+size_t strnlen(const char * __s1, size_t __n) __attribute__((availability(macosx,introduced=10.7)));
+char * strsignal(int __sig);
 
 
 
@@ -1862,14 +1973,14 @@ char *strsignal(int __sig);
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_rsize_t.h" 1 3 4
 # 50 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_rsize_t.h" 3 4
 typedef __darwin_size_t rsize_t;
-# 142 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
+# 173 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_errno_t.h" 1 3 4
 # 30 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_errno_t.h" 3 4
 typedef int errno_t;
-# 143 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
+# 174 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
 
 
-errno_t memset_s(void *__s, rsize_t __smax, int __c, rsize_t __n) __attribute__((availability(macosx,introduced=10.9)));
+errno_t memset_s(void * __s, rsize_t __smax, int __c, rsize_t __n) __attribute__((availability(macosx,introduced=10.9)));
 
 
 
@@ -1879,31 +1990,40 @@ errno_t memset_s(void *__s, rsize_t __smax, int __c, rsize_t __n) __attribute__(
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_ssize_t.h" 1 3 4
 # 31 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_ssize_t.h" 3 4
 typedef __darwin_ssize_t ssize_t;
-# 153 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
+# 184 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
 
 
-void *memmem(const void *__big, size_t __big_len, const void *__little, size_t __little_len) __attribute__((availability(macosx,introduced=10.7)));
-void memset_pattern4(void *__b, const void *__pattern4, size_t __len) __attribute__((availability(macosx,introduced=10.5)));
-void memset_pattern8(void *__b, const void *__pattern8, size_t __len) __attribute__((availability(macosx,introduced=10.5)));
-void memset_pattern16(void *__b, const void *__pattern16, size_t __len) __attribute__((availability(macosx,introduced=10.5)));
+void *
+        memmem(const void * __big, size_t __big_len,
+        const void * __little, size_t __little_len) __attribute__((availability(macosx,introduced=10.7)));
+void memset_pattern4(void * __b, const void * __pattern4, size_t __len) __attribute__((availability(macosx,introduced=10.5)));
+void memset_pattern8(void * __b, const void * __pattern8, size_t __len) __attribute__((availability(macosx,introduced=10.5)));
+void memset_pattern16(void * __b, const void * __pattern16, size_t __len) __attribute__((availability(macosx,introduced=10.5)));
 
-char *strcasestr(const char *__big, const char *__little);
-char *strnstr(const char *__big, const char *__little, size_t __len);
-size_t strlcat(char *__dst, const char *__source, size_t __size);
-size_t strlcpy(char *__dst, const char *__source, size_t __size);
-void strmode(int __mode, char *__bp);
-char *strsep(char **__stringp, const char *__delim);
+char *
+        strcasestr(const char *__big, const char *__little);
+__attribute__((availability(macosx,introduced=15.4))) __attribute__((availability(ios,introduced=18.4)))
+__attribute__((availability(tvos,introduced=18.4))) __attribute__((availability(watchos,introduced=11.4)))
+char *
+        strchrnul(const char *__s, int __c);
+char *
+        strnstr(const char * __big, const char *__little, size_t __len);
+size_t strlcat(char * __dst, const char *__source, size_t __size);
+size_t strlcpy(char * __dst, const char *__source, size_t __size);
+void strmode(int __mode, char * __bp);
+char *
+        strsep(char * *__stringp, const char *__delim);
 
 
-void swab(const void * restrict, void * restrict, ssize_t);
+void swab(const void * restrict, void * restrict, ssize_t __len);
 
 __attribute__((availability(macosx,introduced=10.12.1))) __attribute__((availability(ios,introduced=10.1)))
 __attribute__((availability(tvos,introduced=10.0.1))) __attribute__((availability(watchos,introduced=3.1)))
-int timingsafe_bcmp(const void *__b1, const void *__b2, size_t __len);
+int timingsafe_bcmp(const void * __b1, const void * __b2, size_t __len);
 
 __attribute__((availability(macosx,introduced=11.0))) __attribute__((availability(ios,introduced=14.0)))
 __attribute__((availability(tvos,introduced=14.0))) __attribute__((availability(watchos,introduced=7.0)))
-int strsignal_r(int __sig, char *__strsignalbuf, size_t __buflen);
+int strsignal_r(int __sig, char * __strsignalbuf, size_t __buflen);
 
 
 
@@ -1911,17 +2031,21 @@ int strsignal_r(int __sig, char *__strsignalbuf, size_t __buflen);
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_strings.h" 1 3 4
 # 65 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_strings.h" 3 4
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
 # 66 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_strings.h" 2 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
+# 67 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_strings.h" 2 3 4
 
 
 
 
-int bcmp(const void *, const void *, size_t) ;
-void bcopy(const void *, void *, size_t) ;
-void bzero(void *, size_t) ;
-char *index(const char *, int) ;
-char *rindex(const char *, int) ;
+
+
+int bcmp(const void *, const void *, size_t __n) ;
+void bcopy(const void *, void *, size_t __n) ;
+void bzero(void *, size_t __n) ;
+char * index(const char *, int) ;
+char * rindex(const char *, int) ;
 
 
 int ffs(int);
@@ -1943,18 +2067,23 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_strings.h" 1 3 4
-# 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_strings.h" 3 4
+# 32 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_strings.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+# 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_strings.h" 2 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_common.h" 1 3 4
 # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_strings.h" 2 3 4
-# 96 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_strings.h" 2 3 4
-# 183 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
+# 99 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_strings.h" 2 3 4
+# 223 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
 
 
 
 
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_string.h" 1 3 4
-# 189 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
+# 32 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_string.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+# 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_string.h" 2 3 4
+# 229 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h" 2 3 4
 # 59 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 2 3 4
 # 9 "./include/PA/Tree.h" 2
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/memory.h" 1 3 4
@@ -1963,41 +2092,42 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 # 37 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/memory.h" 2 3 4
 # 10 "./include/PA/Tree.h" 2
 
-          struct PATree PATreePerformConstruct();
-          struct PATree PATreePerformCopy(struct PATree from, struct PATree to);
-          struct PATree PATreePerformInit(struct PATree PA, struct PACount N, struct PACount M, struct PAList Adj, struct PAElement Source);
-          PAResult PATreePerformRuin(struct PATree PA);
-          PAResult PATreePerformDelete(struct PATree PA);
-          PAResult PATreeOperatorEqual(struct PATree one, struct PATree other);
-          PAResult PATreeOperatorNotEqual(struct PATree one, struct PATree other);
+          struct PATree PAAllocateTree();
+          struct PATree PACopyTree(struct PATree from, struct PATree to);
+          struct PATree PAInitialiseTree(struct PATree PA, struct PACount N, struct PACount M, struct PAList Adj, struct PAElement Source);
+          struct PATree PARuinTree(struct PATree PA);
+          struct PATree PADeleteTree(struct PATree PA);
+          PABool PATreeIsEqualTo(struct PATree one, struct PATree other);
+          PABool PATreeIsNotEqualTo(struct PATree one, struct PATree other);
 # 2 "test/test.c" 2
 # 1 "./include/PA/Count.h" 1
-# 12 "./include/PA/Count.h"
-          struct PACount PACountPerformConstruct();
-          struct PACount PACountPerformInit(struct PACount Count, PAValue Number);
-          struct PACount PACountPerformCopy(struct PACount from, struct PACount to);
-          struct PACount PACountPerformRuin(struct PACount PA);
-          struct PACount PACountPerformDelete(struct PACount PA);
-          PAResult PACountOperatorLess(struct PACount one, struct PACount other);
-          PAResult PACountOperatorEqual(struct PACount one, struct PACount other);
-          PAResult PACountOperatorGreater(struct PACount one, struct PACount other);
-          PAResult PACountOperatorNotEqual(struct PACount one, struct PACount other);
+# 11 "./include/PA/Count.h"
+          struct PACount PAAllocateCount();
+          struct PACount PAInitialiseCount(struct PACount Count, PAValue Number);
+          struct PACount PACopyCount(struct PACount from, struct PACount to);
+          struct PACount PARuinCount(struct PACount PA);
+          struct PACount PADeleteCount(struct PACount PA);
+          PABool PACountIsLessThan(struct PACount one, struct PACount other);
+          PABool PACountIsEqualTo(struct PACount one, struct PACount other);
+          PABool PACountIsGreaterThan(struct PACount one, struct PACount other);
+          PABool PACountIsNotEqualTo(struct PACount one, struct PACount other);
 # 3 "test/test.c" 2
 
 # 1 "./include/PA/Element.h" 1
 # 12 "./include/PA/Element.h"
-          struct PAElement PAElementPerformConstruct();
-          struct PAElement PAElementPerformInit(struct PAElement PA, PAData Data, PAStatus Status);
-          void PAElementVisit(struct PAElement Element);
+          struct PAElement PAAllocateElement();
+          struct PAElement PAInitialiseElement(struct PAElement PA, PAData Data, PAStatus Status);
+          void PAVisitElement(struct PAElement Element);
           PABool PAElementIsVisited(struct PAElement Element);
-          void PAElementReset(struct PAElement Element);
-          struct PAElement PAElementPerformRuin(struct PAElement PA);
-          struct PAElement PAElementPerformDelete(struct PAElement PA);
-          struct PAElement PAElementPerformCopy(struct PAElement from, struct PAElement to);
-          PAResult PAElementOperatorLess(struct PAElement one, struct PAElement other);
-          PAResult PAElementOperatorEqual(struct PAElement one, struct PAElement other);
-          PAResult PAElementOperatorGreater(struct PAElement one, struct PAElement other);
-          PAResult PAElementOperatorNotEqual(struct PAElement one, struct PAElement other);
+          void PAResetElement(struct PAElement Element);
+          struct PAElement PAGetElementWithAddress(UIntPtr address);
+          struct PAElement PARuinElement(struct PAElement PA);
+          struct PAElement PADeleteElement(struct PAElement PA);
+          struct PAElement PACopyElement(struct PAElement from, struct PAElement to);
+          PABool PAElementIsLessThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsEqualToElementOperatorEqual(struct PAElement one, struct PAElement other);
+          PABool PAElementIsGreaterThan(struct PAElement one, struct PAElement other);
+          PABool PAElementIsNotEqualTo(struct PAElement one, struct PAElement other);
 # 5 "test/test.c" 2
 # 1 "./include/PA/Data.h" 1
 
@@ -2006,15 +2136,15 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
 
-          struct PAData PADataPerformConstruct();
-          struct PAData PADataPerformInit(struct PAData PA, PAValue Resource);
-          struct PAData PADataPerformRuin(struct PAData PA);
-          struct PAData PADataPerformDelete(struct PAData PA);
-          struct PAData PADataPerformCopy(struct PAData from, struct PAData to);
-          PAResult PADataOperatorLess(struct PAData one, struct PAData other);
-          PAResult PADataOperatorEqual(struct PAData one, struct PAData other);
-          PAResult PADataOperatorGreater(struct PAData one, struct PAData other);
-          PAResult PADataOperatorNotEqual(struct PAData one, struct PAData other);
+          struct PAData PAAllocateData();
+          struct PAData PAInitialiseData(struct PAData PA, PAValue Resource);
+          struct PAData PARuinData(struct PAData PA);
+          struct PAData PADeleteData(struct PAData PA);
+          struct PAData PACopyData(struct PAData from, struct PAData to);
+          PABool PADataIsLessThan(struct PAData one, struct PAData other);
+          PABool PADataIsEqualTo(struct PAData one, struct PAData other);
+          PABool PADataIsGreaterThan(struct PAData one, struct PAData other);
+          PABool PADataIsNotEqualTo(struct PAData one, struct PAData other);
 # 6 "test/test.c" 2
 
 # 1 "./include/PA/List.h" 1
@@ -2024,14 +2154,14 @@ int flsll(long long) __attribute__((availability(macosx,introduced=10.9)));
 
 
 
-          struct PAList PAListPerformConstruct();
-          struct PAList PAListPerformInit(struct PAList PA, PAValue N, struct PASeries adj[]);
-          struct PAList PAListPerformRuin(struct PAList PA);
-          struct PAList PAListPerformDelete(struct PAList PA);
-          struct PAList PAListPerformCopy(struct PAList from, struct PAList to);
-          PAResult PAListOperatorEqual(struct PAList one, struct PAList other);
-          PAResult PAListOperatorNotEqual(struct PAList one, struct PAList other);
-void PAListPerformPrint(struct PAList List);
+          struct PAList PAAllocateList();
+          struct PAList PAInitialiseList(struct PAList PA, struct PACount N, PAAdress adj);
+          struct PAList PARuinList(struct PAList PA);
+          struct PAList PADeleteList(struct PAList PA);
+          struct PAList PACopyList(struct PAList from, struct PAList to);
+          PABool PAListIsEqualTo(struct PAList one, struct PAList other);
+          PABool PAListIsNotEqualTo(struct PAList one, struct PAList other);
+void PAPrintList(struct PAList List);
 # 8 "test/test.c" 2
 # 1 "./include/PA/Resource.h" 1
 
@@ -2040,30 +2170,30 @@ void PAListPerformPrint(struct PAList List);
 
 
 
-          struct PAResource PAResourcePerformInit(struct PAResource PA, struct PANumber Number);
-          struct PAResource PAResourcePerformConstruct();
-          struct PAResource PAResourcePerformRuin(struct PAResource PA);
-          struct PAResource PAResourcePerformDelete(struct PAResource PA);
-          struct PAResource PAResourcePerformCopy(struct PAResource from, struct PAResource to);
-          PAResult PAResourceOperatorLess(struct PAResource one, struct PAResource other);
-          PAResult PAResourceOperatorGreater(struct PAResource one, struct PAResource other);
-          PAResult PAResourceOperatorEqual(struct PAResource one, struct PAResource other);
-          PAResult PAResourceOperatorNotEqual(struct PAResource one, struct PAResource other);
+          struct PAResource PAInitialiseResource(struct PAResource PA, struct PANumber Number);
+          struct PAResource PAAllocateResource();
+          struct PAResource PACopyResource(struct PAResource from, struct PAResource to);
+          struct PAResource PADeleteResource(struct PAResource PA);
+          struct PAResource PARuinResource(struct PAResource PA);
+          PABool PAResourceIsLessThan(struct PAResource one, struct PAResource other);
+          PABool PAResourceIsGreaterThan(struct PAResource one, struct PAResource other);
+          PABool PAResourceIsEqualTo(struct PAResource one, struct PAResource other);
+          PABool PAResourceIsNotEqualTo(struct PAResource one, struct PAResource other);
 # 9 "test/test.c" 2
 # 1 "./include/PA/Number.h" 1
 
 
 
 
-          struct PANumber PANumberPerformConstruct();
-          struct PANumber PANumberPerformInit(struct PANumber Number, PAValue Value);
-          struct PANumber PANumberPerformDelete(struct PANumber PA);
-          struct PANumber PANumberPerformRuin(struct PANumber PA);
-          struct PANumber PANumberPerformCopy(struct PANumber from, struct PANumber to);
-          PAResult PANumberOperatorEqual(struct PANumber one, struct PANumber other);
-          PAResult PANumberOperatorNotEqual(struct PANumber one, struct PANumber other);
-          PAResult PANumberOperatorLess(struct PANumber one, struct PANumber other);
-          PAResult PANumberOperatorGreater(struct PANumber one, struct PANumber other);
+          struct PANumber PAAllocateNumber();
+          struct PANumber PAInitialiseNumber(struct PANumber Number, PAValue Value);
+          struct PANumber PADeleteNumber(struct PANumber PA);
+          struct PANumber PARuinNumber(struct PANumber PA);
+          struct PANumber PACopyNumber(struct PANumber from, struct PANumber to);
+          PABool PANumberIsEqualTo(struct PANumber one, struct PANumber other);
+          PABool PANumberIsNotEqualTo(struct PANumber one, struct PANumber other);
+          PABool PANumberIsLessThan(struct PANumber one, struct PANumber other);
+          PABool PANumberIsGreaterThan(struct PANumber one, struct PANumber other);
 # 10 "test/test.c" 2
 # 1 "./include/PA/Series.h" 1
 # 14 "./include/PA/Series.h"
@@ -2077,15 +2207,15 @@ void PAListPerformPrint(struct PAList List);
 # 37 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/memory.h" 2 3 4
 # 17 "./include/PA/Series.h" 2
 
-          struct PASeries PASeriesPerformConstruct();
-          struct PASeries PASeriesPerformInit(struct PASeries PA, struct PACount Count, struct PAElement adj[]);
-          PAResult PASeriesPerformDelete(struct PASeries PA);
-          struct PASeries PASeriesPerformCopy(struct PASeries from, struct PASeries to);
-          PAResult PASeriesPerformRuin(struct PASeries PA);
-          struct PAResource PASeriesGet(struct PAData Data);
-          PAResult PASeriesOperatorEqual(struct PASeries one, struct PASeries other);
-          PAResult PASeriesOperatorNotEqual(struct PASeries one, struct PASeries other);
-          void PASeriesPerformPrint(struct PASeries Series);
+          struct PASeries PAAllocateSeries();
+          struct PASeries PAInitialiseSeries(struct PASeries PA, struct PACount Count, UIntPtr adj);
+          struct PASeries PACopySeries(struct PASeries from, struct PASeries to);
+          struct PAResource PAGetSeries(struct PAData Data);
+          struct PASeries PADeleteSeries(struct PASeries PA);
+          struct PASeries PARuinSeries(struct PASeries PA);
+          PABool PASeriesIsEqualTo(struct PASeries one, struct PASeries other);
+          PABool PASeriesIsNotEqualTo(struct PASeries one, struct PASeries other);
+          void PAPrintSeries(struct PASeries Series);
 # 11 "test/test.c" 2
 # 1 "./include/PA/Status.h" 1
 
@@ -2094,34 +2224,22 @@ void PAListPerformPrint(struct PAList List);
 
 
 
-          struct PAStatus PAStatusPerformInit(struct PAStatus PA, PAValue Resource);
-          struct PAStatus PAStatusPerformDelete(struct PAStatus PA);
-          struct PAStatus PAStatusPerformConstruct();
-          struct PAStatus PAStatusPerformRuin(struct PAStatus PA);
-          struct PAStatus PAStatusPerformCopy(struct PAStatus from, struct PAStatus to);
-          PAResult PAStatusOperatorNotEqual(struct PAStatus one, struct PAStatus other);
-          PAResult PAStatusOperatorEqual(struct PAStatus one, struct PAStatus other);
+          struct PAStatus PAInitialiseStatus(struct PAStatus PA, PAValue Resource);
+          struct PAStatus PAAllocateStatus();
+          struct PAStatus PACopyStatus(struct PAStatus from, struct PAStatus to);
+          struct PAStatus PADeleteStatus(struct PAStatus PA);
+          struct PAStatus PARuinStatus(struct PAStatus PA);
+          PABool PAStatusIsNotEqualTo(struct PAStatus one, struct PAStatus other);
+          PABool PAStatusIsEqualTo(struct PAStatus one, struct PAStatus other);
 # 12 "test/test.c" 2
 # 1 "./include/PA/TransposeTree.h" 1
-
-
-
-
-
-
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
-# 8 "./include/PA/TransposeTree.h" 2
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h" 1 3 4
-# 9 "./include/PA/TransposeTree.h" 2
-
-
-          struct PATransposeTree PATransposeTreePerformConstruct(struct PATree tree);
-          struct PATransposeTree PATransposeTreePerformInit(struct PATransposeTree PA, struct PATree Tree);
-          struct PATransposeTree PATransposeTreePerformCopy(struct PATransposeTree from, struct PATransposeTree to);
-          PAResult PATransposeTreeRuin(struct PATransposeTree PA);
-          PAResult PATransposeTreeDelete(struct PATransposeTree PA);
-          PAResult PATransposeTreeOperatorEqual(struct PATransposeTree one, struct PATransposeTree other);
-          PAResult PATransposeTreeOperatorNotEqual(struct PATransposeTree one, struct PATransposeTree other);
+# 11 "./include/PA/TransposeTree.h"
+          struct PATransposeTree PAAllocateTransposeTree();
+          struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
+          struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
+          struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
+          PABool PATransposeTreeIsEqualTo(struct PATransposeTree one, struct PATransposeTree other);
+          PABool PATransposeTreeIsNotEqualTo(struct PATransposeTree one, struct PATransposeTree other);
           int PATransposeTreeGetResult();
 # 13 "test/test.c" 2
 # 1 "./conf.h" 1
@@ -2131,42 +2249,56 @@ void PAListPerformPrint(struct PAList List);
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h" 1 3 4
 # 61 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 1 3 4
-# 76 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 71 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+# 72 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
+
+
+
+
+
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_va_list.h" 1 3 4
 # 44 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_va_list.h" 3 4
 typedef __darwin_va_list va_list;
-# 77 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
 # 78 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_null.h" 1 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h" 1 3 4
 # 79 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_null.h" 1 3 4
+# 80 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h" 1 3 4
-# 47 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h" 3 4
+# 44 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h" 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+# 45 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h" 2 3 4
+
+
+
 int renameat(int, const char *, int, const char *) __attribute__((availability(macosx,introduced=10.10)));
 
 
 
 int renamex_np(const char *, const char *, unsigned int) __attribute__((availability(macosx,introduced=10.12))) __attribute__((availability(ios,introduced=10.0))) __attribute__((availability(tvos,introduced=10.0))) __attribute__((availability(watchos,introduced=3.0)));
 int renameatx_np(int, const char *, int, const char *, unsigned int) __attribute__((availability(macosx,introduced=10.12))) __attribute__((availability(ios,introduced=10.0))) __attribute__((availability(tvos,introduced=10.0))) __attribute__((availability(watchos,introduced=3.0)));
-# 81 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
-# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_printf.h" 1 3 4
-# 31 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_printf.h" 3 4
-int printf(const char * restrict, ...) __attribute__((__format__ (__printf__, 1, 2)));
 # 82 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
+# 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_printf.h" 1 3 4
+# 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_printf.h" 3 4
+int printf(const char * restrict, ...) __attribute__((__format__ (__printf__, 1, 2)));
+# 83 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
+
+
 
 typedef __darwin_off_t fpos_t;
-# 94 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 97 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 struct __sbuf {
- unsigned char *_base;
+ unsigned char * _base;
  int _size;
 };
 
 
 struct __sFILEX;
-# 128 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 131 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 typedef struct __sFILE {
- unsigned char *_p;
+ unsigned char * _p;
  int _r;
  int _w;
  short _flags;
@@ -2177,9 +2309,9 @@ typedef struct __sFILE {
 
  void *_cookie;
  int (* _Nullable _close)(void *);
- int (* _Nullable _read) (void *, char *, int);
+ int (* _Nullable _read) (void *, char *, int __n);
  fpos_t (* _Nullable _seek) (void *, fpos_t, int);
- int (* _Nullable _write)(void *, const char *, int);
+ int (* _Nullable _write)(void *, const char *, int __n);
 
 
  struct __sbuf _ub;
@@ -2199,13 +2331,13 @@ typedef struct __sFILE {
 } FILE;
 
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_seek_set.h" 1 3 4
-# 162 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
+# 165 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
 
 
 extern FILE *__stdinp __attribute__((__swift_attr__("nonisolated(unsafe)")));
 extern FILE *__stdoutp __attribute__((__swift_attr__("nonisolated(unsafe)")));
 extern FILE *__stderrp __attribute__((__swift_attr__("nonisolated(unsafe)")));
-# 229 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 232 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 void clearerr(FILE *);
 int fclose(FILE *);
 int feof(FILE *);
@@ -2213,7 +2345,7 @@ int ferror(FILE *);
 int fflush(FILE *);
 int fgetc(FILE *);
 int fgetpos(FILE * restrict, fpos_t *);
-char *fgets(char * restrict, int, FILE *);
+char * fgets(char * restrict , int __size, FILE *);
 
 
 
@@ -2236,7 +2368,7 @@ int getchar(void);
 
 __attribute__((__deprecated__("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of gets(3), it is highly recommended that you use fgets(3) instead.")))
 
-char *gets(char *);
+char * gets(char *) ;
 
 void perror(const char *) __attribute__((__cold__));
 int putc(int, FILE *);
@@ -2246,14 +2378,15 @@ int remove(const char *);
 int rename (const char *__old, const char *__new);
 void rewind(FILE *);
 int scanf(const char * restrict, ...) __attribute__((__format__ (__scanf__, 1, 2)));
-void setbuf(FILE * restrict, char * restrict);
-int setvbuf(FILE * restrict, char * restrict, int, size_t);
+void setbuf(FILE * restrict, char * restrict );
+int setvbuf(FILE * restrict, char * restrict , int, size_t __size);
 
 __attribute__((__availability__(swift, unavailable, message="Use snprintf instead.")))
 
+
 __attribute__((__deprecated__("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")))
 
-int sprintf(char * restrict, const char * restrict, ...) __attribute__((__format__ (__printf__, 2, 3)));
+int sprintf(char * restrict , const char * restrict, ...) __attribute__((__format__ (__printf__, 2, 3))) ;
 
 int sscanf(const char * restrict, const char * restrict, ...) __attribute__((__format__ (__scanf__, 2, 3)));
 FILE *tmpfile(void);
@@ -2262,7 +2395,7 @@ __attribute__((__availability__(swift, unavailable, message="Use mkstemp(3) inst
 
 __attribute__((__deprecated__("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of tmpnam(3), it is highly recommended that you use mkstemp(3) instead.")))
 
-char *tmpnam(char *);
+char * tmpnam(char *);
 
 int ungetc(int, FILE *);
 int vfprintf(FILE * restrict, const char * restrict, va_list) __attribute__((__format__ (__printf__, 2, 0)));
@@ -2270,14 +2403,15 @@ int vprintf(const char * restrict, va_list) __attribute__((__format__ (__printf_
 
 __attribute__((__availability__(swift, unavailable, message="Use vsnprintf instead.")))
 
+
 __attribute__((__deprecated__("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use vsnprintf(3) instead.")))
 
-int vsprintf(char * restrict, const char * restrict, va_list) __attribute__((__format__ (__printf__, 2, 0)));
-# 307 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+int vsprintf(char * restrict , const char * restrict, va_list) __attribute__((__format__ (__printf__, 2, 0))) ;
+# 315 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_ctermid.h" 1 3 4
-# 31 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_ctermid.h" 3 4
-char *ctermid(char *);
-# 308 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
+# 38 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_ctermid.h" 3 4
+char * ctermid(char *);
+# 316 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
 
 
 
@@ -2287,24 +2421,24 @@ char *ctermid(char *);
 FILE *fdopen(int, const char *) __asm("_" "fdopen" );
 
 int fileno(FILE *);
-# 327 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 335 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 int pclose(FILE *) __attribute__((__availability__(swift, unavailable, message="Use posix_spawn APIs or NSTask instead. (On iOS, process spawning is unavailable.)")));
 
 
 
 FILE *popen(const char *, const char *) __asm("_" "popen" ) __attribute__((__availability__(swift, unavailable, message="Use posix_spawn APIs or NSTask instead. (On iOS, process spawning is unavailable.)")));
-# 346 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 354 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 int __srget(FILE *);
 int __svfscanf(FILE *, const char *, va_list) __attribute__((__format__ (__scanf__, 2, 0)));
 int __swbuf(int, FILE *);
-# 357 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 365 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 inline __attribute__ ((__always_inline__)) int __sputc(int _c, FILE *_p) {
  if (--_p->_w >= 0 || (_p->_w >= _p->_lbfsize && (char)_c != '\n'))
   return (*_p->_p++ = _c);
  else
   return (__swbuf(_c, _p));
 }
-# 383 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 391 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 void flockfile(FILE *);
 int ftrylockfile(FILE *);
 void funlockfile(FILE *);
@@ -2323,12 +2457,12 @@ __attribute__((__availability__(swift, unavailable, message="Use mkstemp(3) inst
 
 __attribute__((__deprecated__("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of tempnam(3), it is highly recommended that you use mkstemp(3) instead.")))
 
-char *tempnam(const char *__dir, const char *__prefix) __asm("_" "tempnam" );
-# 421 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+char * tempnam(const char *__dir, const char *__prefix) __asm("_" "tempnam" );
+# 429 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_off_t.h" 1 3 4
 # 31 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_off_t.h" 3 4
 typedef __darwin_off_t off_t;
-# 422 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
+# 430 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
 
 
 int fseeko(FILE * __stream, off_t __offset, int __whence);
@@ -2343,62 +2477,48 @@ int vfscanf(FILE * restrict __stream, const char * restrict __format, va_list) _
 int vscanf(const char * restrict __format, va_list) __attribute__((__format__ (__scanf__, 1, 0)));
 int vsnprintf(char * restrict __str, size_t __size, const char * restrict __format, va_list) __attribute__((__format__ (__printf__, 3, 0)));
 int vsscanf(const char * restrict __str, const char * restrict __format, va_list) __attribute__((__format__ (__scanf__, 2, 0)));
-# 449 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 457 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 int dprintf(int, const char * restrict, ...) __attribute__((__format__ (__printf__, 2, 3))) __attribute__((availability(macosx,introduced=10.7)));
 int vdprintf(int, const char * restrict, va_list) __attribute__((__format__ (__printf__, 2, 0))) __attribute__((availability(macosx,introduced=10.7)));
-ssize_t getdelim(char ** restrict __linep, size_t * restrict __linecapp, int __delimiter, FILE * restrict __stream) __attribute__((availability(macosx,introduced=10.7)));
-ssize_t getline(char ** restrict __linep, size_t * restrict __linecapp, FILE * restrict __stream) __attribute__((availability(macosx,introduced=10.7)));
-FILE *fmemopen(void * restrict __buf, size_t __size, const char * restrict __mode) __attribute__((availability(macos,introduced=10.13))) __attribute__((availability(ios,introduced=11.0))) __attribute__((availability(tvos,introduced=11.0))) __attribute__((availability(watchos,introduced=4.0)));
-FILE *open_memstream(char **__bufp, size_t *__sizep) __attribute__((availability(macos,introduced=10.13))) __attribute__((availability(ios,introduced=11.0))) __attribute__((availability(tvos,introduced=11.0))) __attribute__((availability(watchos,introduced=4.0)));
-# 464 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+ssize_t getdelim(char * *restrict __linep, size_t * restrict __linecapp, int __delimiter, FILE * restrict __stream) __attribute__((availability(macosx,introduced=10.7)));
+ssize_t getline(char * *restrict __linep, size_t * restrict __linecapp, FILE * restrict __stream) __attribute__((availability(macosx,introduced=10.7)));
+FILE *fmemopen(void * restrict __buf , size_t __size, const char * restrict __mode) __attribute__((availability(macos,introduced=10.13))) __attribute__((availability(ios,introduced=11.0))) __attribute__((availability(tvos,introduced=11.0))) __attribute__((availability(watchos,introduced=4.0)));
+FILE *open_memstream(char * *__bufp, size_t *__sizep) __attribute__((availability(macos,introduced=10.13))) __attribute__((availability(ios,introduced=11.0))) __attribute__((availability(tvos,introduced=11.0))) __attribute__((availability(watchos,introduced=4.0)));
+# 472 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 extern const int sys_nerr;
 extern const char *const sys_errlist[];
 
-int asprintf(char ** restrict, const char * restrict, ...) __attribute__((__format__ (__printf__, 2, 3)));
-char *ctermid_r(char *);
-char *fgetln(FILE *, size_t *);
+int asprintf(char * *restrict, const char * restrict, ...) __attribute__((__format__ (__printf__, 2, 3)));
+char * ctermid_r(char *);
+char * fgetln(FILE *, size_t *__len);
 const char *fmtcheck(const char *, const char *) __attribute__((format_arg(2)));
 int fpurge(FILE *);
-void setbuffer(FILE *, char *, int);
+void setbuffer(FILE *, char *, int __size);
 int setlinebuf(FILE *);
-int vasprintf(char ** restrict, const char * restrict, va_list) __attribute__((__format__ (__printf__, 2, 0)));
+int vasprintf(char * *restrict, const char * restrict, va_list) __attribute__((__format__ (__printf__, 2, 0)));
 
 
 
 
 
 FILE *funopen(const void *,
-     int (* _Nullable)(void *, char *, int),
-     int (* _Nullable)(void *, const char *, int),
+     int (* _Nullable)(void *, char *, int __n),
+     int (* _Nullable)(void *, const char *, int __n),
      fpos_t (* _Nullable)(void *, fpos_t, int),
      int (* _Nullable)(void *));
-# 499 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
+# 507 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_stdio.h" 1 3 4
-# 42 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_stdio.h" 3 4
-extern int __sprintf_chk (char * restrict, int, size_t,
+# 38 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_stdio.h" 3 4
+extern int __snprintf_chk (char * restrict , size_t __maxlen, int, size_t,
      const char * restrict, ...);
-# 52 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/secure/_stdio.h" 3 4
-extern int __snprintf_chk (char * restrict, size_t, int, size_t,
-      const char * restrict, ...);
+extern int __vsnprintf_chk (char * restrict , size_t __maxlen, int, size_t,
+     const char * restrict, va_list);
 
-
-
-
-
-
-
-extern int __vsprintf_chk (char * restrict, int, size_t,
-      const char * restrict, va_list);
-
-
-
-
-
-
-
-extern int __vsnprintf_chk (char * restrict, size_t, int, size_t,
-       const char * restrict, va_list);
-# 500 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
+extern int __sprintf_chk (char * restrict , int, size_t,
+     const char * restrict, ...);
+extern int __vsprintf_chk (char * restrict , int, size_t,
+     const char * restrict, va_list);
+# 508 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h" 2 3 4
 # 62 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h" 2 3 4
 # 17 "test/test.c" 2
 

@@ -20,41 +20,45 @@
 *  Created on: 16 nov. 2025
 *      Author: AdministratorUser
 */
-DllExport struct PASeries PASeriesPerformConstruct() 
+DllExport struct PASeries PAAllocateSeries() 
 {
     struct PASeries series;
     return series;
 }
-DllExport struct PASeries PASeriesPerformCopy(struct PASeries from, struct PASeries to)
+DllExport struct PASeries PACopySeries(struct PASeries from, struct PASeries to)
 {
     return to;
 }
-DllExport struct PASeries PASeriesPerformInit(struct PASeries Series,
-    struct PACount M, struct PAElement adj[])
+DllExport struct PASeries PAInitialiseSeries(struct PASeries Series,
+    struct PACount M, UIntPtr adj)
 {
     return Series;
 }
-    DllExport PAResult PASeriesPerformDelete(struct PASeries PA)
-    {
-        PAResult result;
-        result = PARESULT_SUCCESS;
-        return result;
-    }
+DllExport struct PASeries PADeleteSeries(struct PASeries PA)
+{
+        return PA;
+        // PAResult result;
+        // result = PARESULT_SUCCESS;
+        // return result;
+}
 
-    DllExport PAResult PASeriesPerformRuin(struct PASeries PA)
+DllExport struct PASeries PARuinSeries(struct PASeries PA)
     {
-        PAResult result;
-        result = PARESULT_SUCCESS;
-        return result;
+        return PA;
+        // PAResult result;
+        // result = PARESULT_SUCCESS;
+        // return result;
     }
 
 DllExport
-struct PAResource PASeriesGet(struct PAData Data)
+struct PAElement PASeriesGetWithNumber(struct PASeries Series,struct PANumber Number)
 {
-    struct PAResource resource;
-    return resource;
+    struct PAElement element;
+    return element;
+    // struct PAResource resource;
+    // return resource;
 }
-DllExport void PASeriesPerformPrint(struct PASeries Series)
+DllExport void PAPrintSeries(struct PASeries Series)
 {
 
 }

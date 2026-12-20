@@ -1,5 +1,5 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
+	.build_version macos, 15, 0	sdk_version 26, 2
 	.globl	_InputCreate                    ; -- Begin function InputCreate
 	.p2align	2
 _InputCreate:                           ; @InputCreate
@@ -31,9 +31,9 @@ _InputBegin:                            ; @InputBegin
 	str	w8, [sp, #40]
 	mov	x8, x2
 	str	w8, [sp, #36]
-	stur	x4, [sp, #28]
-	str	x0, [sp, #16]
-	str	x3, [sp, #8]
+	str	x0, [sp, #24]
+	str	x3, [sp, #16]
+	str	x4, [sp, #8]
 	add	sp, sp, #48
 	ret
 	.cfi_endproc
@@ -77,5 +77,4 @@ _InputFinish:                           ; @InputFinish
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

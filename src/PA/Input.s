@@ -1,64 +1,79 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
-	.globl	_PAInputPerformConstruct        ; -- Begin function PAInputPerformConstruct
+	.build_version macos, 15, 0	sdk_version 26, 2
+	.globl	_PAAllocateInput                ; -- Begin function PAAllocateInput
 	.p2align	2
-_PAInputPerformConstruct:               ; @PAInputPerformConstruct
+_PAAllocateInput:                       ; @PAAllocateInput
 	.cfi_startproc
 ; %bb.0:
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAInputPerformInit             ; -- Begin function PAInputPerformInit
+	.globl	_PAInitialiseInput              ; -- Begin function PAInitialiseInput
 	.p2align	2
-_PAInputPerformInit:                    ; @PAInputPerformInit
+_PAInitialiseInput:                     ; @PAInitialiseInput
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #64
-	.cfi_def_cfa_offset 64
-	mov	x9, x1
-	str	w9, [sp, #60]
-	mov	x9, x2
-	str	w9, [sp, #56]
-	str	x3, [sp, #48]
-	mov	x9, x0
-	str	x9, [sp, #40]
-	ldur	q0, [sp, #8]
-	str	q0, [x0]
-	ldur	q0, [sp, #24]
-	str	q0, [x0, #16]
-	ldr	q0, [x0]
-	str	q0, [x8]
-	ldr	q0, [x0, #16]
-	str	q0, [x8, #16]
-	add	sp, sp, #64
+	sub	sp, sp, #128
+	stp	x29, x30, [sp, #112]            ; 16-byte Folded Spill
+	add	x29, sp, #112
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	str	x0, [sp, #8]                    ; 8-byte Folded Spill
+	mov	x8, x1
+	stur	w8, [x29, #-4]
+	mov	x8, x2
+	stur	w8, [x29, #-8]
+	mov	x8, x0
+	stur	x8, [x29, #-16]
+	stur	x3, [x29, #-24]
+	add	x1, sp, #24
+	mov	x2, #64                         ; =0x40
+	str	x2, [sp, #16]                   ; 8-byte Folded Spill
+	bl	_memcpy
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	ldr	x1, [sp, #8]                    ; 8-byte Folded Reload
+	ldr	x2, [sp, #16]                   ; 8-byte Folded Reload
+	bl	_memcpy
+	ldp	x29, x30, [sp, #112]            ; 16-byte Folded Reload
+	add	sp, sp, #128
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAInputPerformRuin             ; -- Begin function PAInputPerformRuin
+	.globl	_PARuinInput                    ; -- Begin function PARuinInput
 	.p2align	2
-_PAInputPerformRuin:                    ; @PAInputPerformRuin
+_PARuinInput:                           ; @PARuinInput
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #32
+	stp	x29, x30, [sp, #16]             ; 16-byte Folded Spill
+	add	x29, sp, #16
+	.cfi_def_cfa w29, 16
+	.cfi_offset w30, -8
+	.cfi_offset w29, -16
+	str	x8, [sp]                        ; 8-byte Folded Spill
+	mov	x1, x0
+	ldr	x0, [sp]                        ; 8-byte Folded Reload
+	mov	x8, x1
+	str	x8, [sp, #8]
+	mov	x2, #64                         ; =0x40
+	bl	_memcpy
+	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
+	add	sp, sp, #32
+	ret
+	.cfi_endproc
+                                        ; -- End function
+	.globl	_PADeleteInput                  ; -- Begin function PADeleteInput
+	.p2align	2
+_PADeleteInput:                         ; @PADeleteInput
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
 	.cfi_def_cfa_offset 16
 	str	x0, [sp, #8]
-	ldr	w0, [sp, #4]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAInputPerformDelete           ; -- Begin function PAInputPerformDelete
-	.p2align	2
-_PAInputPerformDelete:                  ; @PAInputPerformDelete
-	.cfi_startproc
-; %bb.0:
-	sub	sp, sp, #16
-	.cfi_def_cfa_offset 16
-	str	x0, [sp, #8]
-	ldr	w0, [sp, #4]
-	add	sp, sp, #16
-	ret
-	.cfi_endproc
-                                        ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

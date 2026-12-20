@@ -1,19 +1,18 @@
 //@Author Cristofor Rotsching
-#ifndef PAGRAFTRANSPUS_H_
-#define PAGRAFTRANSPUS_H_	1
+#ifndef INCLUDE_PA_TRANSPOSE_TREE_
+#define INCLUDE_PA_TRANSPOSE_TREE   1
 
 #include <defs.h>
 #include <types.h>
-#include <stdlib.h>
-#include <string.h>
+// #include <stdlib.h>
+// #include <string.h>
 // #include <memory.h>
 
-DllExport struct PATransposeTree PATransposeTreePerformConstruct(struct PATree tree);
-DllExport struct PATransposeTree PATransposeTreePerformInit(struct PATransposeTree PA, struct PATree Tree);
-DllExport struct PATransposeTree PATransposeTreePerformCopy(struct PATransposeTree from, struct PATransposeTree to);
-DllExport PAResult PATransposeTreeRuin(struct PATransposeTree PA);
-DllExport PAResult PATransposeTreeDelete(struct PATransposeTree PA);
-DllExport PAResult PATransposeTreeOperatorEqual(struct PATransposeTree one, struct PATransposeTree other);
-DllExport PAResult PATransposeTreeOperatorNotEqual(struct PATransposeTree one, struct PATransposeTree other);
+DllExport struct PATransposeTree PAAllocateTransposeTree();
+DllExport struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree PA, UIntPtr Tree);
+DllExport struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to);
+DllExport struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA);
+DllExport PABool PATransposeTreeIsEqualTo(struct PATransposeTree one, struct PATransposeTree other);
+DllExport PABool PATransposeTreeIsNotEqualTo(struct PATransposeTree one, struct PATransposeTree other);
 DllExport HRESULT PATransposeTreeGetResult();
 #endif

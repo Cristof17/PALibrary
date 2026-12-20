@@ -4,12 +4,12 @@
 
 #include <defs.h>
 #include <types.h>
-DllExport struct PAList PAListPerformConstruct();
-DllExport struct PAList PAListPerformInit(struct PAList PA, PAValue N, struct PASeries adj[]);
-DllExport struct PAList PAListPerformRuin(struct PAList PA);
-DllExport struct PAList PAListPerformDelete(struct PAList PA);
-DllExport struct PAList PAListPerformCopy(struct PAList from, struct PAList to);
-DllExport PAResult PAListOperatorEqual(struct PAList one, struct PAList other);
-DllExport PAResult PAListOperatorNotEqual(struct PAList one, struct PAList other);
-void PAListPerformPrint(struct PAList List);
+DllExport struct PAList PAAllocateList();
+DllExport struct PAList PAInitialiseList(struct PAList PA, struct PACount N, PAAdress adj);
+DllExport struct PAList PARuinList(struct PAList PA);
+DllExport struct PAList PADeleteList(struct PAList PA);
+DllExport struct PAList PACopyList(struct PAList from, struct PAList to);
+DllExport PABool PAListIsEqualTo(struct PAList one, struct PAList other);
+DllExport PABool PAListIsNotEqualTo(struct PAList one, struct PAList other);
+void PAPrintList(struct PAList List);
 #endif

@@ -14,46 +14,37 @@
 #include <PA\Memory.h>
 #include <PA\Size.h>
 #endif
-DllExport struct PATransposeTree PATransposeTreePerformConstruct(struct PATree rtree)
+DllExport struct PATransposeTree PAAllocateTransposeTree()
 {
     struct PATransposeTree transposeTree;
     return transposeTree;
 }
 
-DllExport struct PATransposeTree PATransposeTreePerformInit(struct PATransposeTree TransposeTree, struct PATree Value)
+DllExport struct PATransposeTree PAInitialiseTransposeTree(struct PATransposeTree TransposeTree, UIntPtr Tree)
 {
     struct PATransposeTree tree;
     return TransposeTree;
     // return TransposeTree;
 }
-DllExport struct PATransposeTree PATransposeTreePerformCopy(struct PATransposeTree from, struct PATransposeTree to)
+DllExport struct PATransposeTree PACopyTransposeTree(struct PATransposeTree from, struct PATransposeTree to)
 {
     struct PATransposeTree copy;
     return copy;
 }
-DllExport PAResult PATransposeTreeRuin(struct PATransposeTree PA)
+DllExport struct PATransposeTree PARuinTransposeTree(struct PATransposeTree PA)
 {
+    return PA;
     // int retutrn
     // int returncode;
-    int returnCode;
-    returnCode = PARESULT_SUCCESS;
+    // int returnCode;
+    // returnCode = PARESULT_SUCCESS;
     // PA->tree = NULL;
     // struct PATransposeTree tree;
     // return tree;
     // returnCode = PATreeDelete(&PA->tree);
     // return rc;
-    return returnCode;
     // return returnCode;
-}
-DllExport PAResult PATransposeTreePerformRuin(struct PATransposeTree PA)
-{
-    int returnCode;
-    // free(PA);
-    // returnCode = PARESULT_SUCCESS;
-    // PA.tree = PATreePerformRuin(PA.tree);
-    // returnCode = PATreeDelete(&PA->tree);
-    // return PA;
-    return returnCode;
+    // return returnCode;
 }
 DllExport HRESULT PATransposeTreeGetResult()
 {

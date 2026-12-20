@@ -1,14 +1,14 @@
-#ifndef PA_SIZE_H
-#define PA_SIZE_H 1
+#ifndef INCLUDE_PA_SIZE_H
+#define INCLUDE_PA_SIZE_H 1
 #include <defs.h>
 #include <types.h>
 #include <stdlib.h>
 
 // PAMemory PASizePerformAllocate(size_t);
-PASize PASizePerformInitialise(PASize);
-struct PASize PASizePerformConstruct(size_t standardSize);
-size_t PASizePerformConvertToStandard(PASize);
-PASize PASizePerformConvertStandardSize(size_t size);
-int PASizePerformDelete(PASize PA);
-struct PASize PASizeSize();
+DllExport struct PASize PAInitialiseSize(PASize);
+DllExport struct PASize PAAllocateSize(size_t standardSize);
+DllExport size_t PASizePerformConvertToStandard(PASize);
+DllExport struct PASize PASizePerformConvertStandardSize(size_t size);
+DllExport int PADeleteSize(PASize PA);
+DllExport struct PASize PASizeSize();
 #endif

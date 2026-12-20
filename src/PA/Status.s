@@ -1,8 +1,8 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 14, 0	sdk_version 15, 2
-	.globl	_PAStatusPerformConstruct       ; -- Begin function PAStatusPerformConstruct
+	.build_version macos, 15, 0	sdk_version 26, 2
+	.globl	_PAAllocateStatus               ; -- Begin function PAAllocateStatus
 	.p2align	2
-_PAStatusPerformConstruct:              ; @PAStatusPerformConstruct
+_PAAllocateStatus:                      ; @PAAllocateStatus
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -12,9 +12,9 @@ _PAStatusPerformConstruct:              ; @PAStatusPerformConstruct
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAStatusPerformInit            ; -- Begin function PAStatusPerformInit
+	.globl	_PAInitialiseStatus             ; -- Begin function PAInitialiseStatus
 	.p2align	2
-_PAStatusPerformInit:                   ; @PAStatusPerformInit
+_PAInitialiseStatus:                    ; @PAInitialiseStatus
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -31,9 +31,9 @@ _PAStatusPerformInit:                   ; @PAStatusPerformInit
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAStatusPerformCopy            ; -- Begin function PAStatusPerformCopy
+	.globl	_PACopyStatus                   ; -- Begin function PACopyStatus
 	.p2align	2
-_PAStatusPerformCopy:                   ; @PAStatusPerformCopy
+_PACopyStatus:                          ; @PACopyStatus
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -53,9 +53,9 @@ _PAStatusPerformCopy:                   ; @PAStatusPerformCopy
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAStatusPerformDelete          ; -- Begin function PAStatusPerformDelete
+	.globl	_PADeleteStatus                 ; -- Begin function PADeleteStatus
 	.p2align	2
-_PAStatusPerformDelete:                 ; @PAStatusPerformDelete
+_PADeleteStatus:                        ; @PADeleteStatus
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -72,9 +72,9 @@ _PAStatusPerformDelete:                 ; @PAStatusPerformDelete
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAStatusPerformRuin            ; -- Begin function PAStatusPerformRuin
+	.globl	_PARuinStatus                   ; -- Begin function PARuinStatus
 	.p2align	2
-_PAStatusPerformRuin:                   ; @PAStatusPerformRuin
+_PARuinStatus:                          ; @PARuinStatus
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -93,9 +93,9 @@ _PAStatusPerformRuin:                   ; @PAStatusPerformRuin
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAStatusOperatorNotEqual       ; -- Begin function PAStatusOperatorNotEqual
+	.globl	_PAStatusIsNotEqualTo           ; -- Begin function PAStatusIsNotEqualTo
 	.p2align	2
-_PAStatusOperatorNotEqual:              ; @PAStatusOperatorNotEqual
+_PAStatusIsNotEqualTo:                  ; @PAStatusIsNotEqualTo
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -104,13 +104,10 @@ _PAStatusOperatorNotEqual:              ; @PAStatusOperatorNotEqual
 	str	w8, [sp, #12]
 	mov	x8, x1
 	str	w8, [sp, #8]
-	ldr	w8, [sp, #12]
-	ldr	w9, [sp, #8]
-	subs	w8, w8, w9
-	cset	w9, ne
+	ldr	w9, [sp, #12]
+	ldr	w10, [sp, #8]
 	mov	w8, #0                          ; =0x0
-	and	w9, w9, #0x1
-	ands	w9, w9, #0x1
+	subs	w9, w9, w10
 	csinc	w8, w8, wzr, eq
 	str	w8, [sp, #4]
 	ldr	w0, [sp, #4]
@@ -118,9 +115,9 @@ _PAStatusOperatorNotEqual:              ; @PAStatusOperatorNotEqual
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAStatusOperatorEqual          ; -- Begin function PAStatusOperatorEqual
+	.globl	_PAStatusIsEqualToOperatorEqual ; -- Begin function PAStatusIsEqualToOperatorEqual
 	.p2align	2
-_PAStatusOperatorEqual:                 ; @PAStatusOperatorEqual
+_PAStatusIsEqualToOperatorEqual:        ; @PAStatusIsEqualToOperatorEqual
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #16
@@ -132,15 +129,11 @@ _PAStatusOperatorEqual:                 ; @PAStatusOperatorEqual
 	ldr	w8, [sp, #12]
 	ldr	w9, [sp, #8]
 	subs	w8, w8, w9
-	cset	w8, eq
-	and	w8, w8, #0x1
-	ands	w8, w8, #0x1
-	cset	w8, eq
+	cset	w8, ne
 	str	w8, [sp, #4]
 	ldr	w0, [sp, #4]
 	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.comm	_PAList,16,3                    ; @PAList
 .subsections_via_symbols

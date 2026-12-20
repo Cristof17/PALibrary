@@ -1,16 +1,16 @@
-#ifndef INCLUDE_PADATA_H_
-#define INCLUDE_PADATA_H_	1
+#ifndef INCLUDE_PA_DATA_H_
+#define INCLUDE_PA_DATA_H_	1
 
 #include <types.h>
 #include <defs.h>
 
-DllExport struct PAData PADataPerformConstruct();
-DllExport struct PAData PADataPerformInit(struct PAData PA, PAValue Resource);
-DllExport struct PAData PADataPerformRuin(struct PAData PA);
-DllExport struct PAData PADataPerformDelete(struct PAData PA);
-DllExport struct PAData PADataPerformCopy(struct PAData from, struct PAData to);
-DllExport PAResult PADataOperatorLess(struct PAData one, struct PAData other);
-DllExport PAResult PADataOperatorEqual(struct PAData one, struct PAData other);
-DllExport PAResult PADataOperatorGreater(struct PAData one, struct PAData other);
-DllExport PAResult PADataOperatorNotEqual(struct PAData one, struct PAData other);
+DllExport struct PAData PAAllocateData();
+DllExport struct PAData PAInitialiseData(struct PAData PA, PAValue Resource);
+DllExport struct PAData PARuinData(struct PAData PA);
+DllExport struct PAData PADeleteData(struct PAData PA);
+DllExport struct PAData PACopyData(struct PAData from, struct PAData to);
+DllExport PABool PADataIsLessThan(struct PAData one, struct PAData other);
+DllExport PABool PADataIsEqualTo(struct PAData one, struct PAData other);
+DllExport PABool PADataIsGreaterThan(struct PAData one, struct PAData other);
+DllExport PABool PADataIsNotEqualTo(struct PAData one, struct PAData other);
 #endif

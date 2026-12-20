@@ -1,16 +1,14 @@
 //@Author Cristofor Rotsching
-#ifndef INCLUDE_BFSINPUT_H_
-#define INCLUDE_BFSINPUT_H_	1
+#ifndef INCLUDE_PA_INPUT_H
+#define INCLUDE_PA_INPUT_H	1
 
 #include <defs.h>
 #include <types.h>
 
-DllExport struct PAInput PAInputPerformConstruct();
-
-DllExport struct PAInput PAInputPerformInit(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
-
-DllExport PAResult PAInputPerformRuin(struct PAInput PA);
-DllExport PAResult PAInputPerformDelete(struct PAInput PA);
-DllExport PAResult PAInputOperatorEqual(struct PAInput one, struct PAInput other);
-DllExport PAResult PAInputOperatorNotEqual(struct PAInput one, struct PAInput other);
+DllExport struct PAInput PAAllocateInput();
+DllExport struct PAInput PAInitialiseInput(struct PAInput PA, struct PACount N, struct PACount M, struct PAElement Source);
+DllExport struct PAInput PARuinInput(struct PAInput PA);
+DllExport struct PAInput PADeleteInput(struct PAInput PA);
+DllExport PABool PAInputIsEqualTo(struct PAInput one, struct PAInput other);
+DllExport PABool PAInputIsNotEqualTo(struct PAInput one, struct PAInput other);
 #endif

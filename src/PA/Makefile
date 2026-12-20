@@ -22,7 +22,8 @@ objects=$(SRC_DIR)/Arrow.obj\
 	$(SRC_DIR)/Series.obj \
 	$(SRC_DIR)/Status.obj \
 	$(SRC_DIR)/Tree.obj \
-	$(SRC_DIR)/Value.obj
+	$(SRC_DIR)/Value.obj \
+	$(SRC_DIR)/Memory.obj
 
 designs=$(SRC_DIR)/Arrow.c \
 	$(SRC_DIR)/Count.c \
@@ -40,7 +41,8 @@ designs=$(SRC_DIR)/Arrow.c \
 	$(SRC_DIR)/Series.c \
 	$(SRC_DIR)/Status.c \
 	$(SRC_DIR)/Tree.c \
-	$(SRC_DIR)/Value.c
+	$(SRC_DIR)/Value.c \
+	$(SRC_DIR)/Memory.c
 
 assemblies=$(SRC_DIR)/Arrow.asm \
 	$(SRC_DIR)/Count.asm \
@@ -59,6 +61,7 @@ assemblies=$(SRC_DIR)/Arrow.asm \
 	$(SRC_DIR)/Status.asm \
 	$(SRC_DIR)/Tree.asm \
 	$(SRC_DIR)/Value.asm
+	$(SRC_DIR)/Memory.asm
 
 lib: $(objects)
 	libtool -static -o pa.lib $(objects)
@@ -98,6 +101,10 @@ $(SRC_DIR)/Tree.obj: Tree.asm
 	$(CC) -c $< -o $@
 $(SRC_DIR)/Value.obj: Value.asm
 	$(CC) -c $< -o $@
+$(SRC_DIR)/Memory.obj: Memory.asm
+	$(CC) -c $< -o $@
+
+
 
 $(SRC_DIR)/Arrow.asm:$(SRC_DIR)/Arrow.c
 	$(CC) -S -I$(INCLUDE_DIR) $< -o $@
@@ -132,6 +139,8 @@ $(SRC_DIR)/Status.asm:$(SRC_DIR)/Status.c
 $(SRC_DIR)/Tree.asm:$(SRC_DIR)/Tree.c
 	$(CC) -S -I$(INCLUDE_DIR) $< -o $@
 $(SRC_DIR)/Value.asm:$(SRC_DIR)/Value.c
+	$(CC) -S -I$(INCLUDE_DIR) $< -o $@
+$(SRC_DIR)/Memory.asm:$(SRC_DIR)/Memory.c
 	$(CC) -S -I$(INCLUDE_DIR) $< -o $@
 
 all: ${objdirs} 

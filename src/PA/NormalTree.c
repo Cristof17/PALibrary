@@ -10,24 +10,31 @@
 
 #endif
 
-DllExport struct PANormalTree PANormalTreePerformConstruct(struct PATree tree)
+DllExport struct PANormalTree PAAllocateNormalTree()
 {
     struct PANormalTree normalTree;
     return normalTree;
 }
-DllExport PAResult PANormalTreePerformDelete(struct PANormalTree PA)
+DllExport struct PANormalTree PAInitialiseNormalTree(struct PANormalTree NormalTree, UIntPtr Tree)
 {
-    PAResult result;
-    result = PARESULT_SUCCESS;
-    return result;
+    struct PANormalTree tree;
+    return tree;
 }
-DllExport PAResult PANormalTreePerformRuin(struct PANormalTree PA)
+DllExport struct PANormalTree PADeleteNormalTree(struct PANormalTree PA)
 {
-    PAResult returnCode;
-    returnCode = PARESULT_SUCCESS;
+    return PA;
+    // PAResult result;
+    // result = PARESULT_SUCCESS;
+    // return result;
+}
+DllExport struct PANormalTree PARuinNormalTree(struct PANormalTree PA)
+{
+    return PA;
+    // PAResult returnCode;
+    // returnCode = PARESULT_SUCCESS;
     // free(Tree);
     // returnCode = PATreeFinish(&PA->tree);
-    return returnCode;
+    // return returnCode;
     // struct PANormalTree Empty;
     // PA.tree = PATreePerformRuin(PA.tree);
     // return PA;

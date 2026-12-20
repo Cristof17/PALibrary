@@ -13,13 +13,13 @@
 #include <PA\Series.h>
 #endif
 
-DllExport struct PAList PAListPerformConstruct()
+DllExport struct PAList PAAllocateList()
 {
     struct PAList list;
-    list.n = NULL;
+    // list.n = NULL;
     return list;
 }
-DllExport struct PAList PAListPerformCopy(struct PAList from, struct PAList to)
+DllExport struct PAList PACopyList(struct PAList from, struct PAList to)
 {
     struct PAList temp;
     // temp = from;
@@ -55,14 +55,14 @@ DllExport struct PAList PAListPerformCopy(struct PAList from, struct PAList to)
     return to;
 }
 
-DllExport struct PAList PAListPerformConstructWithSize(PAValue Size)
+DllExport struct PAList PAAllocateListWithSize(PAValue Size)
 {
     struct PAList list;
-    list.n = Size;
+    // list.n = Size;
     return list;
 }
 
-DllExport struct PAList PAListPerformInitWithSize(struct PAList List, PAValue Size, struct PASeries Value2[])
+DllExport struct PAList PAInitialiseListtWithSize(struct PAList List, PAValue Size, struct PASeries Value2[])
 {
     struct PAList list;
     // list.n = Size;
@@ -80,7 +80,7 @@ DllExport struct PAList PAListPerformInitWithSize(struct PAList List, PAValue Si
     return List;
 }
 
-DllExport struct PAList PAListPerformInit(struct PAList List, PAValue N, struct PASeries adj[])
+DllExport struct PAList PAInitialiseList(struct PAList List, struct PACount N, PAAdress adj)
 {
     // struct PAList list;
     // list.n = N;
@@ -96,12 +96,12 @@ DllExport struct PAList PAListPerformInit(struct PAList List, PAValue N, struct 
     // List.n = list.n;
     // return List;
 }
-DllExport struct PAList PAListPerformRuin(struct PAList PA)
+DllExport struct PAList PARuinList(struct PAList PA)
 {
     PAValue x;
     PAValue y;
     x = FIRST;
-    y = PA.n;
+    // y = PA.n;
     return PA;
 }
 void Dispose() 
@@ -109,16 +109,17 @@ void Dispose()
 
 }
 
-DllExport struct PAList PAListPerformDelete(struct PAList PA)
+DllExport struct PAList PADeleteList(struct PAList PA)
 {
-    PAValue n = PA.n;
-    PAValue x;
-    PAValue y;
-    y = n;
-    x = FIRST;
+    // PAValue n = PA.n;
+
+    // PAValue x;
+    // PAValue y;
+    // y = n;
+    // x = FIRST;
     return PA;
 }
-void PAListPerformPrint(struct PAList List)
+void PAPrintList(struct PAList List)
 {
 
 }

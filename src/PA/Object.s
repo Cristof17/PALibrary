@@ -1,58 +1,91 @@
 	.section	__TEXT,__text,regular,pure_instructions
 	.build_version macos, 15, 0	sdk_version 26, 2
-	.globl	_PAObjectPerformCopy            ; -- Begin function PAObjectPerformCopy
+	.globl	_PAAllocateObject               ; -- Begin function PAAllocateObject
 	.p2align	2
-_PAObjectPerformCopy:                   ; @PAObjectPerformCopy
+_PAAllocateObject:                      ; @PAAllocateObject
 	.cfi_startproc
 ; %bb.0:
-	sub	sp, sp, #64
-	stp	x29, x30, [sp, #48]             ; 16-byte Folded Spill
-	add	x29, sp, #48
-	.cfi_def_cfa w29, 16
-	.cfi_offset w30, -8
-	.cfi_offset w29, -16
-	stur	x0, [x29, #-8]
-	stur	x1, [x29, #-16]
-	str	x2, [sp, #24]
-	ldr	x0, [sp, #24]
-	bl	_PASizePerformConvertToStandard
-	str	x0, [sp, #8]
+	sub	sp, sp, #16
+	.cfi_def_cfa_offset 16
 	ldr	x0, [sp, #8]
-	bl	_malloc
-	str	x0, [sp, #16]
-	ldr	x0, [sp, #16]
-	ldur	x1, [x29, #-8]
-	ldr	x2, [sp, #8]
-	mov	x3, #-1                         ; =0xffffffffffffffff
-	str	x3, [sp]                        ; 8-byte Folded Spill
-	bl	___memcpy_chk
-	ldr	x3, [sp]                        ; 8-byte Folded Reload
-	ldur	x0, [x29, #-8]
-	ldur	x1, [x29, #-16]
-	ldr	x2, [sp, #8]
-	bl	___memcpy_chk
-	ldr	x0, [sp, #16]
-	ldp	x29, x30, [sp, #48]             ; 16-byte Folded Reload
-	add	sp, sp, #64
+	add	sp, sp, #16
 	ret
 	.cfi_endproc
                                         ; -- End function
-	.globl	_PAObjectSize                   ; -- Begin function PAObjectSize
+	.globl	_PAInitialiseObject             ; -- Begin function PAInitialiseObject
 	.p2align	2
-_PAObjectSize:                          ; @PAObjectSize
+_PAInitialiseObject:                    ; @PAInitialiseObject
 	.cfi_startproc
 ; %bb.0:
 	sub	sp, sp, #32
-	stp	x29, x30, [sp, #16]             ; 16-byte Folded Spill
-	add	x29, sp, #16
-	.cfi_def_cfa w29, 16
-	.cfi_offset w30, -8
-	.cfi_offset w29, -16
-	mov	x9, #8                          ; =0x8
-	str	x9, [sp, #8]
-	ldr	x0, [sp, #8]
-	bl	_PASizePerformConstruct
-	ldp	x29, x30, [sp, #16]             ; 16-byte Folded Reload
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #16]
+	str	x1, [sp, #8]
+	ldr	x8, [sp, #8]
+	str	x8, [sp]
+	ldr	x8, [sp]
+	str	x8, [sp, #16]
+	ldr	x8, [sp, #16]
+	str	x8, [sp, #24]
+	ldr	x0, [sp, #24]
+	add	sp, sp, #32
+	ret
+	.cfi_endproc
+                                        ; -- End function
+	.globl	_PACopyObject                   ; -- Begin function PACopyObject
+	.p2align	2
+_PACopyObject:                          ; @PACopyObject
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #16]
+	str	x1, [sp, #8]
+	ldr	x8, [sp, #16]
+	str	x8, [sp]
+	ldr	x8, [sp]
+	str	x8, [sp, #8]
+	ldr	x8, [sp, #8]
+	str	x8, [sp, #24]
+	ldr	x0, [sp, #24]
+	add	sp, sp, #32
+	ret
+	.cfi_endproc
+                                        ; -- End function
+	.globl	_PADeleteObject                 ; -- Begin function PADeleteObject
+	.p2align	2
+_PADeleteObject:                        ; @PADeleteObject
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #16]
+                                        ; kill: def $x8 killed $xzr
+	str	xzr, [sp, #8]
+	ldr	x8, [sp, #8]
+	str	x8, [sp, #16]
+	ldr	x8, [sp, #16]
+	str	x8, [sp, #24]
+	ldr	x0, [sp, #24]
+	add	sp, sp, #32
+	ret
+	.cfi_endproc
+                                        ; -- End function
+	.globl	_PARuinObject                   ; -- Begin function PARuinObject
+	.p2align	2
+_PARuinObject:                          ; @PARuinObject
+	.cfi_startproc
+; %bb.0:
+	sub	sp, sp, #32
+	.cfi_def_cfa_offset 32
+	str	x0, [sp, #16]
+                                        ; kill: def $x8 killed $xzr
+	str	xzr, [sp, #8]
+	ldr	x8, [sp, #8]
+	str	x8, [sp, #16]
+	ldr	x8, [sp, #16]
+	str	x8, [sp, #24]
+	ldr	x0, [sp, #24]
 	add	sp, sp, #32
 	ret
 	.cfi_endproc
