@@ -10,10 +10,6 @@ struct PASize PASizePerformConvertStandardSize(size_t size);
 int PASizePerformDelete(struct PASize PA);
 struct PASize PASizeSize();
 
-
-
-
-
 struct PASize PASizePerformConvertStandardSize(size_t size)
 {
     struct PASize size2;
