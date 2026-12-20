@@ -1,5 +1,5 @@
 	.section	__TEXT,__text,regular,pure_instructions
-	.build_version macos, 15, 0	sdk_version 26, 2
+	.build_version macos, 14, 0	sdk_version 15, 2
 	.globl	_PAAllocateNumber               ; -- Begin function PAAllocateNumber
 	.p2align	2
 _PAAllocateNumber:                      ; @PAAllocateNumber
@@ -102,7 +102,8 @@ _PANumberIsEqualTo:                     ; @PANumberIsEqualTo
 	ldr	w8, [sp, #12]
 	ldr	w9, [sp, #8]
 	subs	w8, w8, w9
-	b.ne	LBB5_2
+	cset	w8, ne
+	tbnz	w8, #0, LBB5_2
 	b	LBB5_1
 LBB5_1:
 	str	wzr, [sp, #4]
@@ -131,7 +132,8 @@ _PANumberIsNotEqualTo:                  ; @PANumberIsNotEqualTo
 	ldr	w8, [sp, #12]
 	ldr	w9, [sp, #8]
 	subs	w8, w8, w9
-	b.eq	LBB6_2
+	cset	w8, eq
+	tbnz	w8, #0, LBB6_2
 	b	LBB6_1
 LBB6_1:
 	mov	w8, #1                          ; =0x1
@@ -160,7 +162,8 @@ _PANumberIsLessThan:                    ; @PANumberIsLessThan
 	ldr	w8, [sp, #12]
 	ldr	w9, [sp, #8]
 	subs	w8, w8, w9
-	b.ge	LBB7_2
+	cset	w8, ge
+	tbnz	w8, #0, LBB7_2
 	b	LBB7_1
 LBB7_1:
 	str	wzr, [sp, #4]
@@ -189,7 +192,8 @@ _PANumberIsGreaterThan:                 ; @PANumberIsGreaterThan
 	ldr	w8, [sp, #12]
 	ldr	w9, [sp, #8]
 	subs	w8, w8, w9
-	b.le	LBB8_2
+	cset	w8, le
+	tbnz	w8, #0, LBB8_2
 	b	LBB8_1
 LBB8_1:
 	mov	w8, #1                          ; =0x1
