@@ -4,8 +4,8 @@
 
 #include <defs.h>
 #include <types.h>
-// #include <stdlib.h>
-// #include <string.h>
+#include <stdlib.h>
+#include <string.h>
 
 // #include "../defs.h"
 // #include "../types.h"
@@ -18,7 +18,7 @@ DllExport struct PAObject PAInitialiseObject(struct PAObject, PAAdress adress);
 DllExport struct PAObject PACopyObject(struct PAObject, struct PAObject);
 DllExport struct PAObject PADeleteObject(struct PAObject);
 DllExport struct PAObject PARuinObject(struct PAObject);
-// DllExport struct PASize PAObjectSize();
+// DllExport struct PASize PAObjectSize(struct PAObject object);
 // DllExport struct PACount PATreeSize();
 // DllExport PATree PATreeBegin(PATree, PACount N, PACount M, PASeries adj, PAElement source);
 // DllExport HRESULT PATreePerformCopy();

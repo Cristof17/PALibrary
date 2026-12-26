@@ -7,13 +7,18 @@
 # 1 "./src/BFS/Record.c" 2
 
 
+# 1 "./include/BFS/Record.h" 1
+
+
+
+# 1 "./include/defs.h" 1
+# 5 "./include/BFS/Record.h" 2
 # 1 "./include/types.h" 1
 
 
 
 
-# 1 "./include/defs.h" 1
-# 6 "./include/types.h" 2
+
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 1 3 4
 # 58 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h" 3 4
 # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h" 1 3 4
@@ -1879,45 +1884,7 @@ struct Facade {
  struct PAData data;
  struct FactoryCreator factory;
 };
-# 4 "./src/BFS/Record.c" 2
-
-
-# 1 "./include/PA/List.h" 1
-
-
-
-
-
-
-          struct PAList PAAllocateList();
-          struct PAList PAInitialiseList(struct PAList PA, struct PACount N, PAAdress adj);
-          struct PAList PARuinList(struct PAList PA);
-          struct PAList PADeleteList(struct PAList PA);
-          struct PAList PACopyList(struct PAList from, struct PAList to);
-          PABool PAListIsEqualTo(struct PAList one, struct PAList other);
-          PABool PAListIsNotEqualTo(struct PAList one, struct PAList other);
-void PAPrintList(struct PAList List);
-# 7 "./src/BFS/Record.c" 2
-# 1 "./include/PA/Count.h" 1
-# 11 "./include/PA/Count.h"
-          struct PACount PAAllocateCount();
-          struct PACount PAInitialiseCount(struct PACount Count, PAValue Number);
-          struct PACount PACopyCount(struct PACount from, struct PACount to);
-          struct PACount PARuinCount(struct PACount PA);
-          struct PACount PADeleteCount(struct PACount PA);
-          PABool PACountIsLessThan(struct PACount one, struct PACount other);
-          PABool PACountIsEqualTo(struct PACount one, struct PACount other);
-          PABool PACountIsGreaterThan(struct PACount one, struct PACount other);
-          PABool PACountIsNotEqualTo(struct PACount one, struct PACount other);
-# 8 "./src/BFS/Record.c" 2
-# 1 "./include/PA/Result.h" 1
-# 9 "./src/BFS/Record.c" 2
-# 1 "./include/BFS/Record.h" 1
-
-
-
-
-
+# 6 "./include/BFS/Record.h" 2
 
 
           struct BFSRecord BFSRecordCreate();
@@ -1927,42 +1894,13 @@ void PAPrintList(struct PAList List);
           struct BFSRecord BFSRecordDelete(struct BFSRecord);
           int BFSRecordFinish(struct BFSRecord);
           void BFSRecordPrint(struct BFSRecord);
-# 10 "./src/BFS/Record.c" 2
+# 4 "./src/BFS/Record.c" 2
 
 
 
 
 
+void BFSRecordPrint(struct BFSRecord Record) {
 
 
-
-          struct BFSRecord BFSRecordCreate()
-{
-    struct BFSRecord recordPointer;
-    return recordPointer;
-}
-
-          int BFSRecordFinish(struct BFSRecord PA)
-{
-    return ((int)0);
-}
-          struct BFSRecord BFSRecordDelete(struct BFSRecord PA)
-{
-    struct BFSRecord record;
-    return record;
-}
-          void BFSRecordPrint(struct BFSRecord PA)
-{
-
-}
-          struct BFSRecord BFSRecordBegin(struct BFSRecord Record, struct PAList d, struct PACount n)
-{
-    struct BFSRecord record;
-    return record;
-}
-          struct BFSRecord BFSRecordCopy(struct BFSRecord from, struct BFSRecord to)
-{
-    struct BFSRecord record;
-
-    return to;
 }
