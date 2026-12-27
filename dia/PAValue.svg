@@ -176,7 +176,7 @@
     <rect style="fill: #ffffff" x="994.838" y="-371" width="97.7" height="38"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="994.838" y="-371" width="97.7" height="38"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1043.69" y="-346.3">
-      <tspan x="1043.69" y="-346.3">byte = FIRST</tspan>
+      <tspan x="1043.69" y="-346.3">byte = HEAD</tspan>
     </text>
   </g>
   <g>
@@ -239,27 +239,27 @@
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1043.69,-137.593 1038.69,-147.593 1043.69,-145.093 1048.69,-147.593 "/>
   </g>
   <g>
-    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="968.974,-98 895,-98 894.152,-43.7349 "/>
-    <polygon style="fill: #000000" points="894.035,-36.2358 889.192,-46.3127 894.152,-43.7349 899.191,-46.1565 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="894.035,-36.2358 889.192,-46.3127 894.152,-43.7349 899.191,-46.1565 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="968.974,-98 895,-98 894.078,17.2642 "/>
+    <polygon style="fill: #000000" points="894.018,24.764 889.098,14.7243 894.078,17.2642 899.098,14.8043 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="894.018,24.764 889.098,14.7243 894.078,17.2642 899.098,14.8043 "/>
   </g>
   <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="946.5" y="-112.496">
     <tspan x="946.5" y="-112.496">Da</tspan>
   </text>
   <g>
-    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="771.574,255 754,254 753.5,-177.496 999.816,-177.981 "/>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="829.65,321 752.25,322 753.5,-177.496 999.816,-177.981 "/>
     <polygon style="fill: #000000" points="1007.32,-177.996 997.326,-172.976 999.816,-177.981 997.306,-182.976 "/>
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1007.32,-177.996 997.326,-172.976 999.816,-177.981 997.306,-182.976 "/>
   </g>
   <g>
-    <rect style="fill: #ffffff" x="831.65" y="-34" width="124.7" height="38"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="831.65" y="-34" width="124.7" height="38"/>
-    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="894" y="-9.3">
-      <tspan x="894" y="-9.3">aux_mask = mask</tspan>
+    <rect style="fill: #ffffff" x="829.65" y="302" width="124.7" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="829.65" y="302" width="124.7" height="38"/>
+    <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="892" y="326.7">
+      <tspan x="892" y="326.7">aux_mask = mask</tspan>
     </text>
   </g>
-  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="894" y="-15">
-    <tspan x="894" y="-15"></tspan>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="892" y="321">
+    <tspan x="892" y="321"></tspan>
   </text>
   <g>
     <rect style="fill: #ffffff" x="826.2" y="86" width="133.6" height="38"/>
@@ -282,11 +282,11 @@
     <rect style="fill: #ffffff" x="771.574" y="236" width="242.85" height="38"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="771.574" y="236" width="242.85" height="38"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="892.999" y="260.7">
-      <tspan x="892.999" y="260.7">mask = aux_mask &lt;&lt; BITS_IN_BYTE</tspan>
+      <tspan x="892.999" y="260.7">mask = aux_mask &lt;&lt; BYTE_LENGTH</tspan>
     </text>
   </g>
-  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="893" y="236">
-    <tspan x="893" y="236"></tspan>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="892.999" y="236">
+    <tspan x="892.999" y="236"></tspan>
   </text>
   <g>
     <rect style="fill: #ffffff" x="797.9" y="27" width="192.2" height="38"/>
@@ -299,9 +299,9 @@
     <tspan x="894" y="46"></tspan>
   </text>
   <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="894" y1="4" x2="894" y2="17.2639"/>
-    <polygon style="fill: #000000" points="894,24.7639 889,14.7639 894,17.2639 899,14.7639 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="894,24.7639 889,14.7639 894,17.2639 899,14.7639 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="892.999" y1="274" x2="892.347" y2="292.27"/>
+    <polygon style="fill: #000000" points="892.08,299.765 887.439,289.593 892.347,292.27 897.433,289.95 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="892.08,299.765 887.439,289.593 892.347,292.27 897.433,289.95 "/>
   </g>
   <g>
     <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="894" y1="65" x2="893.744" y2="75.2572"/>
@@ -314,9 +314,9 @@
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="892.494,146.758 887.718,136.65 892.661,139.26 897.715,136.872 "/>
   </g>
   <g>
-    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="892" y1="188" x2="892.797" y2="226.266"/>
-    <polygon style="fill: #000000" points="892.953,233.764 887.746,223.871 892.797,226.266 897.744,223.662 "/>
-    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="892.953,233.764 887.746,223.871 892.797,226.266 897.744,223.662 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="892" y1="188" x2="892.796" y2="226.266"/>
+    <polygon style="fill: #000000" points="892.952,233.764 887.745,223.871 892.796,226.266 897.743,223.663 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="892.952,233.764 887.745,223.871 892.796,226.266 897.743,223.663 "/>
   </g>
   <g>
     <path style="fill: #ffffff" d="M 1146.73 -36 L 1183.28,-36 C 1188.76,-28 1190.59,-24 1190.59,-16 C 1190.59,-8 1188.76,-4 1183.28,4 L 1146.73,4 L 1139.42,-16 L 1146.73,-36z"/>
@@ -341,5 +341,11 @@
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1076.88" y="-416">
     <tspan x="1076.88" y="-416"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1043.69" y="-352">
+    <tspan x="1043.69" y="-352"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="892.999" y="255">
+    <tspan x="892.999" y="255"></tspan>
   </text>
 </svg>
