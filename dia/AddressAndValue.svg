@@ -169,7 +169,7 @@
     <path style="fill: #ffffff" d="M 968.176 -436 L 1119.83,-436 C 1142.57,-428 1150.16,-424 1150.16,-416 C 1150.16,-408 1142.57,-404 1119.83,-396 L 968.176,-396 L 937.846,-416 L 968.176,-436z"/>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 968.176 -436 L 1119.83,-436 C 1142.57,-428 1150.16,-424 1150.16,-416 C 1150.16,-408 1142.57,-404 1119.83,-396 L 968.176,-396 L 937.846,-416 L 968.176,-436"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1044" y="-410.4">
-      <tspan x="1044" y="-410.4">split(value,bytes,size)</tspan>
+      <tspan x="1044" y="-410.4">divide(value,bytes,size)</tspan>
     </text>
   </g>
   <g>
@@ -497,5 +497,14 @@
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1427.16" y="-1397">
     <tspan x="1427.16" y="-1397"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1427.16" y="-1397">
+    <tspan x="1427.16" y="-1397"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1427.16" y="-1397">
+    <tspan x="1427.16" y="-1397"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1074.33" y="-416">
+    <tspan x="1074.33" y="-416"></tspan>
   </text>
 </svg>
