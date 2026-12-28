@@ -334,7 +334,7 @@
     <path style="fill: #ffffff" d="M 1262.97 -1417 L 1502.02,-1417 C 1537.88,-1409 1549.84,-1405 1549.84,-1397 C 1549.84,-1389 1537.88,-1385 1502.02,-1377 L 1262.97,-1377 L 1215.16,-1397 L 1262.97,-1417z"/>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1262.97 -1417 L 1502.02,-1417 C 1537.88,-1409 1549.84,-1405 1549.84,-1397 C 1549.84,-1389 1537.88,-1385 1502.02,-1377 L 1262.97,-1377 L 1215.16,-1397 L 1262.97,-1417"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1382.5" y="-1391.4">
-      <tspan x="1382.5" y="-1391.4">tieWithAddressBigEndian(address,count)</tspan>
+      <tspan x="1382.5" y="-1391.4">tieWithAddress(address,count)</tspan>
     </text>
   </g>
   <g>
@@ -517,7 +517,7 @@
     <path style="fill: #ffffff" d="M 1841.98 -1423.25 L 2089.53,-1423.25 C 2126.66,-1415.25 2139.04,-1411.25 2139.04,-1403.25 C 2139.04,-1395.25 2126.66,-1391.25 2089.53,-1383.25 L 1841.98,-1383.25 L 1792.47,-1403.25 L 1841.98,-1423.25z"/>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1841.98 -1423.25 L 2089.53,-1423.25 C 2126.66,-1415.25 2139.04,-1411.25 2139.04,-1403.25 C 2139.04,-1395.25 2126.66,-1391.25 2089.53,-1383.25 L 1841.98,-1383.25 L 1792.47,-1403.25 L 1841.98,-1423.25"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1965.75" y="-1397.65">
-      <tspan x="1965.75" y="-1397.65">tieWithAddressLittleEndian(address,count)</tspan>
+      <tspan x="1965.75" y="-1397.65">tieWithAddressSwapped(address,count)</tspan>
     </text>
   </g>
   <g>
@@ -707,5 +707,8 @@
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1855.25" y="-611.75">
     <tspan x="1855.25" y="-611.75"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1430.31" y="-1397">
+    <tspan x="1430.31" y="-1397"></tspan>
   </text>
 </svg>
