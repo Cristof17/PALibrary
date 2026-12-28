@@ -542,7 +542,7 @@
     <rect style="fill: #ffffff" x="1913.44" y="-1237.25" width="101.95" height="38"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1913.44" y="-1237.25" width="101.95" height="38"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1964.42" y="-1212.55">
-      <tspan x="1964.42" y="-1212.55">byrte = count</tspan>
+      <tspan x="1964.42" y="-1212.55">byrte = FIRST</tspan>
     </text>
   </g>
   <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1964.42" y="-1218.25">
@@ -552,7 +552,7 @@
     <polygon style="fill: #ffffff" points="1963.25,-1099.47 2041.69,-1060.25 1963.25,-1021.03 1884.82,-1060.25 "/>
     <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1963.25,-1099.47 2041.69,-1060.25 1963.25,-1021.03 1884.82,-1060.25 "/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1963.25" y="-1054.55">
-      <tspan x="1963.25" y="-1054.55">byte &gt;= 0</tspan>
+      <tspan x="1963.25" y="-1054.55">byte &lt; count</tspan>
     </text>
   </g>
   <g>
@@ -618,7 +618,7 @@
     <rect style="fill: #ffffff" x="1702.25" y="-898.1" width="306" height="38"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1702.25" y="-898.1" width="306" height="38"/>
     <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1855.25" y="-873.4">
-      <tspan x="1855.25" y="-873.4">bites2 = bites &lt;&lt; (BITS_IN_BYt//E * byte)</tspan>
+      <tspan x="1855.25" y="-873.4">bites2 = bites &lt;&lt; (BITS_IN_BYt//E * (count - byte))</tspan>
     </text>
   </g>
   <g>
@@ -698,6 +698,9 @@
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1855.25" y="-879.1">
     <tspan x="1855.25" y="-879.1"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1964.42" y="-1218.25">
+    <tspan x="1964.42" y="-1218.25"></tspan>
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1964.42" y="-1218.25">
     <tspan x="1964.42" y="-1218.25"></tspan>
