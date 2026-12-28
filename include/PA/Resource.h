@@ -10,7 +10,7 @@ DllExport struct PAResource PACopyResource(struct PAResource from, struct PAReso
 DllExport struct PAResource PADeleteResource(struct PAResource PA);
 DllExport struct PAResource PARuinResource(struct PAResource PA);
 DllExport PABool PAResourceIsLessThan(struct PAResource one, struct PAResource other);
-DllExport PABool PAResourceIsGreaterThan(struct PAResource one, struct PAResource other);
+DllExport/__APPLE__ PABool PAResourceIsGreaterThan(struct PAResource one, struct PAResource other);
 DllExport PABool PAResourceIsEqualTo(struct PAResource one, struct PAResource other);
 DllExport PABool PAResourceIsNotEqualTo(struct PAResource one, struct PAResource other);
 #endif
