@@ -432,10 +432,10 @@
     <tspan x="1272" y="-958.5"></tspan>
   </text>
   <g>
-    <rect style="fill: #ffffff" x="1166.93" y="-907.5" width="210.15" height="38"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1166.93" y="-907.5" width="210.15" height="38"/>
+    <rect style="fill: #ffffff" x="1144.55" y="-907.5" width="254.9" height="38"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1144.55" y="-907.5" width="254.9" height="38"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1272" y="-882.8">
-      <tspan x="1272" y="-882.8">bites2 = bites &lt;&lt; BITS_IN_BYt//E</tspan>
+      <tspan x="1272" y="-882.8">bites2 = bites &lt;&lt; (BITS_IN_BYt//E * byte)</tspan>
     </text>
   </g>
   <g>
@@ -492,4 +492,7 @@
       <tspan x="1381.16" y="-1141.8"></tspan>
     </text>
   </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1272" y="-888.5">
+    <tspan x="1272" y="-888.5"></tspan>
+  </text>
 </svg>
