@@ -334,7 +334,7 @@
     <path style="fill: #ffffff" d="M 1270.85 -1417 L 1494.15,-1417 C 1527.64,-1409 1538.81,-1405 1538.81,-1397 C 1538.81,-1389 1527.64,-1385 1494.15,-1377 L 1270.85,-1377 L 1226.19,-1397 L 1270.85,-1417z"/>
     <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1270.85 -1417 L 1494.15,-1417 C 1527.64,-1409 1538.81,-1405 1538.81,-1397 C 1538.81,-1389 1527.64,-1385 1494.15,-1377 L 1270.85,-1377 L 1226.19,-1397 L 1270.85,-1417"/>
     <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1382.5" y="-1391">
-      <tspan x="1382.5" y="-1391">tieFromMemory(address,size)</tspan>
+      <tspan x="1382.5" y="-1391">tieWithAddress(address,size)</tspan>
     </text>
   </g>
   <g>
@@ -506,5 +506,8 @@
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1074.33" y="-416">
     <tspan x="1074.33" y="-416"></tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1427.16" y="-1397">
+    <tspan x="1427.16" y="-1397"></tspan>
   </text>
 </svg>
