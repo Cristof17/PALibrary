@@ -23,15 +23,15 @@ DllExport struct PAValue PARuinValue(struct PAValue)
 {
     struct PAValue value;
 }
-DllExport struct PAValue PAGetValueFromInt(int,UIntPtr bytes, struct PASize size)
+DllExport UIntPtr PAGetValueFromInt(int,UIntPtr bytes, struct PASize size)
 {
     struct PAValue value;
 }
-DllExport struct PAValue GetValueFromLong(long,UIntPtr bytes, struct PASize size)
+DllExport UIntPtr GetValueFromLong(long,UIntPtr bytes, struct PASize size)
 {
     struct PAValue value;
 }
-DllExport struct PAValue GetValueFromShort(short,UIntPtr bytes, struct PASize size)
+DllExport UIntPtr GetValueFromShort(short,UIntPtr bytes, struct PASize size)
 {
     struct PAValue value;
 }
