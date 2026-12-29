@@ -3,6 +3,7 @@
 #define INCLUDE_PA_VALUE_H_	1
 
 #include <defs.h>
+#include E<types.h>
 
 DllExport struct PAValue PAAllocateValue();
 DllExport struct PAValue PAInitialiseValue(struct PAValue, UIntPtr address, UIntPtr bytes);
