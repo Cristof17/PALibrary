@@ -15,20 +15,6 @@
 
 # 1 "./include/defs.h" 1
 # 6 "./include/PA/Value.h" 2
-
-          struct PAValue PAAllocateValue();
-          struct PAValue PAInitialiseValue(struct PAValue, UIntPtr address, UIntPtr bytes);
-          struct PAValue PADeleteValue(struct PAValue);
-          struct PAValue PARuinValue(struct PAValue);
-          struct PAValue PAGetValueFromInt(int,UIntPtr bytes, struct PASize size);
-          struct PAValue GetValueFromLong(long,UIntPtr bytes, struct PASize size);
-          struct PAValue GetValueFromShort(short,UIntPtr bytes, struct PASize size);
-          UIntPtr PATieValueFrom(struct PAValue, struct PASize);
-# 5 "./src/PA/Value.c" 2
-# 1 "./include/PA/Memory.h" 1
-
-
-
 # 1 "./include/types.h" 1
 
 
@@ -1900,7 +1886,22 @@ struct Facade {
  struct PAData data;
  struct FactoryCreator factory;
 };
-# 5 "./include/PA/Memory.h" 2
+# 7 "./include/PA/Value.h" 2
+
+          struct PAValue PAAllocateValue();
+          struct PAValue PAInitialiseValue(struct PAValue, UIntPtr address, UIntPtr bytes);
+          struct PAValue PADeleteValue(struct PAValue);
+          struct PAValue PARuinValue(struct PAValue);
+          struct PAValue PAGetValueFromInt(int,UIntPtr bytes, struct PASize size);
+          struct PAValue GetValueFromLong(long,UIntPtr bytes, struct PASize size);
+          struct PAValue GetValueFromShort(short,UIntPtr bytes, struct PASize size);
+          UIntPtr PATieValueFrom(struct PAValue, struct PASize);
+# 5 "./src/PA/Value.c" 2
+# 1 "./include/PA/Memory.h" 1
+
+
+
+
 
 
           struct PAMemory PAAllocateMemory();
